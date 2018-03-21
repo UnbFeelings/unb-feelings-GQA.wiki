@@ -1,9 +1,9 @@
+## Issue: [#1](https://github.com/UnbFeelings/unb-feelings-GQA/issues/1)
+
 # **Histórico de edição**
 | Autor | Data |   
 | ----- | ----- |
 | Roger Lenke | 20/03 |
-
-# Issue: [#1](https://github.com/UnbFeelings/unb-feelings-GQA/issues/1)
 
 # 1. Introdução
 
