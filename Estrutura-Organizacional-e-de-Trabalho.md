@@ -11,21 +11,21 @@ Este documento tem como objetivo explicitar a forma pela qual a equipe GQA utili
 
 # 2. Controle de Atividades
 
-# 2.1 Milestones
+## 2.1 Milestones
 
-O planejamento da equipe GQA será realizado, em seu nível de abstração mais alto, por milestones. Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+O planejamento da equipe GQA será realizado, em seu nível de abstração mais alto, por [milestones](https://help.github.com/articles/about-milestones/). Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
 
 Neste projeto, as milestones são definidas de acordo com o Plano de Ensino da Disciplina de Melhoria de Processo de Software. Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe, de maneira arbitrária.
 
 As milestones definidas pela equipe GQA podem ser encontradas acessando-se a página de [milestones](https://github.com/UnbFeelings/unb-feelings-GQA/milestones) do projeto.
 
-# 2.2 Kanban
+## 2.2 Kanban
 
 A equipe GQA irá realizar o controle de suas atividades por meio do Kanban. O Kanban é uma metodologia criada na década de 1940 pela Toyota com o objetivo de otimizar a sua produção, diminuindo o desperdício e controlando o fluxo de peças produzidas. Em software, o Kanban é utilizado para visualizar e padronizar o fluxo de trabalho dentro da equipe.
 
 O Kanban da equipe GQA pode ser encontrado com a utilização da ferramenta [Zenhub](https://www.zenhub.com/). O Zenhub é um plugin para navegadores que adiciona novas funcionalidades ao Github, como as _boards_, que é onde o Kanban estará localizado.
 
-## 2.1.1 Processo de Uso do Kanban
+### 2.1.1 Processo de Uso do Kanban
 
 O quadro da equipe GQA contém quatro colunas. Cada uma delas representa um possível estado de um dos **itens de trabalho**, que serão representados pelas [issues](https://github.com/UnbFeelings/unb-feelings-GQA/issues) do Github.:
 
