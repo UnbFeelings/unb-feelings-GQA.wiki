@@ -13,7 +13,7 @@ Este documento tem como objetivo explicitar a forma pela qual a equipe GQA utili
 
 ## 2.1 Milestones
 
-O planejamento da equipe GQA será realizado, em seu nível de abstração mais alto, por [milestones](https://help.github.com/articles/about-milestones/). Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante.
+O planejamento da equipe GQA será realizado, em seu nível de abstração mais alto, por [milestones](https://help.github.com/articles/about-milestones/). Uma milestone é um marco no ciclo de vida de um projeto. Ela indica em qual ponto no projeto haverá uma mudança de fase, uma grande entrega, ou outro evento importante. O **objetivo das milestones neste repositório é agregar todas as atividades e artefatos que devem ser feitos até uma determinada data**.
 
 Neste projeto, as milestones são definidas de acordo com o Plano de Ensino da Disciplina de Melhoria de Processo de Software. Novas milestones podem ser criadas de acordo com mudanças neste plano de ensino, ou de acordo com novas demandas da equipe, de maneira arbitrária.
 
