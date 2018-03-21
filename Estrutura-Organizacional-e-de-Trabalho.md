@@ -3,6 +3,8 @@
 | ----- | ----- |
 | Roger Lenke | 20/03 |
 
+# Issue: [#1](https://github.com/UnbFeelings/unb-feelings-GQA/issues/1)
+
 # 1. Introdução
 
 Este documento tem como objetivo explicitar a forma pela qual a equipe GQA utilizará o repositório, suas metodologias de gerenciamento e a localização dos artefatos produzidos.
