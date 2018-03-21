@@ -29,10 +29,10 @@ O Kanban da equipe GQA pode ser encontrado com a utilização da ferramenta [Zen
 
 O quadro da equipe GQA contém quatro colunas. Cada uma delas representa um possível estado de um dos **itens de trabalho**, que serão representados pelas [issues](https://github.com/UnbFeelings/unb-feelings-GQA/issues) do Github.:
 
-* To-Do: O item de trabalho não está sendo produzido.
-* Doing: Algum membro da equipe está trabalhando neste item.
-* Review: O item foi finalizado e está arguardando revisão por algum outro mebrmo da equipe.
-* Done: O item foi finalizado e aprovado.
+* **To-Do**: O item de trabalho não está sendo produzido.
+* **Doing**: Algum membro da equipe está trabalhando neste item.
+* **Review**: O item foi finalizado e está arguardando revisão por algum outro mebrmo da equipe.
+* **Done**: O item foi finalizado e aprovado.
 
 Os itens de trabalho podem ser a **atividade de produção de um artefato, ou atividades genéricas** a serem feitas, como análises de uma auditoria ou decisões a serem tomadas. No caso de discussões ou decisões, **a própria issue deve ser utilizada como ferramenta de registrar a comunicação entre a equipe**.
 
