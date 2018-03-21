@@ -11,11 +11,15 @@ Este documento tem como objetivo explicitar a forma pela qual a equipe GQA utili
 
 # 2. Controle de Atividades
 
-# 2.1 Kanban
+# 2.1 Milestones
+
+# 2.2 Kanban
 
 A equipe GQA irá realizar o controle de suas atividades por meio do Kanban. O Kanban é uma metodologia criada na década de 1940 pela Toyota com o objetivo de otimizar a sua produção, diminuindo o desperdício e controlando o fluxo de peças produzidas. Em software, o Kanban é utilizado para visualizar e padronizar o fluxo de trabalho dentro da equipe.
 
 O Kanban da equipe GQA pode ser encontrado com a utilização da ferramenta [Zenhub](https://www.zenhub.com/). O Zenhub é um plugin para navegadores que adiciona novas funcionalidades ao Github, como as _boards_, que é onde o Kanban estará localizado.
+
+# 2.1.1 Processo de Uso do Kanban
 
 Este quadro contém quatro colunas. Cada uma delas representa um possível estado de um dos itens de trabalho, que serão representados pelas [issues](https://github.com/UnbFeelings/unb-feelings-GQA/issues) do Github.:
 
