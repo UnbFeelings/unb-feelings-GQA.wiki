@@ -4,7 +4,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 
 |               Membro              |           E-mail           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-| Allan Jefrey Pereira Nobre |   allanjefrey9@hotmail.com  |[@AllanNobre](httpas://github.com/AllanNobre)|
+| Allan Jefrey Pereira Nobre |   allanjefrey9@hotmail.com  |[@AllanNobre](https://github.com/AllanNobre)|
 | Igor Gabriel Marciano Evangelista |  igorgabriel515@gmail.com |[@igor-gme](https://github.com/igor-gme)|
 | João Paulo Nunes Soares |  paulonsoares18@gmail.com |[@joaopaulonsoares](https://github.com/joaopaulonsoares)|
 | Marcelo Augusto Araújo dos Reis |    mekmay@gmail.com   |[@maugustoo](https://github.com/maugustoo)|
