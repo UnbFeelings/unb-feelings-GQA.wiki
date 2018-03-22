@@ -15,7 +15,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Fabíola Malta | -- | -- |
 | Pedro Ivo | -- | -- |
 | Emanuel Holanda | -- | -- |
-| Jonathan Rufino | -- | -- |
+| Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
 | Naiara Andrade | -- | -- |
 
 ## Time da Segunda Iteração
