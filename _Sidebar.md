@@ -15,11 +15,8 @@
 ## **:memo: Documentação das Auditorias**
 
 <details open>
-
 <summary>
-
-### :mag_right: Auditorias da Iteração 1
-
+<b>:mag_right: Auditorias da Iteração 1</b>
 </summary>
 
 #### **:white_check_mark: Auditoria X**
