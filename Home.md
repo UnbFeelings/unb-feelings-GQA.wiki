@@ -12,7 +12,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Thiago Nogueira Freire | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf) |
 | Matheus Figueiredo Pimenta | ultra10vascaino@gmail.com | [@Matheusss03](https://github.com/Matheusss03) |
 | Roger Lenke | -- | -- |
-| Fabíola Malta | -- | -- |
+| Fabíola Malta Fleury| fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
 | Pedro Ivo | -- | -- |
 | Emanuel Holanda | -- | -- |
 | Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
