@@ -14,7 +14,7 @@
 
 ## **:memo: Documentação das Auditorias**
 
-<details open>
+<details>
 <summary>
 <b>:mag_right: Auditorias da Iteração 1</b>
 </summary>
