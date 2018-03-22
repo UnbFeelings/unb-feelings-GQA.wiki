@@ -14,8 +14,14 @@
 
 ## **:memo: Documentação das Auditorias**
 
+<details open>
+
+<summary>
+
 ### :mag_right: Auditorias da Iteração 1
- 
+
+</summary>
+
 #### **:white_check_mark: Auditoria X**
  * [:pencil2: Planejamento][Planejamento da Auditoria X]
  * [:pushpin: Resultados][Resultados da Auditoria X]
@@ -27,6 +33,8 @@
 #### **:arrows_counterclockwise: Auditoria Z**
  * [:pencil2: Planejamento][Planejamento da Auditoria X]
  * [:pushpin: Resultados][Resultados da Auditoria X]
+
+</details>
 
 ## **:bar_chart: Análise de Resultados**
  * [:page_facing_up: Análise A - ??/??][Analise]
