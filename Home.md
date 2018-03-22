@@ -1,4 +1,4 @@
-## Time do Primeiro Ciclo
+## Time da Primeira Iteração
 
 |               Membro              |           E-mail           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
@@ -10,4 +10,14 @@
 |    Ronyell Henrique dos Santos    | ronyellhenrique@gmail.com |[@Ronyell](https://github.com/Ronyell)|
 | Thiago Nogueira Freire            | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf)   |
 
-## Time do Segundo Ciclo
+## Time da Segunda Iteração
+
+|               Membro              |           E-mail           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+|     A definir    |   A definir  | A definir |
+
+## Time da Terceira Iteração
+
+|               Membro              |           E-mail           |       GitHub      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+|     A definir    |   A definir  | A definir |
