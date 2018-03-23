@@ -11,7 +11,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Ronyell Henrique dos Santos | ronyellhenrique@gmail.com |[@Ronyell](https://github.com/Ronyell)|
 | Thiago Nogueira Freire | thiagonf10@gmail.com | [@thiagonf](https://github.com/thiagonf) |
 | Matheus Figueiredo Pimenta | ultra10vascaino@gmail.com | [@Matheusss03](https://github.com/Matheusss03) |
-| Roger Lenke | -- | -- |
+| Roger Lenke | rogerlenke@gmail.com | [@rdlenke](https://github.com/Rdlenke) |
 | Fabíola Malta Fleury| fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
 | Pedro Ivo de Andrade | andradepedroivo@gmail.com | [@freemanpivo](https://github.com/freemanpivo) |
 | Emanuel Holanda | -- | -- |
