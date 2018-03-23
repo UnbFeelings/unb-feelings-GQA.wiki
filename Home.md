@@ -13,7 +13,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Matheus Figueiredo Pimenta | ultra10vascaino@gmail.com | [@Matheusss03](https://github.com/Matheusss03) |
 | Roger Lenke | -- | -- |
 | Fabíola Malta Fleury| fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
-| Pedro Ivo | -- | -- |
+| Pedro Ivo de Andrade | andradepedroivo@gmail.com | [@freemanpivo](https://github.com/freemanpivo) |
 | Emanuel Holanda | -- | -- |
 | Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
 | Naiara Andrade | -- | -- |
