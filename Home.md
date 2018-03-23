@@ -16,7 +16,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Pedro Ivo de Andrade | andradepedroivo@gmail.com | [@freemanpivo](https://github.com/freemanpivo) |
 | Emanuel Holanda | -- | -- |
 | Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
-| Naiara Andrade | -- | -- |
+| Naiara Andrade | andradenaiara@hotmail.com | [@naiieandrade](https://github.com/naiieandrade) |
 
 ## Time da Segunda Iteração
 
