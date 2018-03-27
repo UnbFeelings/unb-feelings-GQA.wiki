@@ -392,6 +392,7 @@
   </tr>
  </tbody>
 </table>
+
 #### 4.4 AVALIAR RESULTADOS OBTIDOS
 
 <table>
