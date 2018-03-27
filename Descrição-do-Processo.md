@@ -106,5 +106,13 @@
 
 ### 4.4 AVALIAR RESULTADOS OBTIDOS
 
+| Descrição | Papéis | Entradas | Saídas |
+|-----------|--------|----------|--------|
+|           |        |          |        | 
+
 
 ### 4.5 REALIZAR REUNIÃO DE FEEDBACK
+
+| Descrição | Papéis | Entradas | Saídas |
+|-----------|--------|----------|--------|
+|           |        |          |        | 
