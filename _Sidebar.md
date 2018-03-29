@@ -4,8 +4,7 @@
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
 
 ## **:dart: Processos**
- * [:page_facing_up: Processo do Time de Garantia da Qualidade][Time de Garantia da Qualidade]
- * [:page_facing_up: Processo do Auditor][Processo do Auditor]
+ * [:page_facing_up: Processo de Garantia da Qualidade][Processo de Garantia da Qualidade]
 
 ## **:calendar: Planejamento das Auditorias (RoadMaps)**
  * [:chart_with_upwards_trend: Auditorias - Iteração 1][Auditorias - Iteração 1]
@@ -41,8 +40,7 @@
 
 
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
-[Time de Garantia da Qualidade]:https://
-[Processo do Auditor]:https://
+[Processo de Garantia da Qualidade]:https://
 [Auditorias - Iteração 1]:https://
 [Auditorias - Iteração 2]:https://
 [Auditorias - Iteração 3]:https://
