@@ -14,7 +14,6 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Roger Lenke | rogerlenke@gmail.com | [@rdlenke](https://github.com/Rdlenke) |
 | Fabíola Malta Fleury| fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
 | Pedro Ivo de Andrade | andradepedroivo@gmail.com | [@freemanpivo](https://github.com/freemanpivo) |
-| Emanuel Holanda | -- | -- |
 | Jonathan Rufino | jonathanrufinopaiva@gmail.com | [@JonathanRufino](https://github.com/JonathanRufino) |
 | Naiara Andrade | andradenaiara@hotmail.com | [@naiieandrade](https://github.com/naiieandrade) |
 
