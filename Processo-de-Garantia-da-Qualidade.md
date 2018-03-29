@@ -10,7 +10,7 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 ## 2.2 Sub-Processo Programar Auditorias da Iteração
 
-<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Programar-Auditorias-da-Iteração.png">
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Programar-Auditorias-da-Iteracao.png">
 
 [Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Programar-Auditorias-da-Iteracao.png)
 
