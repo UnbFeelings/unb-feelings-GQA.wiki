@@ -4,7 +4,8 @@
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
 
 ## **:dart: Processos**
- * [:page_facing_up: Processo de Garantia da Qualidade][Processo de Garantia da Qualidade]
+ * [:on: Processo de Garantia da Qualidade][Processo de Garantia da Qualidade]
+   * [:pencil: Descrição do Processo][Descrição Processo de Garantia da Qualidade]
 
 ## **:calendar: Planejamento das Auditorias (RoadMaps)**
  * [:chart_with_upwards_trend: Auditorias - Iteração 1][Auditorias - Iteração 1]
@@ -47,3 +48,5 @@
 [Analise]:https://
 [Planejamento da Auditoria X]:https://
 [Resultados da Auditoria X]:https://
+[Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
+
