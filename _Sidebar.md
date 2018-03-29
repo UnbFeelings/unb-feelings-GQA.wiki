@@ -41,7 +41,7 @@
 
 
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
-[Processo de Garantia da Qualidade]:https://
+[Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
 [Auditorias - Iteração 1]:https://
 [Auditorias - Iteração 2]:https://
 [Auditorias - Iteração 3]:https://
