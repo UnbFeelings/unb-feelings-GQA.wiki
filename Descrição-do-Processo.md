@@ -74,19 +74,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Esta atividade visa colocar as listas de objetos a serem auditados em datas definidas para auxiliar na construção do roadmap. É nesta atividade onde será definido o quando será realizado cada auditoria.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Objetos a serem Auditados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>RoadMap de Auditorias</td>
   </tr>
  </tbody>
 </table>
@@ -97,19 +97,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>É nesta atividade que o time de auditores e definido de acordo com as necessidades e o tempo necessário para executar todas as atividades definidas no roadmap. Define-se também o que cada auditor irá realizar e quais serão os auditores responsáveis.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Objetos a serem Auditados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>RoadMap de Auditorias</td>
   </tr>
  </tbody>
 </table> 
@@ -120,19 +120,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Atividade onde será definido todos os templates que serão utilizados durante a auditoria pelos auditores. Essa atividade é bastante relevante para manter padronizado como será realizado a auditoria para que diferentes auditores consigam avaliar de uma maneira uniforme.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Templates</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Templates Refinados</td>
   </tr>
  </tbody>
 </table>
@@ -143,19 +143,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Está atividade gera a mensagem que será repassado ao gerente de projeto comunicando tudo o que será realizado no processo de auditoria e quando essas atividades irão acontecer.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade, Gerente de Projeto</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>--</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>RoadMap de Auditorias</td>
   </tr>
  </tbody>
 </table> 
@@ -167,19 +167,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>A partir dos ciclos de auditorias pré definidos, é escolhido a auditoria referente àquele determinado ciclo.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Roadmap de Auditorias</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento de Auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -190,19 +190,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Nessa atividade é definido o objeto que vai ser auditado.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Objetos a serem Auditados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento de Auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -213,19 +213,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Quando definido o objeto de auditoria, são definidas as técnicas que serão utilizadas na auditoria.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>--</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento de Auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -236,19 +236,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>As ferramentas utilizadas para a auditoria serão definidas conforme a necessidade. As ferramentas utilizadas incluem checklists preenchidos com os dados a serem checados, ferramentas automatizadas, questionários criados, etc.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia de Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>--</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento da auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -260,19 +260,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Nessa atividade é fundamental que o auditor adquira o conhecimento do que será auditado e como será auditado, portanto, é necessário que ao final dessa atividade o auditor tenha conhecimento sobre o objeto a ser analisado e do planejamento feito. Isso inclui o ambiente configurado.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Auditor</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento da auditoria</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>--</td>
   </tr>
  </tbody>
 </table> 
@@ -283,19 +283,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Com base no planejamento o auditor deverá executar a auditoria. Os resultados dessa atividade serão os dados referentes ao planejamento da auditoria, como o checklists preenchidos, questionários respondidos, considerações do auditors,  etc.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Auditor</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Planejamento da auditoria</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Resultados da auditoria </td>
   </tr>
  </tbody>
 </table>
@@ -306,19 +306,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Nessa atividade, são registrados formalmente, de forma padronizada, os resultados obtidos durante a execução do plano de auditoria planejado. O cruzamento dos dados obtidos nas ferramentas de coleta, como checklists, serão feitos de forma automatizada ou manual, para que possa ser feito, posteriormente, uma análise dos dados obtidos.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Auditor</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Resultados da Auditoria</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Resultados Padronizados</td>
   </tr>
  </tbody>
 </table> 
@@ -330,19 +330,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Tendo os resultados obtidos registrados pelo auditor, o time de garantia utiliza esses dados para encontrar as não conformidades.Todas as não conformidades encontradas são registradas em uma lista, que contém as não conformidades encontradas pelos auditores no ciclo.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Resultados Padronizados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Inconformidades do Ciclo</td>
   </tr>
  </tbody>
 </table>
@@ -353,19 +353,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Nessa atividade a lista de não conformidades inicial é verificada para averiguar a consistência e existência destas. Após corroborada, cada não conformidade é inserida na lista de inconformidades do ciclo refinadas.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Inconformidades do Ciclo</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Inconformidades do Ciclo Refinadas</td>
   </tr>
  </tbody>
 </table>
@@ -376,19 +376,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Através da lista contendo as inconformidades do ciclo já validadas, deve-se identificar sugestões de melhorias que possam ser aplicadas para melhorar o aspecto que foi alvo da auditoria.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Inconformidades do Ciclo Refinadas</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Melhorias</td>
   </tr>
  </tbody>
 </table>
@@ -399,19 +399,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Levando em conta todas as inconformidades e melhorias identificadas no ciclo corrente, essa atividade gera um relatório que contém todos os dados principais e relevantes advindos das auditorias executadas.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Lista de Inconformidades do Ciclo Refinadas, Lista de Melhorias</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>Relatório de Auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -423,19 +423,19 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>&nbsp;</td>
+   <td>Deve-se realizar uma reunião com a Alta Gerência do projeto para transmitir os resultados das auditorias do ciclo sintetizados no relatório de auditoria.</td>
   </tr>
   <tr>
    <td><b>Papéis</b></td>
-   <td>&nbsp;</td>
+   <td>Time de Garantia da Qualidade, Alta Gerência</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>&nbsp;</td>
+   <td>Relatório de Auditoria</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>&nbsp;</td>
+   <td>--</td>
   </tr>
  </tbody>
 </table>
