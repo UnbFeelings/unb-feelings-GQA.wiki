@@ -2,6 +2,7 @@
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
+ * [:page_facing_up: Políticas de Garantia da Qualidade][Políticas de Garantia da Qualidade]
 
 ## **:dart: Processos**
  * [:on: Processo de Garantia da Qualidade][Processo de Garantia da Qualidade]
@@ -49,4 +50,4 @@
 [Planejamento da Auditoria X]:https://
 [Resultados da Auditoria X]:https://
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
-
+[Políticas de Garantia da Qualidade]:https://
