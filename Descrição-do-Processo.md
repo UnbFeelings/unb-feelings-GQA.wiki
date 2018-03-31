@@ -323,6 +323,52 @@
  </tbody>
 </table> 
 
+#### 3.4 REPORTAR NÃO CONFORMIDADES RECORRENTES AO GERENTE DE PROJETO DA ÁREA
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>Nessa atividade serão entregues ao gerente de projeto, informações sobre não conformidades encontradas em seu projeto, sendo dado prazo e sugestões para correções.</td>
+  </tr>
+  <tr>
+   <td><b>Papéis</b></td>
+   <td>Revisor</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td>Resultados Padronizados das Auditorias</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>--</td>
+  </tr>
+ </tbody>
+</table> 
+
+#### 3.5 REPORTAR NÃO CONFORMIDADES RECORRENTES À ALTA GERÊNCIA
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>Nessa atividade serão entregues à alta gerência informações, informações sobre não conformidades encontradas que ocorreram mais de uma vez, isto é, não foram solucionadas.</td>
+  </tr>
+  <tr>
+   <td><b>Papéis</b></td>
+   <td>Revisor</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td>Resultados Padronizados das Auditorias</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>--</td>
+  </tr>
+ </tbody>
+</table> 
+
 ### 4. SUBPROCESSO -> ANALISAR RESULTADOS
 #### 4.1 IDENTIFICAR INCONFORMIDADES
 
