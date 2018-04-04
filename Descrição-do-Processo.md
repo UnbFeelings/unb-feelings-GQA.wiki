@@ -8,8 +8,12 @@
    <td>Nesta atividade, objetiva-se analisar o processo com o intuito de identificar e definir quais os aspectos e atividades do processo serão alvo de auditoria. De modo que ao fim desta atividade é gerado uma lista que enumera os “objetos a serem auditados”.</td>
   </tr>
   <tr>
-   <td><b>Papéis</b></td>
-   <td>Time de Garantia da Qualidade</td>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time de Processo</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
@@ -31,8 +35,12 @@
    <td>Com base nos artefatos, esta atividade visa analisá-los para que se possa fazer um levantamento de cada artefatos, a fim de identificar e definir quais deles serão incluídos ou excluídos da auditoria a ser feita. De modo que ao fim desta atividade será gerado um documento que lista os “objetos a serem auditados”.</td>
   </tr>
   <tr>
-   <td><b>Papéis</b></td>
-   <td>Time de Garantia da Qualidade</td>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time de Processo</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
@@ -54,8 +62,12 @@
    <td>Nesta atividade, leva-se em consideração, a lista dos objetos a serem auditados, para definir quantas auditorias serão necessárias para atender tal demanda. Ajudando na criação do Roadmap.</td>
   </tr>
   <tr>
-   <td><b>Papéis</b></td>
-   <td>Time de Garantia da Qualidade</td>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>N/A</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
