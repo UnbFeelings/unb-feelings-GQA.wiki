@@ -3,7 +3,6 @@
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade][Políticas de Garantia da Qualidade]
- * [:page_facing_up: Políticas de Não Conformidades][Políticas de Não Conformidades]
 
 ## **:dart: Processos**
  * [:on: Processo de Garantia da Qualidade][Processo de Garantia da Qualidade]
