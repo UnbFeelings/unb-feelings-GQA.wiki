@@ -1,12 +1,12 @@
-## Introdução
+# 1. Introdução
 
 Este documento descreve como as **Não Conformidades - NC** encontradas em auditorias devem ser registradas, comunicadas a equipe e monitoradas até a sua solução.
 
-## Registro das Não Conformidades
+# 2. Registro das Não Conformidades
 
 As não conformidades devem ser registradas de acordo com modelo abaixo:
 
-### Template de Registro de Não Conformidade
+## 2.1 Template de Registro de Não Conformidade
 
 |||
 | ------------- |-------------|
