@@ -4,7 +4,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>Nesta atividade, leva-se em consideração, a lista dos objetos a serem auditados, para definir quantas auditorias serão necessárias para atender tal demanda. Ajudando na criação do Roadmap.</td>
+   <td>Nesta atividade, é  considerada a lista dos objetos a serem auditados, para definir quantas auditorias serão necessárias para atender tal demanda. Contribuindo na criação do documento de descrição das auditorias planejadas.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -31,7 +31,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>Esta atividade visa colocar as listas de objetos a serem auditados em datas definidas para auxiliar na construção do roadmap. É nesta atividade onde será definido o quando será realizado cada auditoria.</td>
+   <td> A partir da quantidade de auditorias estimadas na atividade anterior, é feita a estimativa das datas das auditorias para que se possa indicar quando serão feitas as auditorias no ciclo corrente.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -58,7 +58,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>desc.</td>
+   <td> Nesta atividade são selecionados os objetos para cada uma das auditorias até que não existam mais auditorias previstas para o ciclo.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -79,13 +79,13 @@
  </tbody>
 </table>
 
-#### 4. ALOCAR RECURSOS (AUDITORES) ÀS AUDITORIAS
+#### 4. ALOCAR RECURSOS(AUDITORES) ÀS AUDITORIAS
 
 <table>
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>desc.</td>
+   <td> Nesta atividade são selecionados para cada uma das auditorias, de acordo com a necessidade e tempo para execução das atividades de auditoria, o time de auditores responsável pelo desenvolvimento de cada uma das auditorias, até que todas as auditorias previstas tenham um time de auditores suficiente para que estas sejam executadas.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -93,15 +93,15 @@
   </tr>
   <tr>
    <td><b>Envolvidos</b></td>
-   <td>N/A</td>
+   <td>Auditores</td>
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>N/A</td>
+   <td>Lista de Objetos a serem Auditados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
    <td>Documento de Descrição das Auditorias Planejadas</td>
   </tr>
  </tbody>
-</table>
+</table> 
