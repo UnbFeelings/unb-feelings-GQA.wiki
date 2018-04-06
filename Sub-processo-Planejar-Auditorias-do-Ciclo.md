@@ -85,7 +85,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td> Com base nos objetos selecionados para cada auditoria, são alocados recursos para cada uma delas, de acordo com a necessidade e o tempo para execução das atividades de auditoria. Portanto, é selecionado o time de auditores responsáveis pelo desenvolvimento de cada uma das auditorias, até que todas as auditorias previstas tenham um time de auditores suficiente para sua execução.</td>
+   <td> Com base nos objetos selecionados para as auditorias, é selecionado um time de auditores responsáveis pelo desenvolvimento de cada uma das auditorias, até que todas as auditorias previstas tenham um time de auditores suficiente para sua execução.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
