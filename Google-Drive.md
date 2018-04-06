@@ -8,9 +8,11 @@ O Formulários Google permite fazer pesquisas e criar escalações de equipes ra
 
 ### _Why_?
 
-
+A ferramenta é simples, usual e fornece os recursos necessários para a aplicação de técnicas que serão utilizadas (formulários, compartilhamento de pastas, tabelas).
 
 ### _Who_?
+
+O papel responsável é a equipe de GQM.
 
 ### _When_?
 
@@ -19,11 +21,15 @@ Os formulários serão criados no Drive para o **checklist** e eventuais entrevi
 
 ### _Where_?
 
-
+Terá acesso a visualização no seguinte endereço eletrônico: drive (ou apenas os membros do projeto)
 
 ### _How_?
 
+-
+
 ### _How much_?
+
+Uma ferramenta gratuita, de acesso livre, sendo necessário apenas cadastro e permissão de contribuição para a edição dos documentos, e não é necessário cadastro para a visualização do mesmo. Com isso não haverá custo adicional na utilização da mesma.
 
 #### Referências
 
