@@ -40,7 +40,7 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 ## 3.2 Sub-processo - Executar Auditoria
 
-[Visualizar descrição]()
+> Neste sub-processo será feito a preparação, execução e comunicação das não conformidades encontradas para os responsáveis. Para visualização mais detalhada [clique aqui]().
 
 ## 3.3 Atividade - Consolidar resultados do ciclo
 
