@@ -5,9 +5,9 @@
  * [:page_facing_up: Políticas de Garantia da Qualidade][Políticas de Garantia da Qualidade]
 
 ## **:wrench: Ferramentas**
- * [:open_file_folder: Wiki-Github](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
- * [:open_file_folder: Google Drive](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Google-Drive)
- * [:open_file_folder: Zenhub](/unb-feelings-GQA/wiki/Zenhub)
+ * [:open_file_folder: Wiki-Github](/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
+ * [:open_file_folder: Google Drive](/UnbFeelings/unb-feelings-GQA/wiki/Google-Drive)
+ * [:open_file_folder: Zenhub](UnbFeelings/unb-feelings-GQA/wiki/Zenhub)
 
 ## **:dart: Processos**
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
