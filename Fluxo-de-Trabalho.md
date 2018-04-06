@@ -1,5 +1,4 @@
 ### 1. Processo de Fluxo de Trabalho
-Até o presente momento a equipe de qualidade não colocou em execução este processo, pois o foi necessário uma refatoração significativamente grande em todos os processos da equipe de GQA após uma conversa com a professora. O processo começará a ser executado quando todas as atividades preparatórias anteriores a ele forem concluídas.
 
 #### 1.1 Definir Ferramentas da equipe de GQA
 
