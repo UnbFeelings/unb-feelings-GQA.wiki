@@ -5,7 +5,7 @@
  * [:page_facing_up: Políticas de Garantia da Qualidade][Políticas de Garantia da Qualidade]
 
 ## **:wrench: Ferramentas**
- * [:open_file_folder: Wiki-Github]()
+ * [:open_file_folder: Wiki-Github](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
  * [:open_file_folder: Google Drive]()
  * [:open_file_folder: Zenhub]()
 
