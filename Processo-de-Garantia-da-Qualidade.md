@@ -35,7 +35,13 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 > Após a mudança de times, os demais grupos de Garantia da Qualidade(GQA) devem começar o processo a partir do subprocesso **Planejar Auditorias do Ciclo** do processo geral.
 
 ## 3.1 Sub-processo - Planejar Auditorias do Ciclo
+
+> Neste sub-processo será feito o planejamento das auditorias de um determinado ciclo, onde se terá uma lista de objetos que serão auditados e a partir desses objetos será determinado a quantidade de auditorias que serão feitas assim como suas respectivas datas e alocamento dos recursos para cada auditoria. Para visualização mais detalhada [clique aqui]().
+
 ## 3.2 Sub-processo - Executar Auditoria
+
+[Visualizar descrição]()
+
 ## 3.3 Atividade - Consolidar resultados do ciclo
 
 <table>
