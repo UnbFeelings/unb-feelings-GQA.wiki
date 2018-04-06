@@ -32,6 +32,12 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 # 3. Descrição Processo Geral
 
+> Após a mudança de times, os demais grupos de Garantia da Qualidade(GQA) devem começar o processo a partir do subprocesso **Planejar Auditorias do Ciclo** do processo geral.
+
+## 3.1 Sub-processo - Planejar Auditorias do Ciclo
+## 3.2 Sub-processo - Executar Auditoria
+## 3.3 Atividade - Consolidar resultados do ciclo
+## 3.4 Atividade - Mudar time de GQA
 
 [#3]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/3
 [#2]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/2
