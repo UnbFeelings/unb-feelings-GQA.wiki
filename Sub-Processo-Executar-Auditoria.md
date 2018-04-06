@@ -32,7 +32,7 @@
   <tr>
    <td><b>Descrição</b></td>
    <td>
-       Com base no planejamento o auditor deverá executar a auditoria. Os resultados dessa atividade serão os dados referentes ao planejamento da auditoria, como o _checklists_ preenchidos, questionários respondidos, considerações do auditor,etc.
+       Com base no planejamento o auditor deverá executar a auditoria. Os resultados dessa atividade serão os dados referentes ao planejamento da auditoria, como o <i>checklists</i> preenchidos, questionários respondidos, considerações do auditor,etc.<br>
         Essa atividade gerará resultados brutos,em outras palavras,serão os artefatos preenchidos pelo auditor durante a execução da auditoria.Esses resultados anotados são futuramente refinados em um documento que contém o resultado consolidado. 
   </td>
   </tr>
