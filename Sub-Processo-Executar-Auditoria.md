@@ -16,7 +16,7 @@
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td>Planejamento da auditoria</td>
+   <td>Critérios de Avaliação, Documento de Descrição das Auditorias Planejadas, Técnicas de Auditoria</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
@@ -74,7 +74,7 @@
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>Resultados Padronizados</td>
+   <td>Resultados da Auditoria Consolidados</td>
   </tr>
  </tbody>
 </table> 
