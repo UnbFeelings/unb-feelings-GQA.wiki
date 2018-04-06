@@ -29,20 +29,20 @@
 
 #### **:arrows_counterclockwise: Ciclo ??/??**
 
-#### **:white_check_mark: Auditoria X**
+##### **:white_check_mark: Auditoria X**
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
-#### **:white_check_mark: Auditoria Y**
+##### **:white_check_mark: Auditoria Y**
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
-#### **:white_check_mark: Auditoria Z**
+##### **:white_check_mark: Auditoria Z**
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
 ---
 
 #### **:arrows_counterclockwise: Ciclo ??/??**
 
-#### **:white_check_mark: Auditoria X**
+##### **:white_check_mark: Auditoria X**
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
 ---
