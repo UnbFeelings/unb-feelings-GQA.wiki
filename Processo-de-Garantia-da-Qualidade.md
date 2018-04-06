@@ -9,13 +9,15 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 <img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Processo-de-Garantia-da-Qualidade.png">
 
 [Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Processo-de-Garantia-da-Qualidade.png)
-[Visualizar descrição]()
+
+[Visualizar descrição](#3-descri%C3%A7%C3%A3o-processo-geral)
 
 ## 2.2 Sub-Processo Planejar Auditorias do Ciclo
 
 <img src="">
 
 [Imagem Ampliável]()
+
 [Visualizar descrição]()
 
 ## 2.3 Sub-Processo Executar Auditoria
@@ -23,6 +25,7 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 <img src="">
 
 [Imagem Ampliável]()
+
 [Visualizar descrição]()
 
 -----
