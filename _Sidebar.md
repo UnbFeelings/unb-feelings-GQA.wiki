@@ -6,8 +6,7 @@
 
 ## **:dart: Processos**
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
- * [:on: Fluxo de Trabalho]()
-
+ * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
 
 ## **:calendar: Planejamento das Auditorias (RoadMaps)**
  * [:chart_with_upwards_trend: Auditorias - Iteração 1][Auditorias - Iteração 1]
@@ -44,6 +43,7 @@
 
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
 [Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
+[Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
 [Auditorias - Iteração 1]:https://
 [Auditorias - Iteração 2]:https://
 [Auditorias - Iteração 3]:https://
