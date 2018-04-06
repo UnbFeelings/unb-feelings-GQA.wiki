@@ -6,7 +6,6 @@
 
 ## **:dart: Processos**
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
-   * [:pencil: Descrição do Processo][Descrição Processo de Garantia da Qualidade]
  * [:on: Fluxo de Trabalho]()
 
 
