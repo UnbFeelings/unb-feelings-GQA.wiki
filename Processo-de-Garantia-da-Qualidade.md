@@ -36,3 +36,14 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 [#3]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/3
 [#2]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/2
+
+
+
+
+
+
+# -----
+
+# Processo Geral
+# Planejar Auditorias do Ciclo - Link
+# Executar Auditoria - Link
