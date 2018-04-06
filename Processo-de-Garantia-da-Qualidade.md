@@ -37,6 +37,33 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 ## 3.1 Sub-processo - Planejar Auditorias do Ciclo
 ## 3.2 Sub-processo - Executar Auditoria
 ## 3.3 Atividade - Consolidar resultados do ciclo
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>Nesta atividade, são consolidados os resultados do ciclo onde é gerado um relatório do ciclo onde são informados as quantidades de auditorias, quais não conformidades foram encontrar, se foram resolvidas ou não.</td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>----</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td>----</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>Relatório do ciclo</td>
+  </tr>
+ </tbody>
+</table>
+
+
 ## 3.4 Atividade - Mudar time de GQA
 
 > Na atividade de mudar o time de GQA (não faz parte necessariamente do processo de auditorias, porém será realizado pela equipe) devem ser descritas as decisões de gerenciamento de conhecimento e afins
