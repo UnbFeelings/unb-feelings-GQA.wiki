@@ -13,10 +13,10 @@
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
  * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
 
-## **:calendar: Planejamento das Auditorias (RoadMaps)**
- * [:chart_with_upwards_trend: Auditorias - Iteração 1][Auditorias - Iteração 1]
- * [:chart_with_upwards_trend: Auditorias - Iteração 2][Auditorias - Iteração 2]
- * [:chart_with_upwards_trend: Auditorias - Iteração 3][Auditorias - Iteração 3]
+## **:calendar: Planejamento das Auditorias**
+ * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 1]
+ * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 2]
+ * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 3]
 
 ## **:memo: Documentação das Auditorias**
 
@@ -25,17 +25,27 @@
 <b>:mag_right: Auditorias da Iteração 1</b>
 </summary>
 
+---
+
+#### **:arrows_counterclockwise: Ciclo ??/??**
+
 #### **:white_check_mark: Auditoria X**
- * [:pencil2: Planejamento][Planejamento da Auditoria X]
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
-#### **:arrows_counterclockwise: Auditoria Y**
- * [:pencil2: Planejamento][Planejamento da Auditoria X]
+#### **:white_check_mark: Auditoria Y**
  * [:pushpin: Resultados][Resultados da Auditoria X]
 
-#### **:arrows_counterclockwise: Auditoria Z**
- * [:pencil2: Planejamento][Planejamento da Auditoria X]
+#### **:white_check_mark: Auditoria Z**
  * [:pushpin: Resultados][Resultados da Auditoria X]
+
+---
+
+#### **:arrows_counterclockwise: Ciclo ??/??**
+
+#### **:white_check_mark: Auditoria X**
+ * [:pushpin: Resultados][Resultados da Auditoria X]
+
+---
 
 </details>
 
@@ -49,9 +59,9 @@
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
 [Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
 [Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
-[Auditorias - Iteração 1]:https://
-[Auditorias - Iteração 2]:https://
-[Auditorias - Iteração 3]:https://
+[Auditorias 1]:https://
+[Auditorias 2]:https://
+[Auditorias 3]:https://
 [Analise]:https://
 [Planejamento da Auditoria X]:https://
 [Resultados da Auditoria X]:https://
