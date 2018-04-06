@@ -1,4 +1,4 @@
-#### 1.3 ESTIMAR QUANTIDADES DE AUDITORIAS
+#### 1. ESTIMAR QUANTIDADES DE AUDITORIAS
 
 <table>
  <tbody>
@@ -20,12 +20,12 @@
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>RoadMap de Auditorias</td>
+   <td>Documento de Descrição das Auditorias Planejadas</td>
   </tr>
  </tbody>
 </table>
 
-#### 1.4 ESTIMAR DATAS DAS AUDITORIAS
+#### 2. ESTIMAR DATAS DAS AUDITORIAS
 
 <table>
  <tbody>
@@ -43,11 +43,65 @@
   </tr>
   <tr>
    <td><b>Entradas</b></td>
+   <td>N/A</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>Documento de Descrição das Auditorias Planejadas</td>
+  </tr>
+ </tbody>
+</table>
+
+#### 3. SELECIONAR OS OBJETOS DAS AUDITORIAS
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>desc.</td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>N/A</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
    <td>Lista de Objetos a serem Auditados</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>RoadMap de Auditorias</td>
+   <td>Documento de Descrição das Auditorias Planejadas</td>
+  </tr>
+ </tbody>
+</table>
+
+#### 4. SELECIONAR OS OBJETOS DAS AUDITORIAS
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>desc.</td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>N/A</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td>N/A</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>Documento de Descrição das Auditorias Planejadas</td>
   </tr>
  </tbody>
 </table>
