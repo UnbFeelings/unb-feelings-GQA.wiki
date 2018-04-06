@@ -9,41 +9,26 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 <img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Processo-de-Garantia-da-Qualidade.png">
 
 [Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Processo-de-Garantia-da-Qualidade.png)
+[Visualizar descrição]()
 
-## 2.2 Sub-Processo Programar Auditorias da Iteração
+## 2.2 Sub-Processo Planejar Auditorias do Ciclo
 
-<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Programar-Auditorias-da-Iteracao.png">
+<img src="">
 
-[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Programar-Auditorias-da-Iteracao.png)
+[Imagem Ampliável]()
+[Visualizar descrição]()
 
-## 2.3 Sub-Processo Detalhar Auditorias Programadas
+## 2.3 Sub-Processo Executar Auditoria
 
-<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Detalhar-Auditorias-Programadas.png">
+<img src="">
 
-[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Detalhar-Auditorias-Programadas.png)
+[Imagem Ampliável]()
+[Visualizar descrição]()
 
-## 2.4 Sub-Processo Executar Auditoria
+-----
 
-<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png">
+# 3. Descrição Processo Geral
 
-[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png)
-
-## 2.5 Sub-Processo Analisar Resultados
-
-<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Analisar-Resultados.png">
-
-[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Analisar-Resultados.png)
 
 [#3]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/3
 [#2]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/2
-
-
-
-
-
-
-# -----
-
-# Processo Geral
-# Planejar Auditorias do Ciclo - Link
-# Executar Auditoria - Link
