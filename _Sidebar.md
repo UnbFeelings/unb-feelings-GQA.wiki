@@ -7,7 +7,7 @@
 ## **:wrench: Ferramentas**
  * [:open_file_folder: Wiki-Github](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
  * [:open_file_folder: Google Drive](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Google-Drive)
- * [:open_file_folder: Zenhub](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Zenhub)
+ * [:open_file_folder: Zenhub](/unb-feelings-GQA/wiki/Zenhub)
 
 ## **:dart: Processos**
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
