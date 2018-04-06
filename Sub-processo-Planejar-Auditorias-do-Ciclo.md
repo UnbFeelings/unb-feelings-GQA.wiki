@@ -79,7 +79,7 @@
  </tbody>
 </table>
 
-#### 4. SELECIONAR OS OBJETOS DAS AUDITORIAS
+#### 4. ALOCAR RECURSOS (AUDITORES) ÀS AUDITORIAS
 
 <table>
  <tbody>
