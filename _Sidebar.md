@@ -2,7 +2,7 @@
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
- * [:page_facing_up: Políticas de Garantia da Qualidade][Políticas de Garantia da Qualidade]
+ * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
 
 ## **:wrench: Ferramentas**
  * [:open_file_folder: Wiki-Github](/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
