@@ -108,3 +108,84 @@ Até o presente momento a equipe de qualidade não colocou em execução este pr
   </tr>
  </tbody>
 </table>
+
+#### 1.5 Definir técnicas para cada objeto de auditoria
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td> </td>
+  </tr>
+ </tbody>
+</table>
+
+#### 1.6 Atualizar ferramentas
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td> </td>
+  </tr>
+ </tbody>
+</table>
+
+#### 1.7 Criar templates de documentação
+
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time da Garantia da Qualidade</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td> </td>
+  </tr>
+ </tbody>
+</table>
