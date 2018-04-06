@@ -50,9 +50,9 @@
 </details>
 
 ## **:bar_chart: Análise de Resultados**
- * [:page_facing_up: Análise A - ??/??][Analise]
- * [:page_facing_up: Análise B - ??/??][Analise]
- * [:page_facing_up: Análise C - ??/??][Analise]
+ * [:page_facing_up: Análise Ciclo - ??/??][Analise]
+ * [:page_facing_up: Análise Ciclo - ??/??][Analise]
+ * [:page_facing_up: Análise Ciclo - ??/??][Analise]
 
 
 
