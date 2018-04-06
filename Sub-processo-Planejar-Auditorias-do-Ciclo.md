@@ -58,7 +58,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td> Nesta atividade são selecionados os objetos para cada uma das auditorias até que não existam mais auditorias previstas para o ciclo.</td>
+   <td> Nesta atividade são selecionados os objetos para cada uma das auditorias até que não existam mais auditorias previstas para o ciclo. É nesta atividade que se define o grau de complexidade da auditoria, uma vez que técnicas e critérios de avaliação para cada objeto já foram definidas no Processo de Preparação para GQA.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
