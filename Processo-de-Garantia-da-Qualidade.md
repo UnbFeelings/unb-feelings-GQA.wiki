@@ -18,7 +18,7 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 [Imagem Ampliável]()
 
-[Visualizar descrição]()
+[Visualizar descrição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo)
 
 ## 2.3 Sub-Processo Executar Auditoria
 
@@ -26,7 +26,7 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 [Imagem Ampliável]()
 
-[Visualizar descrição]()
+[Visualizar descrição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria)
 
 -----
 
@@ -36,11 +36,11 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 ## 3.1 Sub-processo - Planejar Auditorias do Ciclo
 
-> Neste sub-processo será feito o planejamento das auditorias de um determinado ciclo, onde se terá uma lista de objetos que serão auditados e a partir desses objetos será determinado a quantidade de auditorias que serão feitas assim como suas respectivas datas e alocamento dos recursos para cada auditoria. Para visualização mais detalhada [clique aqui]().
+> Neste sub-processo será feito o planejamento das auditorias de um determinado ciclo, onde se terá uma lista de objetos que serão auditados e a partir desses objetos será determinado a quantidade de auditorias que serão feitas assim como suas respectivas datas e alocamento dos recursos para cada auditoria. Para visualização mais detalhada [clique aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo).
 
 ## 3.2 Sub-processo - Executar Auditoria
 
-> Neste sub-processo será feito a preparação, execução e comunicação das não conformidades encontradas para os responsáveis. Para visualização mais detalhada [clique aqui]().
+> Neste sub-processo será feito a preparação, execução e comunicação das não conformidades encontradas para os responsáveis. Para visualização mais detalhada [clique aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria).
 
 ## 3.3 Atividade - Consolidar resultados do ciclo
 
