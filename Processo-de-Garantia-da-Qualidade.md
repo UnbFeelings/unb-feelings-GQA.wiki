@@ -1,4 +1,4 @@
-# Issue: [#3][#3], [#2][#2]
+# Issue: [#3][#3], [#2][#2], [#16][#16]
 
 # 1. Introdução
 Este artefato tem por objetivo disponibilizar o processo de garantia da qualidade modelado pela equipe responsável por este projeto, a explicação das atividades e sub processos destes estão disponíveis no documento de [Descrição do Processo](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo).
@@ -35,3 +35,4 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 [#3]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/3
 [#2]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/2
+[#16]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/16
