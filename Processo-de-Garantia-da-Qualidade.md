@@ -39,6 +39,32 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 ## 3.3 Atividade - Consolidar resultados do ciclo
 ## 3.4 Atividade - Mudar time de GQA
 
+<table>
+ <tbody>
+  <tr>
+   <td><b>Descrição</b></td>
+   <td>Nesta atividade, ocorre a mudança de times na disciplina.</td>
+  </tr>
+  <tr>
+   <td><b>Responsáveis</b></td>
+   <td>Alta gerência</td>
+  </tr>
+  <tr>
+   <td><b>Envolvidos</b></td>
+   <td>Time de GQA, Time de desenvolvimento, Time de Processo</td>
+  </tr>
+  <tr>
+   <td><b>Entradas</b></td>
+   <td>----</td>
+  </tr>
+  <tr>
+   <td><b>Saídas</b></td>
+   <td>----</td>
+  </tr>
+ </tbody>
+</table>
+
+
 [#3]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/3
 [#2]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/2
 [#16]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/16
