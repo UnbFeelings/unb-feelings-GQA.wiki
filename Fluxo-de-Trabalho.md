@@ -1,5 +1,7 @@
 ### 1. Processo de Fluxo de Trabalho
 
+**IMPORTANTE:** este processo é executado uma única vez pela equipe inicial de GQA. Este fato é justificado para garantir que as novas equipes não retirem os padrões estabelecidos afim de amenizar a rigidez e coerência de auditorias.
+
 #### 1.1 Definir Ferramentas da equipe de GQA
 
 <table>
