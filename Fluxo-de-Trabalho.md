@@ -114,7 +114,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td> </td>
+   <td>Atividade onde a equipe de GQA irá definir quais as técnicas a serem utilizadas em suas auditorias (checklist, entrevistas ou verificação de documentos) para que sejam concretizados documentos para gerar feedback da auditoria. Podem ser utilizadas mais de um tipo de técnica na auditoria, para que seja observado o máximo possível de não conformidades.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -126,11 +126,11 @@
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td> </td>
+   <td>Critérios de avaliação e Lista de objetos a serem auditados.</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td> </td>
+   <td>Técnicas de auditoria</td>
   </tr>
  </tbody>
 </table>
@@ -141,7 +141,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td> </td>
+   <td>Uma vez que as ferramentas de auditoria são definidas é possível que seja necessário atualizar tais ferramentas pela percepção de pouca utilidade, ou ainda o surgimento de novas demandas e consequentemente novas ferramentas para auditar as equipes.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -153,11 +153,11 @@
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td> </td>
+   <td>Artefato de ferramentas</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td> </td>
+   <td>Artefato de ferramentas (atualizado)</td>
   </tr>
  </tbody>
 </table>
@@ -168,7 +168,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td> </td>
+   <td>Esta atividade tem como necessidade garantir um padrão de escrita de alguns documentos, além de estabelecer tópicos importantes aos auditores e as equipes de desenvolvimento.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -180,11 +180,11 @@
   </tr>
   <tr>
    <td><b>Entradas</b></td>
-   <td> </td>
+   <td>-</td>
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td> </td>
+   <td>Template de documentos</td>
   </tr>
  </tbody>
 </table>
