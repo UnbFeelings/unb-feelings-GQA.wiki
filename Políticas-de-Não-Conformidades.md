@@ -38,6 +38,7 @@ Refere-se a questão do tempo que existe para resolver uma problema. Deve ser an
 
 ### Tendência
 Representa o potencial de crescimento do problema e sua probabilidade de ficar mais complexo com o decorrer do tempo. É necessário avaliar a tendência de evolução da situação problemática no decorrer do tempo. 
+
 |               Valor |           Descrição           |       Significado      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
 | 1 |   Desaparece  | Com o passar do tempo não tem impacto, pode até desaparecer|
