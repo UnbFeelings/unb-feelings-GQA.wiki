@@ -17,4 +17,4 @@ As não conformidades identificadas devem ser comunicadas ao restante da equipe 
 
 ## 2.2 Template de Registro de ````Issue```` de Não Conformidade
 
-As issues de não conformidades devem ser registradas com segundo o modelo disponível em [Template para Issue de Não Conformidade](https://github.com/UnbFeelings/unb-feelings-GQA/issues/23)
+As issues de não conformidades devem ser registradas segundo o modelo disponível em [Template para Issue de Não Conformidade](https://github.com/UnbFeelings/unb-feelings-GQA/issues/23)
