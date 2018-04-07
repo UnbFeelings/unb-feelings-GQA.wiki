@@ -52,4 +52,17 @@ Representa o potencial de crescimento do problema e sua probabilidade de ficar m
 
 ## 4 - Sugestão de melhoria da não conformidade
 
+Ao serem identificadas NC's, o auditor ou o resposável pela sua identificação, deverão ou poderão propor as devidas medidas a serem tomadas para que a NC possa ser resolvida da melhor forma possível. É importante destacar que apesar da sugestão proposta, a equipe poderá se utilizar de outros meios para resolvê-la, desde que estejam adequadas ao processo e as políticas da empresa.
+
 ## 5 - Forma de comunicação da não conformidade
+
+Após a identificação e detalhamento da Não Conformidade, preenchendo o Template de Não Conformidade, deve ser realizada sua comunicação à equipe responsável por solucioná-la.
+
+Para isso deverá ser criada uma ````issue```` no repositório daquela equipe, e descrevê-la da seguinte maneira:
+
+- O título da ````issue```` deve possuir o mesmo título da Não Conformidade
+- A descrição deve ser composta pelo detalhamento da issue
+- Adicionar a label ````Não Conformidade````
+- Atribuir o responsável por resolver a NC
+- Atribuir um ou mais revisores, que acompanharão a resolução da NC
+- Atribuir a complexidade da NC no campo **Estimate** (Visível apenas pelo ZenHub)
