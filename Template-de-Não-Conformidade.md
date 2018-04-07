@@ -14,3 +14,7 @@ As não conformidades identificadas devem ser comunicadas ao restante da equipe 
 | **Complexidade** | Nível de dificuldade associado para resolver a **NC** |
 | **Recomendações** | Sugestões para resolver a **NC** |
 | **Prazo** | Data limite para resolução da **NC** |
+
+## 2.2 Template de Registro de ````Issue```` de Não Conformidade
+
+As issues de não conformidades devem ser registradas com segundo o modelo disponível em [Template para Issue de Não Conformidade](https://github.com/UnbFeelings/unb-feelings-GQA/issues/23)
