@@ -6,7 +6,7 @@ Este documento descreve como as **Não Conformidades - NC** encontradas em audit
 Uma não conformidade é o não atendimento de um requisito pré-estabelecido. Isso pode acontecer devido ao não seguimento ou até mesmo a utilização de maneira errônea do processo. Uma NC também pode ser influenciada tanto por fatores internos quanto externos, pois é necessário que tudo ocorra como o que foi planejado para o processo e isso não é algo que está totalmente sobre o controle da empresa. O não atendimento de uma demanda do cliente pode ser também caracterizado como uma NC, pois isso impacta em todo o processo de desenvolvimento da empresa.
 
 ## 2 - Complexidade de uma não conformidade
-Exitem diferentes tipos de não conformidade e não é descrito na ISO XXXX como definir a complexidade de uma NC, por este motivo o grupo de GQA decidiu adotar uma metodologia muito utilizado em empresas para definir qual é a complexidade de uma falha ou erro. 
+Exitem diferentes tipos de não conformidade e não é descrito na ISO 12507 como definir a complexidade de uma NC, por este motivo o grupo de GQA decidiu adotar uma metodologia muito utilizado em empresas para definir qual é a complexidade de uma falha ou erro. 
 
 Será utilizado a matriz de GUT, são os acrônimos para gravidade, urgência e tendência. Está técnica foi desenvolvida por Charles H. Kepner e Benjamin B. Torgoe em 1981, o principal objetivo desta técnica de qualidade é definir prioridades para executar o que deve ser feito primeiro. O time de qualidade irá utilizar uma matriz GUT adaptada para poder decidir qual será o tempo necessário para a correção de uma NC. A utilização desta técnica é para tornar mais objetiva e racional a determinação do tempo de correção de uma NC.
 
@@ -53,11 +53,21 @@ Representa o potencial de crescimento do problema e sua probabilidade de ficar m
 
 |               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
-| NC 01  | 5    | 5 | 5 | 75 |
+| NC 01  | 5    | 5 | 5 | 125 |
 
 
   
 ## 3 - Tempo para resolução de uma não conformidade
+O tempo de resolução de uma NC será derivado do valor que foi obtido do GUT da mesma. Segue abaixo a tabela representando quantos dias serão necessário para resolução.
+
+
+|               Pontuação GUT |           Descrição           |       Dias para Resoluçao      |
+|:---------------------------------:|:-------------------------:|:-----------------:|
+| 80 - 125 |   Problemas graves que são de grande impactos e devem ser resolvidos urgentes | 1 dia |
+| 31 - 79 |   Problemas medianos que devem que causam impactos, mas podem posuem um prazo maior para serem resolvidos  | 3 dias|
+| 1 - 30 |   Problemas simples que não tem grande impacto na empresa e podem ser resolvidos em um prazo maior  | 5 dias|
+
+
 
 ## 4 - Sugestão de melhoria da não conformidade
 
