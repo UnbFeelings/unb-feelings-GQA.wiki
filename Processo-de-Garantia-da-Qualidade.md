@@ -14,17 +14,17 @@ Este artefato tem por objetivo disponibilizar o processo de garantia da qualidad
 
 ## 2.2 Sub-Processo Planejar Auditorias do Ciclo
 
-<img src="">
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Planejar-Auditorias-do-Ciclo.png">
 
-[Imagem Ampliável]()
+[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Planejar-Auditorias-do-Ciclo.png)
 
 [Visualizar descrição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo)
 
 ## 2.3 Sub-Processo Executar Auditoria
 
-<img src="">
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png">
 
-[Imagem Ampliável]()
+[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png)
 
 [Visualizar descrição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria)
 
