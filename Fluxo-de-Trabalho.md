@@ -60,7 +60,7 @@
  </tbody>
 </table>
 
-#### 1.3 Analisar Processo
+#### 1.3 Analisar Artefatos
 
 <table>
  <tbody>
