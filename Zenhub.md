@@ -24,7 +24,7 @@ Para visualizar no ZenHub é necessário baixar o plugin no navegador.
 
 ### _How_?
 
--
+O modo como esta ferramenta será utilizada está descrito no Artefato [Estrutura Organizacional e de Trabalho](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho).
 
 ### _How much_?
 
