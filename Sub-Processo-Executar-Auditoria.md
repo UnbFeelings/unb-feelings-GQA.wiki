@@ -1,4 +1,11 @@
-#### 1 - PREPARAR EXECUÇÃO DA AUDITORIA
+## 1. Sub Processo Executar Auditoria
+
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png">
+
+[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Executar-Auditoria.png)
+
+## 2. Descrição
+#### 2.1. PREPARAR EXECUÇÃO DA AUDITORIA
 
 <table>
  <tbody>
@@ -25,7 +32,7 @@
  </tbody>
 </table> 
 
-#### 2 - EXECUTAR O PLANO DE AUDITORIA
+#### 2.2. EXECUTAR O PLANO DE AUDITORIA
 
 <table>
  <tbody>
@@ -55,7 +62,7 @@
  </tbody>
 </table>
 
-#### 3 - REGISTRAR RESULTADOS
+#### 2.3. REGISTRAR RESULTADOS
 
 <table>
  <tbody>
@@ -82,7 +89,7 @@
  </tbody>
 </table> 
 
-#### 4 - REPORTAR NÃO CONFORMIDADES AO GERENTE DE PROJETO DA ÁREA
+#### 2.4. REPORTAR NÃO CONFORMIDADES AO GERENTE DE PROJETO DA ÁREA
 
 <table>
  <tbody>
@@ -109,7 +116,7 @@
  </tbody>
 </table> 
 
-#### 5 - REPORTAR NÃO CONFORMIDADES RECORRENTES À ALTA GERÊNCIA
+#### 2.5. REPORTAR NÃO CONFORMIDADES RECORRENTES À ALTA GERÊNCIA
 
 <table>
  <tbody>
