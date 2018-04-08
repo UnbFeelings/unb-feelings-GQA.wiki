@@ -21,11 +21,11 @@ O sub processo de execução da auditoria pode ser visto a seguir: [Descrição 
 
 <p align="justify">Vale ressaltar que esses resultados serão gerados individualmente por cada auditor, gerando assim, em uma mesma auditoria N resultados brutos.Estes N resultados são utilizados posteriormente para gerar um resultado consolidado do que foi observado, este será descrito a seguir.
 
-<p align="justify">Estes são repassados ao gerente de projeto logo após a execução da auditoria.
+<p align="justify">Estes devem ser disponibilizados na wiki do projeto logo após a execução da auditoria, sendo assim possível o acesso aos mesmos pelas partes interessadas.
 
 
 ##### 1.2. Resultado de auditoria consolidado
 
-Após a finalização da execução da auditoria, cada auditor deve passar seus resultados para uma ferramenta que centralizará os resultados e haverá um integrante do Time de GQA responsável para organizá-las da melhor maneira o possível.
+<p align="justify">Após a finalização da execução da auditoria, cada auditor deve passar seus resultados para uma ferramenta que centralizará os resultados e haverá um integrante do Time de GQA responsável para organizá-las da melhor maneira o possível.
 
-Esse resultado consolidado deverá respeitar o template padrão(que pode ser visualizado [AQUI]),e conter todas as informações obtidas pelos auditores após uma análise. 
+<p align="justify">Esse resultado consolidado deverá respeitar o template padrão(que pode ser visualizado [AQUI]),e conter todas as informações obtidas pelos auditores após uma análise.Além de seguir o template o mesmo deve ser disponibilizado na wiki do projeto, para que todas as partes interessadas no mesmo tenham acesso.
