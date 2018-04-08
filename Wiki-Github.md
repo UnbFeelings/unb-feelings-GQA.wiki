@@ -22,7 +22,7 @@ Terá acesso a visualização no seguinte endereço eletrônico: [wiki](https://
 
 ### _How_?
 
--
+Será utilizada para armazenar os dados referentes a equipe de GQA de forma organizada, facilitando o acesso e a análise destes. Desse forma, serão criadas páginas e sessões correspondentes a necessidade de armazenamento e compartilhamento das informações. 
 
 ### _How much_?
 
