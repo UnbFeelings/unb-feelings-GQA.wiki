@@ -1,4 +1,12 @@
-#### 1. ESTIMAR QUANTIDADES DE AUDITORIAS
+## 1. Sub processo Planejar Auditorias do Ciclo
+
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Planejar-Auditorias-do-Ciclo.png">
+
+[Imagem Ampliável](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Sub-Processo-Planejar-Auditorias-do-Ciclo.png)
+
+## 2. Descrição
+
+#### 2.1. ESTIMAR QUANTIDADES DE AUDITORIAS
 
 <table>
  <tbody>
@@ -25,7 +33,7 @@
  </tbody>
 </table>
 
-#### 2. ESTIMAR DATAS DAS AUDITORIAS
+#### 2.2. ESTIMAR DATAS DAS AUDITORIAS
 
 <table>
  <tbody>
@@ -52,7 +60,7 @@
  </tbody>
 </table>
 
-#### 3. SELECIONAR OS OBJETOS DAS AUDITORIAS
+#### 2.3. SELECIONAR OS OBJETOS DAS AUDITORIAS
 
 <table>
  <tbody>
@@ -79,7 +87,7 @@
  </tbody>
 </table>
 
-#### 4. ALOCAR RECURSOS(AUDITORES) ÀS AUDITORIAS
+#### 2.4. ALOCAR RECURSOS(AUDITORES) ÀS AUDITORIAS
 
 <table>
  <tbody>
