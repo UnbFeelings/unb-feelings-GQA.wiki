@@ -15,6 +15,8 @@
 
 ## **:dart: Processos**
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
+   * [:mag_right: Planejar Auditorias do Ciclo][Planejar Auditorias do Ciclo]
+   * [:mag_right: Executar Auditoria][Executar Auditoria]
  * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
 
 ## **:calendar: Planejamento das Auditorias**
@@ -71,3 +73,5 @@
 [Resultados da Auditoria X]:https://
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
 [Políticas de Garantia da Qualidade]:https://
+[Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
+[Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
