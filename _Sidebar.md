@@ -3,9 +3,10 @@
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
-   * [:page_facing_up: Políticas de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades)
- * :page_facing_up: Templates
-   * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
+   * [:page_facing_up: Políticas de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) 
+
+## **:scroll: Templates**
+  * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
 
 ## **:wrench: Ferramentas**
  * [:open_file_folder: Wiki-Github](/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
