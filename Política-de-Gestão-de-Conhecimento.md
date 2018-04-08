@@ -1,9 +1,9 @@
 -------
 [1. Gestão de Conhecimento](#1-gestão-de-conhecimento)
 
-  [1.1. Resultado bruto de auditoria](#1.1-resultado-bruto-de-auditoria)
+[2. Como será realizada](#2-como-será-realizada)
 
-  [1.2. Resultado de auditoria consolidado](#1.2-resultado-de-auditoria-consolidado)
+[3. Resultado de auditoria consolidado](#3-resultado-de-auditoria-consolidado)
 
 -------
 
@@ -15,11 +15,20 @@
 
 <p align="justify">Assim para abrangir esse importante recurso, a equipe de garantia de qualidade optou por realizar algumas atividades para que o conhecimento obtido dessa área seja repassada a próxima equipe sem dificuldades.
 
-##### 1.1. Resultado bruto de auditoria
+#### 2. Como será realizada
 
-<p align="justify">
+<p align="justify"> A gestão de conhecimento foi planejada para ser realizada utilizando alguns meios.Um primeiro meio utilizado é uma reunião com a próxima equipe que irá desempenhar o papel, repassando aos mesmos o conhecimento obtido e necessário para o prosseguimento do desempenho dessa função.
 
+<p align="justify"> O segundo meio para essa gestão é a utilização de alguns artefatos que poderão ser visualizados pela próxima equipe.Nesses artefatos temos os processos desenhados pela equipe, que podem ser divididos em duas categorias principais: Processo de auditor e Processo normal. 
 
-##### 1.2. Resultado de auditoria consolidado
+#### 3. Processos
 
-<p align="justify">
+##### 3.1. Processo Normal
+
+<p align="justify"> Este processo refere-se ao processo utilizado pela equipe para a realização da garantia da qualidade, em outras palavras, é o fluxo de trabalho definido pela equipe de garantia da qualidade.
+
+<p align="justify"> O mesmo é útil para a compreensão do histórico, até a realização das auditorias.
+
+##### 3.2. Processo do auditor
+
+<p align="justify"> O processo do auditor refere-se as atividades desempenhadas pelo papel de auditor, podendo essas serem dividas em três categorias gerais: preparação para a realização da auditoria, execução da auditoria, atividades pós auditoria.
