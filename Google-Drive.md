@@ -21,11 +21,11 @@ Os formulários serão criados no Drive para o **checklist** e eventuais entrevi
 
 ### _Where_?
 
-Terá acesso a visualização no seguinte endereço eletrônico: drive (ou apenas os membros do projeto)
+Terá acesso a visualização no seguinte endereço eletrônico: drive (ou apenas os membros do projeto).
 
 ### _How_?
 
--
+Quando houver a necessidade de compartilhar arquivos, bem como armazenar dados referentes somente a equipe de GQA, será necessário utilizar esta ferramenta, seja criando pastas e documentos ou inserindo arquivos compartilhados.
 
 ### _How much_?
 
