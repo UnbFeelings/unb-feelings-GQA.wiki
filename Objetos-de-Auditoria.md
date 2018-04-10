@@ -8,14 +8,14 @@
 - [Backlog Validado][backlog-validado]
 - [Backlog Refinado][backlog-refinado]
 
---
+---
 
 ## Atividade Planejar Release
 - [Backlog da Release][planejar-release]
 - [Planejamento de Auditorias][planejar-release] -> Nosso, provavelmente não será auditado.
 - [Planejamento de Treinamentos][planejar-release]
 
---
+---
 
 ## Subprocesso Desenvolvimento
 - [Backlog da Sprint][planejar-sprint]
@@ -23,6 +23,8 @@
 - [Incremento de software][desenvolver]
 - [Backlog da Release Refinado][revisar]
 - [Relatório da Retrospectiva][retrospectiva]
+
+---
 
 [lista-informal]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2211-elicitar-requisitos
 [requisitos]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2212-analisar-requisitos
