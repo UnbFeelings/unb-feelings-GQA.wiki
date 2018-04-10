@@ -42,4 +42,4 @@
 * Medição e Análise
 
 [#19]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/19
-[#19]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/24
+[#24]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/24
