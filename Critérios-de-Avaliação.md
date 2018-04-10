@@ -40,11 +40,34 @@
 
 #### Planejamento de Treinamentos
 
+* Uma necessidade deve ser identificada para a execução de um treinamento.
+* O objetivo do treinamento deve ser definido.
+* O planejamento de treinamentos deve existir.
+* O treinamento deve ter descrição do que será ministrado.
+* Cada treinamento deve ter o responsável definido.
+* Cada treinamento deve ter data definida.
+* As ferramentas utilizadas devem ser definidas.
+* O treinamento foi realizado conforme o previsto?
+
 ### 1.3. Subprocesso Desenvolvimento
 
 #### Backlog da Sprint
 
+* O backlog da release deve existir.
+* O backlog da sprint deve existir.
+* O backlog da sprint deve conter as histórias de usuário da sprint em questão.
+* As histórias de usuário devem ser escritas em voz de usuário. (Eu, como ..., desejo ... para ...).
+* As histórias de usuário devem ter critérios de aceitação.
+* As histórias de usuário devem estar pontuadas.
+* As histórias de usuário devem ser referentes a features levantadas.
+* As histórias de usuário devem ser alocadas aos integrantes do time.
+
 #### Testes de Software
+
+* Devem existir testes.
+* A cobertura de testes deve estar de acordo com o que foi definido pelo plano de medição.
+* Os testes devem ser feitos em paralelo com o desenvolvimeto das funcionalidades.
+* Deve existir, nos repositórios de desenvolvimeto, uma indicação da % de cobertura de testes .
 
 #### Incremento de software
 
