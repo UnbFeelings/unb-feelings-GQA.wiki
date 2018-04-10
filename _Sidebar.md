@@ -10,7 +10,7 @@
   * [:clipboard: Critérios de Avaliação e Técnicas de Auditoria][criterios-de-avaliacao]
 
 ## **:scroll: Templates**
-  * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
+  * [:bookmark_tabs: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
 
 ## **:wrench: Ferramentas**
  * [:open_file_folder: Wiki-Github](/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
