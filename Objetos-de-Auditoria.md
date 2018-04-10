@@ -12,7 +12,6 @@
 
 ## Atividade Planejar Release
 - [Backlog da Release][planejar-release]
-- [Planejamento de Auditorias][planejar-release] -> Nosso, provavelmente não será auditado.
 - [Planejamento de Treinamentos][planejar-release]
 
 ---
