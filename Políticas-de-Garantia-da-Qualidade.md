@@ -29,10 +29,17 @@ Os templates da documentação feita na execução do processo, seja ela resulta
 
 Os resultados brutos da auditoria serão registrados pelo auditor que a está realizando, durante sua execução,em ferramenta e template definidos de acordo com a técnica que será realizada e o objeto que será auditado. Faz parte desse resultado também as não conformidades encontradas e sugestões de soluções. Cada auditoria deve ser mapeada por meio dos seus resultados. 
 
+[Template para registro de checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+
+[Template para registro de entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
+
+
 #### 2.2. Política de Registro de Resultados Consolidados
 [Descrição da Atividade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria#3---registrar-resultados)
 
 Após a finalização da execução da auditoria, cada auditor deve passar seus resultados para uma ferramenta que centralizará os resultados e haverá um integrante do Time de GQA responsável para organizá-las da melhor maneira o possível.
+
+[Template para registro de resultado da auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-Resultado-Da-Auditoria)
 
 #### 2.3 Política de Consolidação dos Resultados
 
