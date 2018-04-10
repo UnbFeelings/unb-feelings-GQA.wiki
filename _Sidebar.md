@@ -7,7 +7,7 @@
    * [:page_facing_up: Políticas de Resultados da Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Resultados-da-Auditoria)
    * [:page_facing_up: Políticas de Gestão de Conhecimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Gest%C3%A3o-de-Conhecimento)  
 * [:page_facing_up: Objetos de Auditoria][objetos-de-auditoria]
-* [:page_facing_up: Critérios de Avaliação][criterios-de-avaliacao]
+  * [:page_facing_up: Critérios de Avaliação][criterios-de-avaliacao]
 
 ## **:scroll: Templates**
   * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
