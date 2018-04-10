@@ -25,6 +25,19 @@
 
 ---
 
+# Medição e Análise
+
+- [Plano de medição][Plano de medição]
+- [Plano de medição Refinado][Plano de medição Refinado]
+- [Métricas de Processo][Métricas de Processo]
+- [Métricas de Código][Métricas de Código]
+- [Documentação da análise das Métricas][Documentação da análise das Métricas]
+- [Relatório de Desempenho][Relatório de Desempenho]
+- [Relatório Final][Relatório Final]
+- [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto]
+
+----
+
 [lista-informal]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2211-elicitar-requisitos
 [requisitos]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2212-analisar-requisitos
 [backlog]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2214-documentar-requisitos
@@ -36,6 +49,15 @@
 [testar]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-testar
 [desenvolver]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2113-desenvolver
 [retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2115-realizar-retrospectiva-
+
+[Plano de medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#311-planejar-medi%C3%A7%C3%B5es
+[Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#312-atividade-definir-medi%C3%A7%C3%B5es
+[Métricas de Processo]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#313-atividade-coletar-m%C3%A9tricas-do-processo
+[Métricas de Código]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#314-atividade-coletar-m%C3%A9tricas-do-c%C3%B3digo
+[Documentação da análise das Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#315-atividade-analisar-m%C3%A9tricas
+[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-atividade-gerar-relat%C3%B3rio
+[Relatório Final]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#317-atividade-relat%C3%B3rio-final-de-medi%C3%A7%C3%A3o
+[Melhoria da qualidade do processo ou do produto]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-atividade-a%C3%A7%C3%A3o-referente-%C3%A0-valor-de-m%C3%A9trica-insatisfat%C3%B3rio
 
 [#19]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/19
 [#25]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/25
