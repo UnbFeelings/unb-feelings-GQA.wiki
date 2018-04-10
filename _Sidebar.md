@@ -4,6 +4,7 @@
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
    * [:page_facing_up: Políticas de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) 
+* [:page_facing_up: Objetos de Auditoria][objetos-de-auditoria]
 
 ## **:scroll: Templates**
   * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
@@ -75,3 +76,4 @@
 [Políticas de Garantia da Qualidade]:https://
 [Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
 [Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
+[objetos-de-auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Objetos-de-Auditoria
