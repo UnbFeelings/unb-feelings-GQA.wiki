@@ -12,6 +12,7 @@
 ## **:scroll: Templates**
   * [:bookmark_tabs: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
   * [:bookmark_tabs: Template de Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+  * [:bookmark_tabs: Template de Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
 ## **:wrench: Ferramentas**
  * [:open_file_folder: Wiki-Github](/UnbFeelings/unb-feelings-GQA/wiki/Wiki-Github)
