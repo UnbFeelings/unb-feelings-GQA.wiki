@@ -3,11 +3,11 @@
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
-   * [:page_facing_up: Políticas de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades)
-   * [:page_facing_up: Políticas de Resultados da Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Resultados-da-Auditoria)
-   * [:page_facing_up: Políticas de Gestão de Conhecimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Gest%C3%A3o-de-Conhecimento)  
+   * [:clipboard: Políticas de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades)
+   * [:clipboard: Políticas de Resultados da Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Resultados-da-Auditoria)
+   * [:clipboard: Políticas de Gestão de Conhecimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Gest%C3%A3o-de-Conhecimento)  
 * [:page_facing_up: Objetos de Auditoria][objetos-de-auditoria]
-  * [:page_facing_up: Critérios de Avaliação][criterios-de-avaliacao]
+  * [:clipboard: Critérios de Avaliação e Técnicas de Auditoria][criterios-de-avaliacao]
 
 ## **:scroll: Templates**
   * [:page_facing_up: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
