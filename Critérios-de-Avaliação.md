@@ -32,11 +32,24 @@
 
 #### Backlog Validado
 
+* Existe o backlog?
+* O backlog foi derivado a partir da lista de necessidades do cliente?
+* O backlog foi validado com o cliente?
+* O backlog foi aprovado
+
 #### Backlog Refinado
+
+* Foram levantados os requisitos?
+* O cliente foi expôs os requisitos?
 
 ### 1.2. Atividade Planejar Release
 
 #### Backlog da Release
+
+* Foram mapeados épicos?
+* Foram mapeados features?
+* O cliente validou os épicos?
+* O cliente validou os features?
 
 #### Planejamento de Treinamentos
 
