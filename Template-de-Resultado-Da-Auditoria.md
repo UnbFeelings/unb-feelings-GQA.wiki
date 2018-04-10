@@ -1,11 +1,11 @@
 ## 1. Resultado da Auditoria
-O resultado da Auditoria é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
+<p align="justify">O resultado da Auditoria é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
 
 ## 2. Template para o Resultado da Auditoria
 
 ### 2.1 Informações iniciais
 
-Inicialmente o resultado da auditoria deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
+<p align="justify">Inicialmente o resultado da auditoria deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
 
 <table>
   <tr>
@@ -32,7 +32,7 @@ Inicialmente o resultado da auditoria deve possuir informações básicas relaci
 
 ### 2.2 Objetos auditados
 
-O segundo tópico do documento deve conter uma lista de todos os objetos que foram auditados, assim como uma explicação do porque este objeto ter sido escolhido para auditoria neste momento.Essa informação deve ser registrada em uma tabela neste formato:
+<p align="justify">O segundo tópico do documento deve conter uma lista de todos os objetos que foram auditados, assim como uma explicação do porque este objeto ter sido escolhido para auditoria neste momento.Essa informação deve ser registrada em uma tabela neste formato:
 
 <table>
   <tr>
@@ -51,7 +51,7 @@ O segundo tópico do documento deve conter uma lista de todos os objetos que for
 
 ### 2.3 Técnicas Utilizadas
 
-Após a lista de objetos de auditoria, deverá existir uma tabela contendo as técnicas utilizadas para objeto de auditoria, assim como um link para o template padrão utilizado para cada técnica durante a auditoria.Essa tabela será no seguinte formato:
+<p align="justify">Após a lista de objetos de auditoria, deverá existir uma tabela contendo as técnicas utilizadas para objeto de auditoria, assim como um link para o template padrão utilizado para cada técnica durante a auditoria.Essa tabela será no seguinte formato:
 
 <table>
   <tr>
@@ -71,10 +71,10 @@ Após a lista de objetos de auditoria, deverá existir uma tabela contendo as t�
 
 ### 2.4 Auditores
 
-Este tópico deve conter a lista de todos os auditores alocados para a realização das auditorias nos objetos selecionados, e um link para o Resultado Bruto gerado por cada um dos mesmos.
+<p align="justify">Este tópico deve conter a lista de todos os auditores alocados para a realização das auditorias nos objetos selecionados, e um link para o Resultado Bruto gerado por cada um dos mesmos.
 O link para o resultado bruto é importante pois este vai conter as não conformidades encontradas por cada um dos auditores, assim como a definição de prazos para resolução e propostas de melhoria.
 
-Essas informações devem ser apresentadas por meio de uma tabela no seguinte formato: 
+<p align="justify">Essas informações devem ser apresentadas por meio de uma tabela no seguinte formato: 
 
 <table>
   <tr>
@@ -92,7 +92,7 @@ Essas informações devem ser apresentadas por meio de uma tabela no seguinte fo
 </table>
 
 ### 2.5 Resumo das Não Conformidades
-Este tópico irá conter todas as não conformidades levantadas pelos auditores sendo apresentadas de forma resumida e clara.As mesmas devem ser disponibilizadas no seguinte formato:
+<p align="justify">Este tópico irá conter todas as não conformidades levantadas pelos auditores sendo apresentadas de forma resumida e clara.As mesmas devem ser disponibilizadas no seguinte formato:
 
 <table>
   <tr>
@@ -113,7 +113,7 @@ Este tópico irá conter todas as não conformidades levantadas pelos auditores 
 
 ### 2.6 Não conformidades não solucionadas
 
-Durante o processo de auditorias, as não conformidades encontradas são identificadas e sugestões de solução são apresentadas.Este tópico contém as não conformidades levantadas que não foram solucionadas no prazo determinado.
+<p align="justify">Durante o processo de auditorias, as não conformidades encontradas são identificadas e sugestões de solução são apresentadas.Este tópico contém as não conformidades levantadas que não foram solucionadas no prazo determinado.
 
 Estas serão apresentadas no seguinte formato:
 
@@ -136,16 +136,14 @@ Estas serão apresentadas no seguinte formato:
 
 ### 2.7 Propostas de Melhoria levantadas pela equipe de qualidade
  
-A equipe de garantia da qualidade possui um conhecimento a cerca da organização que permite realizar propostas de melhorias em alguns pontos que forem observados.Essas propostas podem ser relacionadas a atividades,artefatos gerados pelo processo, práticas adotadas pelas outras equipes, assim como propostas gerais para bom andamento do projeto.
+<p align="justify">A equipe de garantia da qualidade possui um conhecimento a cerca da organização que permite realizar propostas de melhorias em alguns pontos que forem observados.Essas propostas podem ser relacionadas a atividades,artefatos gerados pelo processo, práticas adotadas pelas outras equipes, assim como propostas gerais para bom andamento do projeto.
 
 Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
 
 ### 2.8 Parecer do revisor
 
-Um breve parecer do revisor do revisor a cerca das dificuldades encontradas pela equipe de garantia da qualidade para a realização das atividades necessárias, assim como outras considerações consideradas importantes de serem feitas.
+<p align="justify">Um breve parecer do revisor do revisor a cerca das dificuldades encontradas pela equipe de garantia da qualidade para a realização das atividades necessárias, assim como outras considerações consideradas importantes de serem feitas.
  
 ### 2.9 Anexos
 
-## 3. Referências
-
-> Checklist para auditoria ISO 9001:2008 - Modelo disponível em - <https://qualidadenapratica.wordpress.com/2011/05/26/checklist-para-auditoria-iso-90012008-modelo/> Acesso 09/04/2018
+Anexos considerados importantes.
