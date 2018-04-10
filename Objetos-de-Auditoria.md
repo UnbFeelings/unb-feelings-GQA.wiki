@@ -6,15 +6,17 @@
 - [Requisitos][requisitos]
 - [Backlog][backlog]
 - [Backlog Validado][backlog-validado]
-- [Backlog Refinado][backlog-refinado] -> Nem sempre irá ocorrer.
+- [Backlog Refinado][backlog-refinado]
 
 --
+
 ## Atividade Planejar Release
 - [Backlog da Release][planejar-release]
 - [Planejamento de Auditorias][planejar-release] -> Nosso, provavelmente não será auditado.
 - [Planejamento de Treinamentos][planejar-release]
 
 --
+
 ## Subprocesso Desenvolvimento
 - [Backlog da Sprint][planejar-sprint]
 - [Testes de Software][testar]
