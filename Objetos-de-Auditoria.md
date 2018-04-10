@@ -1,7 +1,7 @@
-# Issue [#19][#19], [#25][#25]
+# Issue [#25][#25]
 
-# Desenvolvimento
-## Subprocesso Requisitos
+## Desenvolvimento
+### Subprocesso Requisitos
 - [Lista informal de requisitos][lista-informal]
 - [Requisitos][requisitos]
 - [Backlog][backlog]
@@ -10,13 +10,13 @@
 
 ---
 
-## Atividade Planejar Release
+### Atividade Planejar Release
 - [Backlog da Release][planejar-release]
 - [Planejamento de Treinamentos][planejar-release]
 
 ---
 
-## Subprocesso Desenvolvimento
+### Subprocesso Desenvolvimento
 - [Backlog da Sprint][planejar-sprint]
 - [Testes de Software][testar]
 - [Incremento de software][desenvolver]
@@ -25,7 +25,7 @@
 
 ----
 
-# Medição e Análise
+## Medição e Análise
 
 - [Plano de medição][Plano de medição]
 - [Plano de medição Refinado][Plano de medição Refinado]
@@ -38,7 +38,7 @@
 
 ----
 
-# Processo
+## Processo
 
 - [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento]
 - [Subprocesso Requisitos][Subprocesso Requisitos]
@@ -72,8 +72,6 @@
 [Subprocesso Requisitos]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#21-subprocesso-desenvolvimento
 [Subprocesso Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#22-subprocesso-requisitos
 [Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3-processo-de-medi%C3%A7%C3%A3o-e-an%C3%A1lise
-
-
 
 [#19]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/19
 [#25]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/25
