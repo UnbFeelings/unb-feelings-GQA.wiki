@@ -1,7 +1,7 @@
-## 1. Resultado da Auditoria
+## 1. Resultado do Ciclo
 <p align="justify">O resultado da Auditoria é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
 
-## 2. Template para o Resultado da Auditoria
+## 2. Template para o Resultado do Ciclo
 
 ### 2.1 Informações iniciais
 
