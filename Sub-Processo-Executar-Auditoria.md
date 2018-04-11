@@ -13,7 +13,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>Nessa atividade é fundamental que o auditor adquira o conhecimento do que será auditado e como será auditado, portanto, é necessário que ao final dessa atividade o auditor tenha conhecimento sobre o objeto a ser analisado e do planejamento feito. Isso inclui o ambiente configurado. Neste ambiente configurado inclui-se também todos os artefatos necessários para ocorrer a auditoria, logo deve-se ter ao final desta etapa os insumos necessários para se utilizar as técnicas definidas (checklists, entrevistas e etc) para cada objeto de auditoria.</td>
+   <td>Nessa atividade é fundamental que o auditor adquira o conhecimento do que será auditado e como será auditado, portanto, é necessário que ao final dessa atividade o auditor tenha conhecimento sobre o objeto a ser analisado e do planejamento feito. Isso inclui o ambiente configurado. Neste ambiente configurado inclui-se também todos os artefatos necessários para ocorrer a auditoria, logo deve-se ter ao final desta etapa os insumos necessários para se utilizar as técnicas definidas para cada objeto de auditoria (checklists, entrevistas e etc) de acordo com os templates definidos para cada tipo de técnica. </td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
