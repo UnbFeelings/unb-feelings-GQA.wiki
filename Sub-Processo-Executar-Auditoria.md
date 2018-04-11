@@ -7,6 +7,8 @@
 ## 2. Descrição
 #### 2.1. PREPARAR EXECUÇÃO DA AUDITORIA
 
+> Os insumos necessários para se fazer a auditoria (checklists, questionários e etc) definidos para cada objeto nesta etapa são definidos apenas uma vez, e devem ser utilizados pelas próximas equipes de auditoria.
+
 <table>
  <tbody>
   <tr>
