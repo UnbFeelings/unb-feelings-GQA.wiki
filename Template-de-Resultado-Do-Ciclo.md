@@ -1,11 +1,11 @@
 ## 1. Resultado do Ciclo
-<p align="justify">O resultado da Auditoria é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
+<p align="justify">O Resultado do Ciclo é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
 
 ## 2. Template para o Resultado do Ciclo
 
 ### 2.1 Informações iniciais
 
-<p align="justify">Inicialmente o resultado da auditoria deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
+<p align="justify">Inicialmente o Resultado do Ciclo deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
 
 <table>
   <tr>
