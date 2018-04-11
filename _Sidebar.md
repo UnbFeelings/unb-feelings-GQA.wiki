@@ -13,7 +13,7 @@
   * [:bookmark_tabs: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
   * [:bookmark_tabs: Template de Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
   * [:bookmark_tabs: Template de Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
-  * [:bookmark_tabs: Template de Resultado da Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-Resultado-Da-Auditoria)
+  * [:bookmark_tabs: Template de Resultado do Ciclo](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-Resultado-Do-Ciclo)
 
 
 ## **:wrench: Ferramentas**
