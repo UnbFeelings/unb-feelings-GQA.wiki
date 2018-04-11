@@ -174,7 +174,7 @@
  <tbody>
   <tr>
    <td><b>Descrição</b></td>
-   <td>Esta atividade tem como necessidade garantir um padrão de escrita de alguns documentos, além de estabelecer tópicos importantes aos auditores e as equipes de desenvolvimento.</td>
+   <td>Esta atividade tem como necessidade garantir um padrão de escrita de alguns documentos, além de estabelecer tópicos importantes aos auditores e as equipes de desenvolvimento. Ao final desta etapa é necessário ter todos os templates necessários para a execução da auditoria, estes templates serão utilizados posteriormente para se utilizar as técnicas de auditoria de uma forma padronizada, assim como ter um modo padronizado de se relatar as não conformidades e também os resultados da auditoria e do ciclo.</td>
   </tr>
   <tr>
    <td><b>Responsáveis</b></td>
@@ -190,7 +190,7 @@
   </tr>
   <tr>
    <td><b>Saídas</b></td>
-   <td>Template de documentos</td>
+   <td>Templates de documentos</td>
   </tr>
  </tbody>
 </table>
