@@ -51,6 +51,7 @@
 
 #### Backlog Refinado
 ###### Critérios de Avaliação
+* Existe versionamento do backlog?
 * Foram levantados os requisitos?
 * O cliente foi expôs os requisitos?
 ###### Técnicas de Auditoria
