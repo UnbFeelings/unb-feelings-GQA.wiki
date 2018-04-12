@@ -28,9 +28,7 @@
  * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
 
 ## **:calendar: Planejamento das Auditorias**
- * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 1]
- * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 2]
- * [:chart_with_upwards_trend: Auditorias - Ciclo - ??/??][Auditorias 3]
+ * [:chart_with_upwards_trend: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
 
 ## **:memo: Documentação das Auditorias**
 
