@@ -22,10 +22,10 @@
  * [:open_file_folder: Zenhub](/UnbFeelings/unb-feelings-GQA/wiki/Zenhub)
 
 ## **:dart: Processos**
+ * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
  * [:mag_right: Garantia da Qualidade][Garantia da Qualidade]
    * [:mag_right: Planejar Auditorias do Ciclo][Planejar Auditorias do Ciclo]
    * [:mag_right: Executar Auditoria][Executar Auditoria]
- * [:on: Fluxo de Trabalho][Fluxo de Trabalho]
 
 ## **:calendar: Planejamento das Auditorias**
  * [:chart_with_upwards_trend: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
@@ -43,7 +43,7 @@
 [Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
 [Auditorias 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditorias-Ciclo-13.04-%C3%A0-24.04
 [Analise]:https://
-[Resultados 1]:https://
+[Resultados 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Ciclo-13.04-%C3%A0-24.04
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
 [Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
 [Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
