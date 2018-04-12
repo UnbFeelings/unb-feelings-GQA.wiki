@@ -51,6 +51,7 @@
 
 #### Backlog Refinado
 ###### Critérios de Avaliação
+* Houve a necessidade da realização do refinamento de requisitos?
 * Existe versionamento do backlog?
 * Foram levantados os requisitos?
 * O cliente foi expôs os requisitos?
