@@ -34,7 +34,7 @@
  * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Resultados 1]
 
 ## **:bar_chart: Análise de Resultados**
- * [:page_facing_up: Análise - Ciclo - 13/04 à 24/04][Analise]
+ * [:triangular_ruler: Análise - Ciclo - 13/04 à 24/04][Analise]
 
 
 
@@ -45,7 +45,6 @@
 [Analise]:https://
 [Resultados 1]:https://
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
-[Políticas de Garantia da Qualidade]:https://
 [Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
 [Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
 [objetos-de-auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Objetos-de-Auditoria
