@@ -71,7 +71,7 @@
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
 [Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
 [Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
-[Auditorias 1]:https://
+[Auditorias 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditorias-Ciclo-13.04-%C3%A0-24.04
 [Auditorias 2]:https://
 [Auditorias 3]:https://
 [Analise]:https://
