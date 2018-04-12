@@ -18,6 +18,17 @@
 | [#ISSUE][#ISSUE] | 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] |
 | [#ISSUE][#ISSUE] | 19/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] |
 | [#ISSUE][#ISSUE] | 20/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |
+| [#ISSUE][#ISSUE] | 20/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
+| [#ISSUE][#ISSUE] | 20/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] |
+| [#ISSUE][#ISSUE] | 23/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Relatório Final][Relatório Final] |
+| [#ISSUE][#ISSUE] | 22/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
+| [#ISSUE][#ISSUE] | 21/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
+| [#ISSUE][#ISSUE] | 22/04/2018 | [@freemanpivo](https://github.com/freemanpivo) | [Subprocesso Requisitos][Subprocesso Requisitos] |
+| [#ISSUE][#ISSUE] | 21/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
+| [#ISSUE][#ISSUE] | 21/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] |
+
+
+
 
 
 
@@ -53,6 +64,22 @@
 [Métricas de Processo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-processo
 
 [Métricas de Código]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-c%C3%B3digo
+
+[Documentação da análise das Métricas]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-m%C3%A9tricas
+
+[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-de-desempenho
+
+[Relatório Final]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-final
+
+[Melhoria da qualidade do processo ou do produto]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#melhoria-da-qualidade-do-processo-ou-do-produto
+
+[Processo do ciclo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#processo-do-ciclo-de-desenvolvimento
+
+[Subprocesso Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-requisitos
+
+[Subprocesso Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento
+
+[Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
 
 
 [#ISSUE]:https://
