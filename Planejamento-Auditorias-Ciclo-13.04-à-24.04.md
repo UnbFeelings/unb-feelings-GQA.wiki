@@ -2,30 +2,30 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| [#ISSUE][#ISSUE] | 13/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] |
-| [#ISSUE][#ISSUE] | 13/04/2018  | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] |
-| [#ISSUE][#ISSUE] | 14/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |
-| [#ISSUE][#ISSUE] | 15/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] |
-| [#ISSUE][#ISSUE] | 16/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Planejamento de Treinamentos][Planejamento de Treinamentos] |
-| [#ISSUE][#ISSUE] | 16/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Backlog da Sprint][Backlog da Sprint] |
-| [#ISSUE][#ISSUE] | 17/04/2018 | [@naiieandrade](https://github.com/naiieandrade) | [Backlog][Backlog] |
-| [#ISSUE][#ISSUE] | 17/04/2018 | [@naiieandrade](https://github.com/naiieandrade) | [Backlog da Release][Backlog da Release] |
-| [#ISSUE][#ISSUE] | 17/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Testes de Software][Testes de Software] |
-| [#ISSUE][#ISSUE] | 17/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] |
-| [#ISSUE][#ISSUE] | 18/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Release Refinado][Backlog da Release Refinado] |
-| [#ISSUE][#ISSUE] | 18/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
-| [#ISSUE][#ISSUE] | 18/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] |
-| [#ISSUE][#ISSUE] | 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] |
-| [#ISSUE][#ISSUE] | 19/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] |
-| [#ISSUE][#ISSUE] | 20/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |
-| [#ISSUE][#ISSUE] | 20/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
-| [#ISSUE][#ISSUE] | 20/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] |
-| [#ISSUE][#ISSUE] | 23/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Relatório Final][Relatório Final] |
-| [#ISSUE][#ISSUE] | 22/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
-| [#ISSUE][#ISSUE] | 21/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
-| [#ISSUE][#ISSUE] | 22/04/2018 | [@freemanpivo](https://github.com/freemanpivo) | [Subprocesso Requisitos][Subprocesso Requisitos] |
-| [#ISSUE][#ISSUE] | 21/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
-| [#ISSUE][#ISSUE] | 21/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] |
+| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] |
+| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] |
+| [#ISSUE][#ISSUE] | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |
+| [#ISSUE][#ISSUE] | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] |
+| [#ISSUE][#ISSUE] | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Planejamento de Treinamentos][Planejamento de Treinamentos] |
+| [#ISSUE][#ISSUE] | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Backlog da Sprint][Backlog da Sprint] |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018| [@naiieandrade](https://github.com/naiieandrade) | [Backlog][Backlog] |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@naiieandrade](https://github.com/naiieandrade) | [Backlog da Release][Backlog da Release] |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Testes de Software][Testes de Software] |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] |
+| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Release Refinado][Backlog da Release Refinado] |
+| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
+| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] |
+| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] |
+| [#ISSUE][#ISSUE] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] |
+| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |
+| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
+| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] |
+| [#ISSUE][#ISSUE] | 23/04/2018 à 25/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Relatório Final][Relatório Final] |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@freemanpivo](https://github.com/freemanpivo) | [Subprocesso Requisitos][Subprocesso Requisitos] |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] |
 
 
 
