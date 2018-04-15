@@ -26,7 +26,7 @@
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@freemanpivo](https://github.com/freemanpivo) | [Subprocesso Requisitos][Subprocesso Requisitos] | |
-| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) |  |[Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] | |
+| [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] | |
 
 
