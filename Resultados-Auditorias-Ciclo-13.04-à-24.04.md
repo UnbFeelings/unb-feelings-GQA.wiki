@@ -12,8 +12,8 @@
 | [#ISSUE][#ISSUE] | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Backlog da Sprint][Backlog da Sprint] | |
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018| [@naiieandrade](https://github.com/naiieandrade) | [Backlog][Backlog] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@naiieandrade](https://github.com/naiieandrade) | [Backlog da Release][Backlog da Release] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Ciclo-1) |
-| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Testes de Software][Testes de Software] | |
-| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] | |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Testes de Software][Testes de Software] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-1) |
+| [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Sprint Refinado][Backlog da Sprint Refinado] | [Resultado][Resultado Backlog da Sprint Refinado - 1] |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] | |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] | |
