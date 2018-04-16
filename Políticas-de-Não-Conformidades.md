@@ -8,12 +8,12 @@ Uma não conformidade é o não atendimento de um requisito pré-estabelecido. I
 ## 2 - Complexidade de uma não conformidade
 Existem diferentes tipos de não conformidade e não é descrito na ISO 12507 como definir a complexidade de uma NC, por este motivo o grupo de GQA decidiu adotar uma metodologia muito utilizado em empresas para definir qual é a complexidade de uma falha ou erro. 
 
-Será utilizado a matriz de GUT, são os acrônimos para gravidade, urgência e tendência. Está técnica foi desenvolvida por Charles H. Kepner e Benjamin B. Torgoe em 1981, o principal objetivo desta técnica de qualidade é definir prioridades para executar o que deve ser feito primeiro. O time de qualidade irá utilizar uma matriz GUT adaptada para poder decidir qual será o tempo necessário para a correção de uma NC. A utilização desta técnica é para tornar mais objetiva e racional a determinação do tempo de correção de uma NC.
+Será utilizado a matriz de GUT, são os acrônimos para gravidade, urgência e tendência. Esta técnica foi desenvolvida por Charles H. Kepner e Benjamin B. Torgoe em 1981, o principal objetivo desta técnica de qualidade é definir prioridades para executar o que deve ser feito primeiro. O time de qualidade irá utilizar uma matriz GUT adaptada para poder decidir qual será o tempo necessário para a correção de uma NC. A utilização desta técnica é para tornar mais objetiva e racional a determinação do tempo de correção de uma NC.
 
 A forma de utilização desta técnica é simples e objetiva. Existiram três colunas onde o auditor colocará valores de 1 a 5 dependendo de como foi a NC encontrada na auditoria. Para se obter o resultado do GUT é necessário multiplicar todas as colunas. Com esse valor calculado será possível definir qual NC corrigir primeiro e em quanto tempo deverá ser realizado sua correção. No próximo tópico será explicado melhor como será definido o tempo de correção de uma NC. 
 
 ### Gravidade
-Representa o possível impacto ou prejuízo que pode acontecer devido a uma situação. Ele é analisado considerando o impacto que um problemas pode ocasionar caso ele aconteça.
+Representa o possível impacto ou prejuízo que pode acontecer devido a uma situação. Ele é analisado considerando o impacto que um problema pode ocasionar caso ele aconteça.
 
 |               Valor |           Descrição           |       Significado      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
