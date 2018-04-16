@@ -29,7 +29,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
   </tr>
   <tr>
     <td> Possui épicos?</td>
-    <td rowspan="5"> Backlog da Release</td>
+    <td rowspan="5"> Backlog </td>
     <td></td>
     <td>X</td>
     <td></td>
@@ -50,14 +50,6 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td></td>
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
 
-  </tr>
-  <tr>
-    <td>Os épicos foram validados com o cliente?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
- 
   </tr>
  <tr>
     <td>As features foram validados com o cliente?</td>
