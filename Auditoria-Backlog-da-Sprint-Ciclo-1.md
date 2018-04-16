@@ -2,19 +2,16 @@ Backlog da Sprint
 ===
 
 ### 1. Identificadores da Auditoria
-```
-Backlog da sprint
-```
 
 #### 1.1 Auditor
-```
+
 Ronyell Henrique dos Santos
-```
+
 
 #### 1.2 Data da Auditoria
-```
+
 16/04/2018
-```
+
 
 #### 1.3 Lista das técnicas utilizadas durante a auditoria, assim como apresentação dos templates correspondentes de cada uma.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
@@ -93,6 +90,47 @@ Ronyell Henrique dos Santos
     <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
   </tr>
 </table>
+#### 2.2 Entrevista
+
+**Entrevistado**:
+
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| O backlog da release foi feito?| ||
+| O backlog da sprint foi elaborado?| ||
+| O planejamento da Sprint foi realizado?| ||
+
+|Pergunta| Resposta |
+|:---:|:---:|
+|Quando foi feito o planejamento da Sprint?| |
+|Onde se encontra o documento de Planejamento da Sprint?| |
+
+**Entrevistado**:
+
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| O backlog da release foi feito?| ||
+| O backlog da sprint foi elaborado?| ||
+| O planejamento da Sprint foi realizado?| ||
+
+|Pergunta| Resposta |
+|:---:|:---:|
+|Quando foi feito o planejamento da Sprint?| |
+|Onde se encontra o documento de Planejamento da Sprint?| |
+
+**Entrevistado**:
+
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| O backlog da release foi feito?| ||
+| O backlog da sprint foi elaborado?| ||
+| O planejamento da Sprint foi realizado?| ||
+
+|Pergunta| Resposta |
+|:---:|:---:|
+|Quando foi feito o planejamento da Sprint?| |
+|Onde se encontra o documento de Planejamento da Sprint?| |
+
 
 #### 2.2 Não conformidades
 
