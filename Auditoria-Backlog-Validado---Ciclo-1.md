@@ -86,7 +86,8 @@ Não existência documentada do backlog validado.
 | **Data da Identificação** | 15/04/2018 |
 | **Autor** | Thiago Nogueira Freire |
 | **Tipo** | Desenvolvimento |
-| **Complexidade** | Complexa |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 125 pontos, o que se encaixa em problemas crítico, assim o prazo para resolução da Não conformidade é de 
+1 dia. |
 | **Recomendações** | Documentação do Backlog e em seguida refina-lo |
 | **Prazo** | 17/04/2018 |
 
