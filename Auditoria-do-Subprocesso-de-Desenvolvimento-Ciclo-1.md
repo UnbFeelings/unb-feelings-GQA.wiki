@@ -13,7 +13,7 @@ Fabíola Malta Fleury
 
 ## 2 Resultados da Auditoria
 
-<p align="justify">Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento) é possível afirmar que a equipe de desenvolvimento não segue o que foi descrito para o subprocesso de desenvolvimento</p>
+Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento) é possível afirmar que a equipe de desenvolvimento não segue o que foi descrito para o subprocesso de desenvolvimento
 
 
 ## 3 Técnicas
@@ -39,19 +39,68 @@ Foi observado pelos entrevistados que a comunicação dos membros da equipe se d
 ## 4 Não conformidades
 Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento) é possível afirmar que a equipe de desenvolvimento não segue o que foi descrito para o subprocesso de desenvolvimento, assim, faz-se necessária a documentação das seguintes não conformidades:
 
+## NC 01 Não realização do Planejamento da Sprint
+
 |||
 |:-------------|:-------------|
-| **Título** | Título da **NC** |
-| **Descrição** | Descrição detalhada da **NC** caso seja necessário |
-| **Data da Identificação** | Data em que a **NC** foi identificada |
-| **Autor** | Pessoa que descreveu a **NC** |
-| **Tipo** | Contexto ao qual a **NC** está associada |
-| **Complexidade** | Nível de dificuldade associado para resolver a **NC** |
-| **Recomendações** | Sugestões para resolver a **NC** |
-| **Prazo** | Data limite para resolução da **NC** |
+| **Título** | Não realização do Planejamento da Sprint |
+| **Descrição** | A reunião de Planejamento da Sprint não foi realizada |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Fabíola Malta Fleury|
+| **Tipo** | Desenvolvimento |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 80 pontos, o que se encaixa em problema crítico, assim o prazo para resolução da Não conformidade é de 1 dia |
+| **Recomendações** | Realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião |
+| **Prazo** | 17/04/2018 |
 
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
-| 01 | 5 | 5 | 5 | 125 |
+| NC 01 | 4 | 4 | 5 | 80 |
 
+## NC 02 Não realização da Daily Meeting
+
+|||
+|:-------------|:-------------|
+| **Título** | Não realização da Daily Meeting |
+| **Descrição** | A reunião de Daily Meeting não foi realizada nenhuma vez |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Fabíola Malta Fleury|
+| **Tipo** | Desenvolvimento |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 8 pontos, o que se encaixa em problema simples, assim o prazo para resolução da Não conformidade é de 5 dia |
+| **Recomendações** | Reavaliar no processo se é realmente necessário a realização de reuniões de daily meeting já que a equipe já faz essa comunicação rapidamente via telegram. |
+| **Prazo** | 21/04/2018 |
+
+
+|Pergunta| Gravidade |Urgência |Tendência|GUT|
+|:---:|:---:|:---:|:---:|:---:|
+| NC 01 | 2 | 2 | 2 | 8 |
+
+## NC 03 Não realização de testes no desenvolvimento
+
+|||
+|:-------------|:-------------|
+| **Título** | Não realização de testes no desenvolvimento |
+| **Descrição** | A reunião de Daily Meeting não foi realizada nenhuma vez |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Fabíola Malta Fleury|
+| **Tipo** | Desenvolvimento |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 8 pontos, o que se encaixa em problema simples, assim o prazo para resolução da Não conformidade é de 5 dia |
+| **Recomendações** | Reavaliar no processo se é realmente necessário a realização de reuniões de daily meeting já que a equipe já faz essa comunicação rapidamente via telegram. |
+| **Prazo** | 21/04/2018 |
+
+## NC 04 Não realização de reuniões de retrospectiva da sprint
+
+|||
+|:-------------|:-------------|
+| **Título** | Não realização de reuniões de retrospectiva da sprint |
+| **Descrição** | A reunião de Daily Meeting não foi realizada nenhuma vez |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Fabíola Malta Fleury|
+| **Tipo** | Desenvolvimento |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 8 pontos, o que se encaixa em problema simples, assim o prazo para resolução da Não conformidade é de 5 dia |
+| **Recomendações** | Reavaliar no processo se é realmente necessário a realização de reuniões de daily meeting já que a equipe já faz essa comunicação rapidamente via telegram. |
+| **Prazo** | 21/04/2018 |
+
+|Pergunta| Gravidade |Urgência |Tendência|GUT|
+|:---:|:---:|:---:|:---:|:---:|
+| NC 01 | 0 | 0 | 0 | 0 |
