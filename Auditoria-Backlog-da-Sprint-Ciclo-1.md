@@ -120,20 +120,6 @@ Ronyell Henrique dos Santos
 |Quando foi feito o planejamento da Sprint?| |
 |Onde se encontra o documento de Planejamento da Sprint?| |
 
-**Entrevistado**:
-
-|Pergunta| Sim |Não |
-|:---:|:---:|:---:|
-| O backlog da release foi feito?| ||
-| O backlog da sprint foi elaborado?| ||
-| O planejamento da Sprint foi realizado?| ||
-
-|Pergunta| Resposta |
-|:---:|:---:|
-|Quando foi feito o planejamento da Sprint?| |
-|Onde se encontra o documento de Planejamento da Sprint?| |
-
-
 ### 3. Não conformidades
 
 |||
