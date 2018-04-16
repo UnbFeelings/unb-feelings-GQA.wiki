@@ -51,14 +51,6 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
 
   </tr>
-  <tr>
-    <td>Rodas as features foram definidas?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
- 
-  </tr>
  <tr>
     <td>As features foram validados com o cliente?</td>
     <td></td>
