@@ -199,7 +199,7 @@
 
 #### Relatório de Desempenho
 ###### Critérios de Avaliação
-*  Um relatório especificando quais foram as métricas que apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado devem ser gerado.
+*  Um relatório especificando quais foram as métricas que apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado devem ser especificadas.
 * Esse relatório deve ser realizada pela equipe de processo.
 * Esse relatório deve ser realizado no período planejado.
 * Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto.
