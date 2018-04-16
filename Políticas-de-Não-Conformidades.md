@@ -51,7 +51,7 @@ Representa o potencial de crescimento do problema e sua probabilidade de ficar m
 ### Matriz GUT
 Representa o potencial de crescimento do problema e sua probabilidade de ficar mais complexo com o decorrer do tempo. É necessário avaliar a tendência de evolução da situação problemática no decorrer do tempo. 
 
-|               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
+|               Não Conformidade |           Gravidade           |       Urgência      |   Tendência     | GUT |
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
 | NC 01  | 5    | 5 | 5 | 125 |
 
