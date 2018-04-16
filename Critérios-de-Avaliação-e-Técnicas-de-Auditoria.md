@@ -97,8 +97,10 @@
 * As histórias de usuário devem estar pontuadas.
 * As histórias de usuário devem ser referentes a features levantadas.
 * As histórias de usuário devem ser alocadas aos integrantes do time.
+
 ###### Técnicas de Auditoria
 * Checklist 
+* Entrevista
 
 #### Testes de Software
 ###### Critérios de Avaliação
