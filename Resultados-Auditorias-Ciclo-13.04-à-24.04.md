@@ -2,7 +2,7 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
-| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | |
+| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] | |
 | [#ISSUE][#ISSUE] | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado---Ciclo-1)|
