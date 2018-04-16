@@ -27,30 +27,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
-  <tr>
-    <td> Possui épicos?</td>
-    <td rowspan="5"> Backlog </td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
-  </tr>
-  <tr>
-    <td>Possui features?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
 
-  </tr>
-  <tr>
-    <td>Existe rastreabilidade entre os épicos e features?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
-
-  </tr>
  <tr>
     <td>As features foram validados com o cliente?</td>
     <td></td>
