@@ -112,12 +112,12 @@ O resultado obtido a partir da técnica de checklist foi:
 
 |              |              |
 |:-------------|:-------------|
-| **Título** | Inexistência da Documentação da análise das métricas  |
-| **Descrição** | Essa documentação corresponde a uma análise realizada pela equipe de processo a cerca das métricas que rodeam o projeto.Porém a mesma não existe no projeto. |
+| **Título** | Inexistência do Relatório de Desempenho  |
+| **Descrição** | Essa não conformidade foi criada por não existir na wiki do projeto o relatório de desempenho, fazendo com que a realização do mesmo seja considerada inexistente. |
 | **Data da Identificação** | 15/04/2018|
 | **Autor** | João Paulo Nunes Soares |
 | **Tipo** | Controle da Qualidade |
 | **Complexidade** | Complexa |
-| **Recomendações** | Que seja realizada a coleta da métricas do estado atual do projeto e em seguida realizar a análise das mesmas e a documentação do resultado obtido |
+| **Recomendações** | Que seja realizada a análise das métricas após obtê-las e assim realizar a confecção do Relatório de Desempenho |
 | **Prazo** | 17/04/2018 |
 
