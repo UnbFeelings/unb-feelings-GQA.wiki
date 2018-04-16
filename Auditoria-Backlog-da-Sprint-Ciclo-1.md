@@ -138,7 +138,7 @@ Ronyell Henrique dos Santos
 
 |||
 |:-------------|:-------------|
-| **Título** | Inexistência do backlog da _sprint_ |
+| **Título** | Falta de evidências da realização do planejamento da sprint |
 | **Descrição** | Não existe nenhuma informação relacionada ao backlog da sprint|
 | **Data da Identificação** | 16/04/2018 |
 | **Autor** | Ronyell Henrique dos Santos |
