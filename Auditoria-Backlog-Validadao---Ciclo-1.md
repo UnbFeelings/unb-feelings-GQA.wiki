@@ -77,7 +77,19 @@ Entrevistado: Eliseu Egewarth
 
 
 ## 4 Não conformidades
-NC01 - Não existência documentada do backlog validado.
+Não existência documentada do backlog validado.
+
+|||
+|:-------------|:-------------|
+| **Título** | Inexistência do Backlog Validado |
+| **Descrição** | Não existência documentada do backlog validado. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Thiago Nogueira Freire |
+| **Tipo** | Desenvolvimento |
+| **Complexidade** | Complexa |
+| **Recomendações** | Documentação do Backlog e em seguida refina-lo |
+| **Prazo** | 17/04/2018 |
+
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
