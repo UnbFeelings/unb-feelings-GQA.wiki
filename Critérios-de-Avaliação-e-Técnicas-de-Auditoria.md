@@ -83,7 +83,7 @@
 * O treinamento foi realizado conforme o previsto?
 ###### Técnicas de Auditoria
 * Checklist 
-* Questionário - Após a realização do treinamento.
+* Entrevista - Após a realização do treinamento.
 
 ### 1.3. Subprocesso Desenvolvimento
 
