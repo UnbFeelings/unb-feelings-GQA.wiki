@@ -13,7 +13,7 @@ Fabíola Malta Fleury
 
 ## 2 Resultados da Auditoria
 
-Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise) é possível afirmar x.
+Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise) é possível afirmar que embora exista um plano de medição, ele ainda não foi concretizado e ainda existem lacunas em suas definições.
 
 ## 3 Técnicas
 
@@ -38,6 +38,20 @@ As métricas foram definidas de acordo com o GQM, na definição do plano de an�
 
 ## 4 Não conformidades
 
-## NC 01
+## NC 01 Não realização da coleta de métricas
 
+|||
+|:-------------|:-------------|
+| **Título** | Não realização da coleta de métricas |
+| **Descrição** | - |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Fabíola Malta Fleury|
+| **Tipo** | Desenvolvimento e Processo |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 48 pontos, o que se encaixa em problema mediano, assim o prazo para resolução da Não conformidade é de 3 dias |
+| **Recomendações** | É recomendável que o time de processo se reúna com o time de desenvolvimento para discutir a importância da coleta de métricas e como fazê-la.  |
+| **Prazo** | 19/04/2018* A definir |
+
+|Pergunta| Gravidade |Urgência |Tendência|GUT|
+|:---:|:---:|:---:|:---:|:---:|
+| NC 01 | 3 | 4 | 4 | 48 |
 
