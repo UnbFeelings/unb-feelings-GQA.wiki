@@ -1,0 +1,114 @@
+Backlog da Sprint
+===
+
+### 1. Identificadores da Auditoria
+```
+Backlog da sprint
+```
+
+#### 1.1 Auditor
+```
+Ronyell Henrique dos Santos
+```
+
+#### 1.2 Data da Auditoria
+```
+16/04/2018
+```
+
+#### 1.3 Lista das técnicas utilizadas durante a auditoria, assim como apresentação dos templates correspondentes de cada uma.
+- [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+
+### 2. Resultados da Auditoria
+
+#### 2.1 Checklist
+
+<table>
+  <tr>
+    <th>Backlog da Sprint</th>
+    <th>O que Verificar? (Sugestões)</th>
+    <th>Conformidade</th>
+    <th>Não Conformidade</th>
+    <th>Observação</th>
+    <th>Evidências</th>
+  </tr>
+  <tr>
+   <tr>
+    <td>O backlog da release existe?</td>
+    <td rowspan="8">Backlog da Sprint  <br>
+                    Issues  <br>
+                    Planejamento da Sprint</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Existe uma série de histórias relacionadas à "First Release no repositório API mas não no repositório Web-app .</td>
+  </tr>
+  <tr>
+    <td>O backlog da sprint existe?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td>Existe uma série de histórias relacionadas à "First Release" mas não relacionado a sprint, no repositório de desenvolvimento da API</td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+  <tr>
+    <td>O backlog da sprint contém as histórias de usuário da sprint em questão?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>As histórias de usuário são escritas em voz de usuário?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+  <tr>
+    <td>As histórias de usuário possuem critérios de aceitação?</td>
+    <td align="center"></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+  <tr>
+    <td> As histórias de usuário foram pontuadas?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+  <tr>
+    <td>As histórias de usuário são referentes as features levantadas?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+  <tr>
+    <td>As histórias de usuário foram alocadas aos integrantes do time?</td>
+    <td></td>
+    <td align="center">X</td>
+    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
+  </tr>
+</table>
+
+#### 2.2 Não conformidades
+
+|||
+|:-------------|:-------------|
+| **Título** | Inexistência do backlog da _sprint_ |
+| **Descrição** | Não existe nenhuma informação relacionada ao backlog da sprint|
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Ronyell Henrique dos Santos |
+| **Tipo** | Controle de Qualidade |
+| **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 125 pontos, o que se encaixa em problemas crítico, assim o prazo para resolução da Não conformidade é de 1 dia  |
+| **Recomendações** | Criar milestone para cada sprint, relacionar as issues às sprints, designar recursos para cada issue, escrever, no corpo da issue, a história em voz de usuário e os critérios de aceitação, criar epics ou tags representando as features e indicar o relacionamento. Criar planejamento da Sprint|
+| **Prazo** | 18/04/2018 |
+
+
+|               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
+|:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
+| NC -  | 5    | 5 | 5 | 125 |
+
