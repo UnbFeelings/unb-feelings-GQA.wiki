@@ -12,6 +12,10 @@
 
 ### 1.3 - Técnicas Utilizadas
 
+Para a auditoria em questão foi utilizada as seguintes técnicas seguindo o _template_ pré-definido, adaptando ao contexto requerido:
+
+* [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+
 ## 2 - Resultados da Auditoria
 
 ### 2.1 - Resultado das Técnicas Utilizadas
