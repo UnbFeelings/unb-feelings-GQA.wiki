@@ -33,14 +33,14 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td></td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
   </tr>
   <tr>
     <td>Possui features?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
 
   </tr>
   <tr>
@@ -48,7 +48,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td></td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
 
   </tr>
   <tr>
@@ -56,7 +56,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td></td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
  
   </tr>
  <tr>
@@ -64,7 +64,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td></td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
  
   </tr>
 
