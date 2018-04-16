@@ -15,6 +15,7 @@ Ronyell Henrique dos Santos
 
 #### 1.3 Lista das técnicas utilizadas durante a auditoria, assim como apresentação dos templates correspondentes de cada uma.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+- [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
 ### 2. Resultados da Auditoria
 
@@ -90,6 +91,7 @@ Ronyell Henrique dos Santos
     <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
   </tr>
 </table>
+
 #### 2.2 Entrevista
 
 **Entrevistado**:
@@ -150,3 +152,4 @@ Ronyell Henrique dos Santos
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
 | NC -  | 5    | 5 | 5 | 125 |
 
+### 2.3. Anexos
