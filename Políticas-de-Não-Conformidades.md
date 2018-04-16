@@ -6,7 +6,7 @@ Este documento descreve como as **Não Conformidades - NC** encontradas em audit
 Uma não conformidade é o não atendimento de um requisito pré-estabelecido. Isso pode acontecer devido ao não seguimento ou até mesmo a utilização de maneira errônea do processo. Uma NC também pode ser influenciada tanto por fatores internos quanto externos, pois é necessário que tudo ocorra como o que foi planejado para o processo e isso não é algo que está totalmente sobre o controle da empresa. O não atendimento de uma demanda do cliente pode ser também caracterizado como uma NC, pois isso impacta em todo o processo de desenvolvimento da empresa.
 
 ## 2 - Complexidade de uma não conformidade
-Exitem diferentes tipos de não conformidade e não é descrito na ISO 12507 como definir a complexidade de uma NC, por este motivo o grupo de GQA decidiu adotar uma metodologia muito utilizado em empresas para definir qual é a complexidade de uma falha ou erro. 
+Existem diferentes tipos de não conformidade e não é descrito na ISO 12507 como definir a complexidade de uma NC, por este motivo o grupo de GQA decidiu adotar uma metodologia muito utilizado em empresas para definir qual é a complexidade de uma falha ou erro. 
 
 Será utilizado a matriz de GUT, são os acrônimos para gravidade, urgência e tendência. Está técnica foi desenvolvida por Charles H. Kepner e Benjamin B. Torgoe em 1981, o principal objetivo desta técnica de qualidade é definir prioridades para executar o que deve ser feito primeiro. O time de qualidade irá utilizar uma matriz GUT adaptada para poder decidir qual será o tempo necessário para a correção de uma NC. A utilização desta técnica é para tornar mais objetiva e racional a determinação do tempo de correção de uma NC.
 
