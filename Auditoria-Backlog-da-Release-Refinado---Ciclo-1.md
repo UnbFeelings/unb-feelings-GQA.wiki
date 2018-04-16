@@ -9,7 +9,7 @@ Data da realização da auditoria: 15 de Abril de 2018
 
 #### 1.3 Técnicas Utilizadas
 
-A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de checklists. Esta técnica foi escolhida porque o documento, por si só, deve conter todas as características necessárias para que seja percebido se a equipe de desenvolvimento seguiu ou não o processo definido. O tempalte para o checklist está descrito no seguinte [link][checklist]. Os critérios utilizados para este artefato podem ser encontrados [aqui][criterios].
+A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso de checklists. Esta técnica foi escolhida porque o documento, por si só, deve conter todas as características necessárias para que seja percebido se a equipe de desenvolvimento seguiu ou não o processo definido. O tempalte para o checklist está descrito no seguinte [link][checklist]. Os critérios utilizados para este artefato podem ser encontrados [aqui][criterios].
 
 ## Resultado da auditoria
 
@@ -32,7 +32,7 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
   </tr>
   <tr>
     <td>As histórias que foram concluídas estão identificadas e documentadas?</td>
-    <td>Documento de Histórias Concluídas, Backlog da Sprint Refinado, Issues</td>
+    <td>Documento de Histórias Concluídas, Backlog da Release Refinado, Issues</td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado. Há um conjunto de issues fechadas no Kanban do projeto, o que indica que as histórias foram terminadas, porém não há maneira de saber de qual sprint elas são, tampouco se foram concluídas no prazo.</td>
@@ -40,7 +40,7 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
   </tr>
   <tr>
     <td>As histórias que não foram concluídas foram identificadas e documentadas?</td>
-    <td>Documento de Histórias Concluídas, Backlog da Sprint Refinado, Issues</td>
+    <td>Documento de Histórias Concluídas, Backlog da Release Refinado, Issues</td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Há um conjunto de issues fechadas no Kanban do projeto, no entanto, não há maneira de saber a qual sprint as issues pertencem, tampouco maneiras de perceber se elas passaram por algum processo de revisão. Também não há maneira de saber quais issues não foram concluídas no prazo.</td>
@@ -48,7 +48,7 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
   </tr>
   <tr>
     <td> Os motivos pelos quais uma história não foi concluída foram documentados?</td>
-    <td> Documento de histórias Concluídas, Backlog da Sprint Refinado, Issues </td>
+    <td> Documento de histórias Concluídas, Backlog da Release Refinado, Issues </td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Há um conjunto de issues fechadas no Kanban do projeto, no entanto, não há maneira de saber a qual sprint as issues pertencem, tampouco maneiras de perceber se elas passaram por algum processo de revisão. Também não há maneira de saber quais issues não foram concluídas no prazo, nem seus motivos.</td>
@@ -56,7 +56,7 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
   </tr>
   <tr>
     <td> As dívidas para próximas sprints foram identificadas e documentadas</td>
-    <td> Documento de histórias Concluídas, Backlog da Sprint Refinado, Issues </td>
+    <td> Documento de histórias Concluídas, Backlog da Release Refinado, Issues </td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Não há maneiras de saber se as issues abertas nos repositórios de desenvolvimento são dívidas ou se são novas funcionalidades, nem em que sprint serão realizadas.</td>
@@ -64,7 +64,7 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
   </tr>
   <tr>
     <td> Os bugs conhecidos foram identificados e documentados</td>
-    <td> Documento de histórias Concluídas, Backlog da Sprint Refinado </td>
+    <td> Documento de histórias Concluídas, Backlog da Release Refinado </td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Não há maneira de saber se algum bug foi identificado.</td>
