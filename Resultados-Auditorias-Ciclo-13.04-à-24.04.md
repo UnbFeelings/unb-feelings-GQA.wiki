@@ -1,7 +1,5 @@
 ## 1. Resultados
 
-## 1. Planejamento
-
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | |
