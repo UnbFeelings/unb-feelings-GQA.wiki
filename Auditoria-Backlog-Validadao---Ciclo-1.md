@@ -79,7 +79,7 @@ Entrevistado: Eliseu Egewarth
 ## 4 Não conformidades
 NC01 - Não existência documentada do backlog validado.
 
-|NC| Gravidade |Urgência | Tendência |GUT|
-|:---:|:---:|:---:|:---:||:---:|
-|01|5|5|5|125|
+|Pergunta| Gravidade |Urgência |Tendência|GUT|
+|:---:|:---:|:---:|:---:|:---:|
+| 01 | 5 | 5 | 5 | 125 |
 
