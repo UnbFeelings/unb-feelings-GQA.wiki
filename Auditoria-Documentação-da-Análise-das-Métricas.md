@@ -123,7 +123,6 @@ O resultado obtido a partir da técnica de checklist foi:
 
 #### 2.2.2 Não Conformidades
 
-##### 2.2.2.1 Não Conformidade 1
 
 |              |              |
 |:-------------|:-------------|
