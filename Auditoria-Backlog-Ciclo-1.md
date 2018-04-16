@@ -52,7 +52,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
 
   </tr>
   <tr>
-    <td>Os épicos foram validados com o cliente?</td>
+    <td>Rodas as features foram definidas?</td>
     <td></td>
     <td>X</td>
     <td></td>
