@@ -27,9 +27,16 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
+ <tr>
+    <td>Teve reunião de planejamento do backlog?</td>
+    <td rowspan="6"> Backlog da Release</td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+  </tr>
 <tr>
     <td>Foi feito o backlog?</td>
-    <td rowspan="5"> Backlog da Release</td>
+    <td></td>
     <td></td>
     <td>X</td>
     <td></td>
@@ -41,7 +48,6 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td>X</td>
     <td></td>
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
-
   </tr>
   <tr>
     <td>Foi feito o levantamento de requisitos?</td>
@@ -49,7 +55,20 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td>X</td>
     <td></td>
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
-
+  </tr>
+  <tr>
+    <td>Os requisitos foram documentados?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+  </tr>
+ <tr>
+    <td>As features foram definidas?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
   </tr>
 
 
