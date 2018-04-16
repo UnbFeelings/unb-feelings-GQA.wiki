@@ -94,18 +94,18 @@ Ronyell Henrique dos Santos
 
 #### 2.2 Entrevista
 
-**Entrevistado**:
+**Entrevistado**: Gabriela
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-| O backlog da release foi feito?| ||
-| O backlog da sprint foi elaborado?| ||
-| O planejamento da Sprint foi realizado?| ||
+| O backlog da release foi feito?||X|
+| O backlog da sprint foi elaborado?|X||
+| O planejamento da Sprint foi realizado?|X||
 
 |Pergunta| Resposta |
 |:---:|:---:|
-|Quando foi feito o planejamento da Sprint?| |
-|Onde se encontra o documento de Planejamento da Sprint?| |
+|Quando foi feito o planejamento da Sprint?| 10/04 |
+|Onde se encontra o documento de Planejamento da Sprint?| Não existe, apenas issues definindo às histórias |
 
 **Entrevistado**:
 
