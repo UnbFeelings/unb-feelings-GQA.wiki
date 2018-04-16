@@ -18,7 +18,7 @@
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] | |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] | |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
-| [#ISSUE][#ISSUE] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-Processo-Ciclo-1) |
+| [#33][#33] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-Processo-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-C%C3%B3digo-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-1) |
@@ -86,5 +86,7 @@
 [Resultado Backlog da Release Refinado - 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Refinado---Ciclo-1
 
 [#32]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/32
+
+[#33]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/33
 
 [#ISSUE]:https://
