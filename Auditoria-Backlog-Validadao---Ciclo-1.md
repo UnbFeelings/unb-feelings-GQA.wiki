@@ -65,19 +65,21 @@ Thiago Nogueira Freire
 ### Entrevista
 
 Entrevistado: Eliseu Egewarth 
+
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-|Existe o backlog?|X||
-|O backlog foi utilizado?|X||
-|O backlog foi derivado a partir da lista de necessidades do cliente?|X||
-| O backlog foi validado com o cliente?| X ||
-|O backlog foi aprovado?|X||
+|Existe o backlog?|X| |
+|O backlog foi utilizado?|X| |
+|O backlog foi derivado a partir da lista de necessidades do cliente?|X| |
+| O backlog foi validado com o cliente?| X | |
+|O backlog foi aprovado?|X| |
 
 
 
 ## 4 Não conformidades
 NC01 - Não existência documentada do backlog validado.
-|NC| Gravidade |Urgência | Tendência |
-|:---:|:---:|:---:|:---:|
+
+|NC| Gravidade |Urgência | Tendência |GUT|
+|:---:|:---:|:---:|:---:||:---:|
 |01|5|5|5|125|
 
