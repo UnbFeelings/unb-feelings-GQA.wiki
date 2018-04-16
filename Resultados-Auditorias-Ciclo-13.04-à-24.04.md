@@ -14,7 +14,7 @@
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@naiieandrade](https://github.com/naiieandrade) | [Backlog da Release][Backlog da Release] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Testes de Software][Testes de Software] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software---Ciclo-1) |
-| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Sprint Refinado][Backlog da Sprint Refinado] | [Resultado][Resultado Backlog da Sprint Refinado - 1] |
+| [#32][#32] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Release Refinado][Backlog da Release Refinado] | [Resultado][Resultado Backlog da Release Refinado - 1] |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] | |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] | |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
@@ -55,7 +55,7 @@
 
 [Incremento de Software]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#incremento-de-software
 
-[Backlog da Sprint Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
+[Backlog da Release Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
 
 [Relatório da Retrospectiva]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-da-retrospectiva
 
@@ -83,6 +83,8 @@
 
 [Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
 
-[Resultado Backlog da Sprint Refinado - 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-Refinado---Ciclo-1
+[Resultado Backlog da Release Refinado - 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Refinado---Ciclo-1
+
+[#32]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/32
 
 [#ISSUE]:https://
