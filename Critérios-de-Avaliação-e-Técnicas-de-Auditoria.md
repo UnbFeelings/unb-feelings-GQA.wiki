@@ -196,7 +196,6 @@
 * As métricas com valor insatisfatório devem ser apresentadas.
 ###### Técnicas de Auditoria
 * Checklist
-* Entrevista
 
 #### Relatório de Desempenho
 ###### Critérios de Avaliação
@@ -206,7 +205,6 @@
 * Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto.
 ###### Técnicas de Auditoria
 * Checklist
-* Entrevista
 
 #### Relatório Final
 ###### Critérios de Avaliação
