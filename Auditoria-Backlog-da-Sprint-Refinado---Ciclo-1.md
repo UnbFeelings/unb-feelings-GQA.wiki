@@ -2,7 +2,7 @@
 
 #### 1.1 Auditor Responsável
 
-**Auditor**: Igor Gabriel
+**Auditor**: Roger Lenke
 
 #### 1.2 Data da Auditoria
 Data da realização da auditoria: 15 de Abril de 2018
@@ -63,6 +63,14 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
     <td>Inexistentes</td>
   </tr>
   <tr>
+    <td> Os bugs conhecidos foram identificados e documentados</td>
+    <td> Documento de histórias Concluídas, Backlog da Sprint Refinado </td>
+    <td></td>
+    <td>X</td>
+    <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Não há maneira de saber se algum bug foi identificado.</td>
+    <td>Inexistentes</td>
+  </tr>
+  <tr>
     <td> O Backlog da release deve ser replanejado/repriorizado</td>
     <td> Backlog da Release </td>
     <td></td>
@@ -74,5 +82,83 @@ A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de
 
 ## Não conformidades
 
+|||
+|:-------------|:-------------|
+| **Título** | Sprint não foi finalizada |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | Histórias finalizadas não documentadas |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | Histórias não finalizadas não documentadas |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. Também não há como identificar quais histórias foram ou não foram finalizadas no prazo. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | Os motivos pelos quais uma história não foi concluída não foram documentadas. |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. Também não há como identificar quais histórias foram ou não foram finalizadas no prazo, nem as razões para tal. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues, assim como as razões pelos quais elas não foram concluídas. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | As dívidas para próximas sprints não foram identificadas nem documentadas |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. Também não há como identificar quais histórias foram ou não foram finalizadas no prazo, nem as razões para tal. Também não existe descrição de quais issues são dívidas. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues, assim como as razões pelos quais elas não foram concluídas. Diferenciar as issues que são dívidas por meio de labels. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | Os bugs conhecidos não foram identificados e documentados |
+| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. Também não há como identificar quais histórias foram ou não foram finalizadas no prazo, nem as razões para tal. Também não existe descrição de quais issues são dívidas, nem se existem bugs.  |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Se não existirem bugs, identificar no documento de finalização da sprint que não existem. |
+| **Prazo** | --- |
+
+|||
+|:-------------|:-------------|
+| **Título** | O Backlog da release não foi replanejado/repriorizado |
+| **Descrição** | O artefato está em branco. |
+| **Data da Identificação** | 15/04/2018 |
+| **Autor** | Roger da Silva Lenke |
+| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
+| **Complexidade** | -- |
+| **Recomendações** | Criar o artefato, e repriorizá-lo a cada sprint. |
+| **Prazo** | --- |
+
 [checklist]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist
 [criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-sprint-refinado
+[revisar]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-revisar
