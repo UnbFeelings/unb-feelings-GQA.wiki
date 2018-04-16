@@ -19,6 +19,9 @@ Allan Jefrey Pereira Nobre
 
 #### 2.1 Checklist
 
+**C**: Conformidade;
+**NC**: Não Conformidade;
+
 <table>
   <tr>
     <th>Lista informal de requisitos</th>
