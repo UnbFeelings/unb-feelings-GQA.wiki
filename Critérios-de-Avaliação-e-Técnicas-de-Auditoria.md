@@ -126,7 +126,6 @@
 * As histórias que não foram concluídas devem ser identificadas e documentadas.
 * Os motivos pelos quais uma história não foi concluída devem ser documentados.
 * As dívidas para próximas sprints devem ser identificadas e documentadas.
-* Os bugs conhecidos devem ser identificados e documentados.
 * O Backlog da release deve ser replanejado/repriorizado.
 ###### Técnicas de Auditoria
 * Checklist
