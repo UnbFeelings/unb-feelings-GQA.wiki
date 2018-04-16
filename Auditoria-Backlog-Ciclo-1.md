@@ -44,9 +44,10 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
   <tr>
     <td>Os requisitos estão documentados?</td>
     <td rowspan="2"> Requisitos</td>
-    <td></td>
     <td>X</td>
     <td></td>
+    <td></td>
+    <td>A descrição dos requisitos podem ser encontradas <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Ensino">aqui</a>.</td>
   </tr>
  <tr>
     <td>As features foram definidas?</td>
@@ -62,13 +63,8 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-| O backlog foi validado com o cliente?| X ||
-
-- Template de Entrevista Subjetiva
-
-|Pergunta| Resposta |
-|:---:|:---:|
-|Qual(is) a(s) métrica(s) selecionadas para serem medidas?| Resposta contendo as métricas selecionadas para medição.|
+| Teve reunião de planejamento de Backlog?| | |
+| O backlog foi validado com o cliente?| | |
 
 
 #### 2.3 Não conformidades
@@ -80,9 +76,9 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 | **Data da Identificação** | 16/04/2018  |
 | **Autor** | Naiara Andrade |
 | **Tipo** | Controle de Qualidade |
-| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 45 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 80 pontos, o que se encaixa em problemas **graves**, assim o prazo para resolução da Não conformidade é de 1 dia, mas visto que tem a necessidade da equipe de desenvolvimento e de processo, o prazo será de 3 dias. |
 | **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
-| **Prazo** | 18/04/2018 |
+| **Prazo** | 19/04/2018 |
 
 |||
 |:-------------|:-------------|
@@ -91,12 +87,13 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 | **Data da Identificação** | 16/04/2018  |
 | **Autor** | Naiara Andrade |
 | **Tipo** | Controle de Qualidade |
-| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 45 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 64 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
 | **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
-| **Prazo** | 18/04/2018 |
+| **Prazo** | 19/04/2018 |
 
 #### 2.4 GUT
 
 |               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
-| NC 01  | 5    | 5 | 5 | 125 |
+| NC 01  | 4 | 4 | 5 | 80 |
+| NC 02  | 4 | 4 | 4 | 64 |
