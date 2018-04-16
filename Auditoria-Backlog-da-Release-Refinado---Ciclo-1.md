@@ -32,7 +32,7 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
   </tr>
   <tr>
     <td>As histórias que foram concluídas estão identificadas e documentadas?</td>
-    <td>Documento de Histórias Concluídas, Backlog da Release Refinado, Issues</td>
+    <td>Documento de Histórias Concluídas, Issues</td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado. Há um conjunto de issues fechadas no Kanban do projeto, o que indica que as histórias foram terminadas, porém não há maneira de saber de qual sprint elas são, tampouco se foram concluídas no prazo.</td>
@@ -40,7 +40,7 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
   </tr>
   <tr>
     <td>As histórias que não foram concluídas foram identificadas e documentadas?</td>
-    <td>Documento de Histórias Concluídas, Backlog da Release Refinado, Issues</td>
+    <td>Documento de Histórias Concluídas, Issues</td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Há um conjunto de issues fechadas no Kanban do projeto, no entanto, não há maneira de saber a qual sprint as issues pertencem, tampouco maneiras de perceber se elas passaram por algum processo de revisão. Também não há maneira de saber quais issues não foram concluídas no prazo.</td>
@@ -48,7 +48,7 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
   </tr>
   <tr>
     <td> Os motivos pelos quais uma história não foi concluída foram documentados?</td>
-    <td> Documento de histórias Concluídas, Backlog da Release Refinado, Issues </td>
+    <td> Documento de histórias Concluídas, Issues </td>
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Há um conjunto de issues fechadas no Kanban do projeto, no entanto, não há maneira de saber a qual sprint as issues pertencem, tampouco maneiras de perceber se elas passaram por algum processo de revisão. Também não há maneira de saber quais issues não foram concluídas no prazo, nem seus motivos.</td>
@@ -60,14 +60,6 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
     <td></td>
     <td>X</td>
     <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Não há maneiras de saber se as issues abertas nos repositórios de desenvolvimento são dívidas ou se são novas funcionalidades, nem em que sprint serão realizadas.</td>
-    <td>Inexistentes</td>
-  </tr>
-  <tr>
-    <td> Os bugs conhecidos foram identificados e documentados</td>
-    <td> Documento de histórias Concluídas, Backlog da Release Refinado </td>
-    <td></td>
-    <td>X</td>
-    <td>O artefato objeto desta auditoria não existe e/ou não pôde ser identificado, de maneira que não há como identificar evidências da realização deste critério. Não há maneira de saber se algum bug foi identificado.</td>
     <td>Inexistentes</td>
   </tr>
   <tr>
@@ -143,19 +135,6 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
 | **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
 | **Complexidade** | -- |
 | **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues, assim como as razões pelos quais elas não foram concluídas. Diferenciar as issues que são dívidas por meio de labels. |
-| **Prazo** | --- |
-
-----
-
-|||
-|:-------------|:-------------|
-| **Título** | Os bugs conhecidos não foram identificados e documentados |
-| **Descrição** | Não existe indícios claros de quando uma sprint acabou, tampouco quais são as histórias de cada sprint. Também não há como identificar quais histórias foram ou não foram finalizadas no prazo, nem as razões para tal. Também não existe descrição de quais issues são dívidas, nem se existem bugs.  |
-| **Data da Identificação** | 15/04/2018 |
-| **Autor** | Roger da Silva Lenke |
-| **Tipo** | Processo de Desenvolvimento, atividade [Revisar][revisar] |
-| **Complexidade** | -- |
-| **Recomendações** | Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Se não existirem bugs, identificar no documento de finalização da sprint que não existem. |
 | **Prazo** | --- |
 
 ----
