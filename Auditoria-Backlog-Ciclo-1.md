@@ -18,13 +18,58 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 
 Foi utilizado a técnica de Checklist, observando-se quais métricas de processo foram coletadas e registradas na wiki da disciplina. O resultado foi o seguinte:
 
-| Artefato/Requisito | O que Verificar? (Sugestões) | Conformidade | Não Conformidade | Observações | Evidências |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Possui épicos? |   |    |  X  |   |  Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina. |
-| Possui features?   |   |    |  X  |   | Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.  |
-| Existe rastreabilidade entre os épicos e features?  |   |    |  X  |   |   |
-| Os épicos foram validados com o cliente? |  |    |  X  |   |  Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina. |
-| As features foram validadas com o cliente? |   |    |  X  |   | Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.  |
+<table>
+  <tr>
+    <th>Artefato/Requisito</th>
+    <th>Oque Verificar?</th>
+    <th>Conformidade</th>
+    <th>Não Conformidade</th>
+    <th>Observação</th>
+    <th>Evidências</th>
+  </tr>
+  <tr>
+    <td> Possui épicos?</td>
+    <td rowspan="5"> Backlog </td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+  </tr>
+  <tr>
+    <td>Possui features?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+
+  </tr>
+  <tr>
+    <td>Existe rastreabilidade entre os épicos e features?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+
+  </tr>
+  <tr>
+    <td>Os épicos foram validados com o cliente?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+ 
+  </tr>
+ <tr>
+    <td>As features foram validados com o cliente?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.</td>
+ 
+  </tr>
+
+
+</table>
 
 
 #### 2.2 Não conformidades
