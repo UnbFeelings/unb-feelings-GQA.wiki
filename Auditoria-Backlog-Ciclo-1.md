@@ -27,17 +27,8 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
-
- <tr>
-    <td>As features foram validados com o cliente?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
- 
-  </tr>
 <tr>
-    <td>O backlog existe?</td>
+    <td>Foi feito o backlog?</td>
     <td rowspan="5"> Backlog da Release</td>
     <td></td>
     <td>X</td>
@@ -45,7 +36,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
   </tr>
   <tr>
-    <td>O backlog está documento?</td>
+    <td>O backlog está documentado?</td>
     <td></td>
     <td>X</td>
     <td></td>
