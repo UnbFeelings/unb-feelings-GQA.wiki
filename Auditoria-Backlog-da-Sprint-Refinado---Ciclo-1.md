@@ -1,16 +1,15 @@
-## Auditor
+### 1. Identificadores da Auditoria
 
-Roger da Silva Lenke
+#### 1.1 Auditor Responsável
 
-## Data da Auditoria
+**Auditor**: Igor Gabriel
 
-15/04/2018
+#### 1.2 Data da Auditoria
+Data da realização da auditoria: 15 de Abril de 2018
 
-## Técnicas utilizadas
+#### 1.3 Técnicas Utilizadas
 
-A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de checklists. Esta técnica foi escolhida porque o documento, por si só, deve conter todas as características necessárias para que seja percebido se a equipe de desenvolvimento seguiu ou não o processo definido.
-O checklist utilizado está descrito abaixo.
-
+A técnica utilizada para a auditoria do Backlog da Sprint Refinado foi o uso de checklists. Esta técnica foi escolhida porque o documento, por si só, deve conter todas as características necessárias para que seja percebido se a equipe de desenvolvimento seguiu ou não o processo definido. O tempalte para o checklist está descrito no seguinte [link][checklist]. Os critérios utilizados para este artefato podem ser encontrados [aqui][criterios].
 
 ## Resultado da auditoria
 
@@ -71,5 +70,9 @@ O checklist utilizado está descrito abaixo.
     <td>Este artefato, no momento da auditoria, está em branco.</td>
     <td>Inexistentes</td>
   </tr>
+</table>
 
 ## Não conformidades
+
+[checklist]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist
+[criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-sprint-refinado
