@@ -5,7 +5,7 @@
 **Auditor**: Naiara Andrade
 
 #### 1.2 Data da Auditoria
-Data da realização da auditoria: 16 de Abril de 2018
+Data da realização da auditoria: 17 de Abril de 2018
 
 #### 1.3 Técnicas Utilizadas
 Para esta auditoria, está sendo utilizada a técnica de checklist. O template utilizado está disponível a seguir:
@@ -73,23 +73,23 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 |:-------------|:-------------|
 | **Título** | **NC 01** - Inexistência da documentação do Backlog. |
 | **Descrição** | Definição e documentação do Backlog. |
-| **Data da Identificação** | 16/04/2018  |
+| **Data da Identificação** | 17/04/2018  |
 | **Autor** | Naiara Andrade |
 | **Tipo** | Controle de Qualidade |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 80 pontos, o que se encaixa em problemas **graves**, assim o prazo para resolução da Não conformidade é de 1 dia, mas visto que tem a necessidade da equipe de desenvolvimento e de processo, o prazo será de 3 dias. |
 | **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
-| **Prazo** | 19/04/2018 |
+| **Prazo** | 20/04/2018 |
 
 |||
 |:-------------|:-------------|
 | **Título** | **NC 02** - Inexistência da documentação das _features_. |
 | **Descrição** | Definição e documentação das _features_. |
-| **Data da Identificação** | 16/04/2018  |
+| **Data da Identificação** | 17/04/2018  |
 | **Autor** | Naiara Andrade |
 | **Tipo** | Controle de Qualidade |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 64 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
 | **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
-| **Prazo** | 19/04/2018 |
+| **Prazo** | 20/04/2018 |
 
 #### 2.4 GUT
 
