@@ -11,6 +11,7 @@ Data da realização da auditoria: 16 de Abril de 2018
 Para esta auditoria, está sendo utilizada a técnica de checklist. O template utilizado está disponível a seguir:
 
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+- [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
 ### 2. Resultados da Auditoria
 
