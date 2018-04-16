@@ -13,7 +13,7 @@ Fabíola Malta Fleury
 
 ## 2 Resultados da Auditoria
 
-<p align="justify">Usando apenas a técnica de checklist é possível ver que não há o artefato de Backlog Refinado, pois o mesmo foi verificado na wiki da disciplina no repositório de documentos da equipe de de desenvolvimento e não se encontra.</p>
+<p align="justify">Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento) é possível afirmar que a equipe de desenvolvimento não segue o que foi descrito para o subprocesso de desenvolvimento</p>
 
 
 ## 3 Técnicas
