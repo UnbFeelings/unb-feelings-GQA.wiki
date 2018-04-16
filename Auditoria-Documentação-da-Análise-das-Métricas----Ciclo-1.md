@@ -22,7 +22,7 @@ Para a realização dessa auditoria, foi realizado um checklist para analisar os
     <th>Evidências</th>
   </tr>
   <tr>
-    <td>A documentação da análise das métricas deve ser realizada após a coleta das métricas.</td>
+    <td>Um relatório especificando quais foram as métricas que apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado devem ser especificadas.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -30,7 +30,7 @@ Para a realização dessa auditoria, foi realizado um checklist para analisar os
     <td></td>
   </tr>
   <tr>
-    <td>Esse plano deve ser realizada pela equipe de processo</td>
+    <td>Esse relatório deve ser realizada pela equipe de processo</td>
     <td></td>
     <td></td>
     <td></td>
@@ -38,7 +38,7 @@ Para a realização dessa auditoria, foi realizado um checklist para analisar os
     <td></td>
   </tr>
   <tr>
-    <td>Esse plano deve ser realizado no período planejado.</td>
+    <td>Esse relatório deve ser realizado no período planejado.</td>
     <td></td>
     <td></td>
     <td></td>
@@ -46,21 +46,14 @@ Para a realização dessa auditoria, foi realizado um checklist para analisar os
     <td></td>
   </tr>
   <tr>
-    <td>As métricas com valor satisfatório devem ser apresentadas.</td>
+    <td>Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td>As métricas com valor insatisfatório devem ser apresentadas.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
+
 </table>
 
 ----
@@ -80,23 +73,15 @@ O resultado obtido a partir da técnica de checklist foi:
     <th>Evidências</th>
   </tr>
   <tr>
-    <td>A documentação da análise das métricas deve ser realizada após a coleta das métricas.</td>
-    <td rowspan="5"> Documento da Análise de Métricas </td>
+    <td>Um relatório especificando quais foram as métricas que apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado devem ser especificadas.</td>
+    <td rowspan="5"> Relatório de Desempenho </td>
     <td></td>
     <td>X</td>
-    <td></td>
+    <td> Não foi realizado a análise das métricas, logo não existe o insumo necessário para a realização desse relatório.</td>
     <td>Inexistência desse documento</td>
   </tr>
   <tr>
-    <td>Esse plano deve ser realizada pela equipe de processo</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Inexistência desse documento</td>
-
-  </tr>
-  <tr>
-    <td>Esse plano deve ser realizado no período planejado.</td>
+    <td>Esse relatório deve ser realizada pela equipe de processo</td>
     <td></td>
     <td>X</td>
     <td></td>
@@ -104,21 +89,22 @@ O resultado obtido a partir da técnica de checklist foi:
 
   </tr>
   <tr>
-    <td>As métricas com valor satisfatório devem ser apresentadas.</td>
+    <td>Esse relatório deve ser realizado no período planejado.</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Inexistência desse documento</td>
+
+  </tr>
+  <tr>
+    <td>Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto</td>
     <td></td>
     <td>X</td>
     <td></td>
     <td>Inexistência desse documento</td>
  
   </tr>
-  <tr>
-    <td>As métricas com valor insatisfatório devem ser apresentadas.</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Inexistência desse documento</td>
 
-  </tr>
 </table>
 
 #### 2.2.2 Não Conformidades
