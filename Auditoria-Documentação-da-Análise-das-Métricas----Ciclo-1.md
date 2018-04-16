@@ -100,7 +100,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto</td>
     <td></td>
     <td>X</td>
-    <td></td>
+    <td>O documento não foi realizado, logo não há como utilizá-lo como um gerador de evidências para a melhoria de processo e qualidade.</td>
     <td>Inexistência desse documento</td>
  
   </tr>
