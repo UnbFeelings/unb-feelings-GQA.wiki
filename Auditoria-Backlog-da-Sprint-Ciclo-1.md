@@ -134,7 +134,7 @@ Ronyell Henrique dos Santos
 |Onde se encontra o documento de Planejamento da Sprint?| |
 
 
-#### 2.2 Não conformidades
+### 3. Não conformidades
 
 |||
 |:-------------|:-------------|
@@ -152,4 +152,4 @@ Ronyell Henrique dos Santos
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
 | NC -  | 5    | 5 | 5 | 125 |
 
-### 2.3. Anexos
+### 4. Anexos
