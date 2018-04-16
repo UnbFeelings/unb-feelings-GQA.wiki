@@ -149,8 +149,8 @@ Ronyell Henrique dos Santos
 | **Prazo** | 18/04/2018 |
 
 
-|               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
+|               Não Conformidade |           Gravidade           |       Urgência      |   Tendência     | GUT |
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
-| NC -  | 5    | 5 | 5 | 125 |
+| NC01  | 5    | 5 | 5 | 125 |
 
 ### 4. Anexos
