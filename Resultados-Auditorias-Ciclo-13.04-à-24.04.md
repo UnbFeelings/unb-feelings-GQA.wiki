@@ -20,8 +20,8 @@
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
 | [#ISSUE][#ISSUE] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] | |
 | [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] | |
-| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas----Ciclo-1) |
-| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-de-Desempenho----Ciclo-1) |
+| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas-Ciclo-1) |
+| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] | [Resultado](hhttps://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 23/04/2018 à 25/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Relatório Final][Relatório Final] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] | |
