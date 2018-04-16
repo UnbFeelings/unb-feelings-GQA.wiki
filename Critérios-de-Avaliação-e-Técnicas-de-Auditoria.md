@@ -136,6 +136,7 @@
 ###### Critérios de Avaliação
 * A sprint deve ter sido finalizada.
 * A revisão deve ter sido finalizada.
+* O relatorio da retrospectiva deve existir.
 * Os pontos negativos da sprint devem ser identificados e documentados.
 * Os pontos positivos da sprint devem ser identificados e documentados.
 * As propostas de melhoria para as próximas sprints estão identificadas e documentadas.
