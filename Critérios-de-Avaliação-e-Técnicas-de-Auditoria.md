@@ -119,7 +119,7 @@
 * Entrevista
 
 
-#### Backlog da Release Refinado
+#### Backlog da Sprint Refinado
 ###### Critérios de Avaliação
 * A sprint deve ter sido finalizada.
 * As histórias que foram concluídas devem ser identificadas e documentadas.
