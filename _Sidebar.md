@@ -27,11 +27,8 @@
    * [:mag_right: Planejar Auditorias do Ciclo][Planejar Auditorias do Ciclo]
    * [:mag_right: Executar Auditoria][Executar Auditoria]
 
-## **:calendar: Planejamento das Auditorias**
- * [:chart_with_upwards_trend: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
-
-## **:memo: Resultado das Auditorias**
- * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Resultados 1]
+## **:calendar: Planejamento/Resultado das Auditorias**
+ * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
 
 ## **:bar_chart: Análise de Resultados**
  * [:triangular_ruler: Análise - Ciclo - 13/04 à 24/04][Analise]
@@ -41,9 +38,8 @@
 [Estrutura Organizacional e de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Estrutura-Organizacional-e-de-Trabalho
 [Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
 [Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
-[Auditorias 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias-Ciclo-13.04-%C3%A0-24.04
+[Auditorias 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Auditorias-Ciclo-13.04-%C3%A0-24.04
 [Analise]:https://
-[Resultados 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Auditorias-Ciclo-13.04-%C3%A0-24.04
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
 [Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
 [Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
