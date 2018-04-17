@@ -140,7 +140,7 @@ Ronyell Henrique dos Santos
 | **Descrição** | Não existe nenhuma informação relacionada ao backlog da sprint|
 | **Data da Identificação** | 16/04/2018 |
 | **Autor** | Ronyell Henrique dos Santos |
-| **Tipo** | Controle de Qualidade |
+| **Tipo** | Planejamento |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 125 pontos, o que se encaixa em problemas crítico, assim o prazo para resolução da Não conformidade é de 1 dia  |
 | **Recomendações** | Criar milestone para cada sprint, relacionar as issues às sprints, designar recursos para cada issue, escrever, no corpo da issue, a história em voz de usuário e os critérios de aceitação, criar epics ou tags representando as features e indicar o relacionamento. Criar planejamento da Sprint|
 | **Prazo** | 18/04/2018 |
