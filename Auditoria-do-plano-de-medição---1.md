@@ -145,8 +145,6 @@ O resultado obtido a partir da técnica de checklist foi:
 
 #### 2.2.2 Não Conformidades
 
-
-|              |              |
 |:-------------|:-------------|
 | **Título** | Análises do que será medido |
 | **Descrição** | As análises do que será medido não existem e/ou estão incompletas |
@@ -157,7 +155,6 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Recomendações** |  |
 | **Prazo** |  |
 
-|              |              |
 |:-------------|:-------------|
 | **Título** | Planejamento de coleta |
 | **Descrição** | Os planejamentos de coletas não existem |
