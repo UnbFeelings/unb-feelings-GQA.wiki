@@ -12,6 +12,9 @@ Para esta auditoria, está sendo utilizada a técnica de _checklist_. O template
 
 Para a realização dessa auditoria, foi realizado um _checklist_ para analisar os pontos necessários. O _checklist_ utilizado está disponível a seguir: 
 
+**C**: Conformidade;
+**NC**: Não Conformidade;
+
 <table>
   <tr>
     <th>Plano de medição</th>
@@ -77,6 +80,9 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
 
 #### 2.2.1 Resultado das Técnicas
 O resultado obtido a partir da técnica de checklist foi: 
+
+**C**: Conformidade;
+**NC**: Não Conformidade;
 
 <table>
   <tr>
