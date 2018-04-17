@@ -82,5 +82,5 @@
 [Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
 
 [#44]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/44
-
+[#50]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/50
 [#ISSUE]:https://
