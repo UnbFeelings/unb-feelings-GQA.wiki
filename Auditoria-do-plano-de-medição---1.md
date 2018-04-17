@@ -99,7 +99,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>O plano de medição está na página [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)</td>
   </tr>
   <tr>
     <td>O plano de medição está seguindo o GQM?</td>
@@ -107,7 +107,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Segundo o tópico [3](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o#3-especifica%C3%A7%C3%B5es-de-medi%C3%A7%C3%B5es-do-projeto-de-software) do plano de medição, o plano seguirá o GQM.</td>
   </tr>
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
@@ -115,7 +115,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Os objetivos estratégicos estão descritos no [aqui](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o#12-descri%C3%A7%C3%A3o-organizacional)</td>
   </tr>
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
@@ -123,14 +123,14 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Pode ser visto as questões derivadas de cada objetivos [aqui](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade#1-processo-de-garantia-da-qualidade)</td>
   </tr>
   <tr>
     <td>O plano de medição contêm as análises do que será medido?</td>
     <td>Os tópicos do plano de medição</td>
     <td></td>
     <td>X</td>
-    <td></td>
+    <td>Segundo a atividade [planejar medições](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#311-planejar-medi%C3%A7%C3%B5es) do processo de medição e análise, o plano de medições deveria conter as análises do que será medido, entretanto tais análises não foram encontradas no plano de medições.</td>
     <td></td>
   </tr>
   <tr>
@@ -138,7 +138,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>Os tópicos do plano de medição</td>
     <td></td>
     <td>X</td>
-    <td></td>
+    <td>Segundo a atividade [planejar medições](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#311-planejar-medi%C3%A7%C3%B5es) do processo de medição e análise, o plano de medições deveria conter o planejamento das coletas, entretanto tais análises não foram encontradas no plano de medições.</td>
     <td></td>
   </tr>
 </table>
