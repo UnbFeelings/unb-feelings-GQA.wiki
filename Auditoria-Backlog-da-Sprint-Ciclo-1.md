@@ -1,6 +1,3 @@
-Backlog da Sprint
-===
-
 ### 1. Identificadores da Auditoria
 
 #### 1.1 Auditor
@@ -135,7 +132,7 @@ Ronyell Henrique dos Santos
 |Onde se encontra o documento de Planejamento da Sprint?|Não foi feito|
 
 
-### 3. Não conformidades
+#### 2.3. Não conformidades
 
 |||
 |:-------------|:-------------|
