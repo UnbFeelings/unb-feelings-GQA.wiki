@@ -14,7 +14,7 @@
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Release Refinado][Backlog da Release Refinado] |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
-| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] |
+| [#50][#50] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] |
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] |
 | [#ISSUE][#ISSUE] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] |
 | [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |
