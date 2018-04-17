@@ -90,3 +90,4 @@ A técnica utilizada para a auditoria do Relatório da Retrospectiva foram os ch
 [checklist]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist
 [criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-da-retrospectiva
 [retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2115-realizar-retrospectiva-
+[revisar]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-revisar
