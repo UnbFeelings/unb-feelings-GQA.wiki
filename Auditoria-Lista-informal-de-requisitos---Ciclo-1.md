@@ -79,14 +79,14 @@ Allan Jefrey Pereira Nobre
 
 |||
 |:-------------|:-------------|
-| **Título** | --- |
-| **Descrição** | --- |
-| **Data da Identificação** | --- |
+| **Título** | Inexistência da Lista Informal de Requisitos |
+| **Descrição** | O Artefato, Lista Informal de Requisitos, planejado no processo não foi criado ou documentado pela equipe de desenvolvimento. |
+| **Data da Identificação** | 16/04/2018 |
 | **Autor** | Allan Jefrey Pereira Nobre |
-| **Tipo** | --- |
-| **Complexidade** | --- |
-| **Recomendações** | --- |
-| **Prazo** | --- |
+| **Tipo** | Subprocesso de Requisitos, atividade [Elicitar Requisitos](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2211-elicitar-requisitos) |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 4 pontos (Gravidade -> 2 * Urgência -> 1 * Tendência -> 2), o que se encaixa em problemas simples, fazendo com que o prazo para resolução da Não conformidade fosse de 5 dias. |
+| **Recomendações** | Procurar traze o cliente para dentro do processo de desenvolvimento o máximo possível, já que essa fase inicial de requisitos foi afetada pela falta desse artefato previsto no processo. |
+| **Prazo** | Apesar da Matriz GUT, essa não conformidade remete-se a um problema passado, no qual não se tem solução atual. Logo, não aplica-se prazo de correção, somente recomendações. |
 
 ### 4. Anexos
 
