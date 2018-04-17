@@ -39,7 +39,7 @@ Foi observado pelos entrevistados que a comunicação dos membros da equipe se d
 ## 4 Não conformidades
 Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento) é possível afirmar que a equipe de desenvolvimento não segue o que foi descrito para o subprocesso de desenvolvimento, assim, faz-se necessária a documentação das seguintes não conformidades:
 
-## NC 01 Não realização do Planejamento da Sprint
+## [NC 01 Não realização do Planejamento da Sprint](https://github.com/UnbFeelings/unb-feelings-docs/issues/15)
 
 |||
 |:-------------|:-------------|
@@ -50,14 +50,14 @@ Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-fee
 | **Tipo** | Desenvolvimento |
 | **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 80 pontos, o que se encaixa em problema crítico, assim o prazo para resolução da Não conformidade é de 1 dia |
 | **Recomendações** | Realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário em que todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião |
-| **Prazo** | 17/04/2018* A definir |
+| **Prazo** | Realizar o planejamento na sprint seguida |
 
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
 | NC 01 | 4 | 4 | 5 | 80 |
 
-## NC 02 Não realização da Daily Meeting
+## [NC 02 Não realização da Daily Meeting](https://github.com/UnbFeelings/unb-feelings-docs/issues/16)
 
 |||
 |:-------------|:-------------|
@@ -68,14 +68,14 @@ Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-fee
 | **Tipo** | Desenvolvimento |
 | **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 8 pontos, o que se encaixa em problema simples, assim o prazo para resolução da Não conformidade é de 5 dias |
 | **Recomendações** | Reavaliar no processo se é realmente necessário a realização de reuniões de daily meeting já que a equipe já faz essa comunicação rapidamente via telegram. |
-| **Prazo** | 21/04/2018* A definir |
+| **Prazo** | 22/04/2018 |
 
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
 | NC 02 | 2 | 2 | 2 | 8 |
 
-## NC 03 Não realização de testes no desenvolvimento*
+## [NC 03 Não realização de testes no desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/issues/17)
 
 |||
 |:-------------|:-------------|
@@ -92,7 +92,7 @@ Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-fee
 |:---:|:---:|:---:|:---:|:---:|
 | NC 03 | 5 | 5 | 5 | 125 |
 
-## NC 04 Não realização de reuniões de retrospectiva da sprint
+## [NC 04 Não realização de reuniões de retrospectiva da sprint](https://github.com/UnbFeelings/unb-feelings-docs/issues/11)
 
 |||
 |:-------------|:-------------|
@@ -103,7 +103,7 @@ Observando os [critérios de avaliação](https://github.com/UnbFeelings/unb-fee
 | **Tipo** | Desenvolvimento |
 | **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 125 pontos, o que se encaixa em problema crítico, assim o prazo para resolução da Não conformidade é de 1 dia |
 | **Recomendações** | A reunião de retrospectiva da sprint é fundamental para diagnóstico do processo, sendo assim, recomenda-se a realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário que todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião  |
-| **Prazo** | 21/04/2018* A definir |
+| **Prazo** | Visualizar na [issue](https://github.com/UnbFeelings/unb-feelings-docs/issues/11) |
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
