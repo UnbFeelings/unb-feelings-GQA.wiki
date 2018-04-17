@@ -71,7 +71,7 @@ O resultado obtido a partir da técnica de checklist foi:
 <table>
   <tr>
     <th>Plano de medição refinado</th>
-    <th>Oque Verificar? (Sugestões)</th>
+    <th>O que Verificar? (Sugestões)</th>
     <th>C</th>
     <th>NC</th>
     <th>Observação</th>
@@ -80,33 +80,33 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição refinado existe?</td>
     <td>O plano de medição refinado</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Foi criado um novo documento para armazenamento das informações descritas pelo plano de medição refinado na página <a href"https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade">processo de garantia de qualidade</a>.</td>
   </tr>
   <tr>
     <td>O plano de medição refinado contêm as métricas que serão utilizadas para cada questão?</td>
     <td>Os tópicos do plano de medição refinado</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>As métricas para cada questão podem ser vistas no documento <a href"https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo-de-Garantia-da-Qualidade">processo de garantia de qualidade</a></td>
   </tr>
   <tr>
     <td>O plano de medição refinado contêm as técnicas utilizadas para cada métrica?</td>
     <td>Os tópicos do plano de medição refinado</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>X</td>
+    <td>Existem métricas sem técnicas ainda.</td>
     <td></td>
   </tr>
   <tr>
     <td>O plano de medição refinado contêm os indicadores referentes às métricas?</td>
     <td>Os tópicos do plano de medição refinado</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>X</td>
+    <td>Existem métricas sem indicadores ainda.</td>
     <td></td>
   </tr>
 </table>
@@ -116,9 +116,9 @@ O resultado obtido a partir da técnica de checklist foi:
 
 |              |              |
 |:-------------|:-------------|
-| **Título** |  |
-| **Descrição** |  |
-| **Data da Identificação** | |
+| **Título** | Métricas sem técnicas de coleta |
+| **Descrição** | As métricas não tem as técnicas de coletas |
+| **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
 | **Tipo** |  |
 | **Complexidade** |  |
