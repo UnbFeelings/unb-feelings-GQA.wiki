@@ -18,8 +18,8 @@
 | [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
 | [#33][#33] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-Processo-Ciclo-1) |
 | [#35][#35] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-C%C3%B3digo-Ciclo-1) |
-| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas-Ciclo-1) |
-| [#ISSUE][#ISSUE] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-1) |
+| [#47][#47] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas-Ciclo-1) |
+| [#48][#48] | 20/04/2018 à 22/04/2018 |[@joaopaulonsoares](https://github.com/joaopaulonsoares)| [Relatório de Desempenho][Relatório de Desempenho] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-1) |
 | [#ISSUE][#ISSUE] | 23/04/2018 à 25/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Relatório Final][Relatório Final] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@JonathanRufino](https://github.com/JonathanRufino)| [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] | |
 | [#ISSUE][#ISSUE] | 22/04/2018 à 24/04/2018 |[@freemanpivo](https://github.com/freemanpivo)| [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] | |
@@ -94,5 +94,9 @@
 [Resultado-Relatório-Retrospectiva-1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-1
 
 [#44]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/44
+
+[#47]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/47
+
+[#48]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/48
 
 [#ISSUE]:https://
