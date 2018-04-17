@@ -1,4 +1,4 @@
-## 1. Resultados
+## 1. Planejamento e Resultados
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
