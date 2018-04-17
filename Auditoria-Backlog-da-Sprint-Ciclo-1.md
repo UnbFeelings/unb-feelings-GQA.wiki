@@ -53,7 +53,7 @@ Ronyell Henrique dos Santos
     <td></td>
     <td align="center">X</td>
     <td></td>
-    <td></td>
+    <td>Não existe documento de Planejamento da Sprint, as issues não foram relacionadas a uma sprint e sim a uma release e não existe um documento Backlog da Sprint.</td>
   </tr>
   <tr>
     <td>As histórias de usuário são escritas em voz de usuário?</td>
