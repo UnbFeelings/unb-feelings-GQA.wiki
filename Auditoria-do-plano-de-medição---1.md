@@ -96,7 +96,7 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição existe?</td>
     <td>O plano de medição</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -104,7 +104,7 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição está seguindo o GQM?</td>
     <td>Os tópicos do plano de medição</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -112,7 +112,7 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
     <td>Os tópicos do plano de medição</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -120,7 +120,7 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
     <td>Os tópicos do plano de medição</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -129,7 +129,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>O plano de medição contêm as análises do que será medido?</td>
     <td>Os tópicos do plano de medição</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
@@ -137,7 +137,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>O plano de medição contêm o planejamento das coletas?</td>
     <td>Os tópicos do plano de medição</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
