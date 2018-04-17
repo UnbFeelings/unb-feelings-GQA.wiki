@@ -16,8 +16,8 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   <tr>
     <th>Plano de medição</th>
     <th>Oque Verificar? (Sugestões)</th>
-    <th>Conformidade</th>
-    <th>Não Conformidade</th>
+    <th>C</th>
+    <th>NC</th>
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
