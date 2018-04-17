@@ -2,7 +2,7 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] |
+| [#44][#44] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] |
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] |
 | [#ISSUE][#ISSUE] | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |
 | [#ISSUE][#ISSUE] | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] |
@@ -81,5 +81,6 @@
 
 [Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
 
+[#44]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/44
 
 [#ISSUE]:https://
