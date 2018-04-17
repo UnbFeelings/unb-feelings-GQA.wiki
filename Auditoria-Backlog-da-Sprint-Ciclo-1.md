@@ -151,3 +151,5 @@ Ronyell Henrique dos Santos
 | NC01  | 5    | 5 | 5 | 125 |
 
 ### 4. Anexos
+
+<img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/USFirstRelease.png">
