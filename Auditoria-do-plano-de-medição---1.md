@@ -151,10 +151,11 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Descrição** | As análises do que será medido não existem e/ou estão incompletas |
 | **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
-| **Tipo** |  |
+| **Tipo** | Controle de qualidade |
 | **Complexidade** |  |
 | **Recomendações** |  |
 | **Prazo** |  |
+
 
 |||
 |:-------------|:-------------|
@@ -162,7 +163,7 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Descrição** | Os planejamentos de coletas não existem |
 | **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
-| **Tipo** |  |
+| **Tipo** | Controle de qualidade |
 | **Complexidade** |  |
 | **Recomendações** |  |
 | **Prazo** |  |
