@@ -57,11 +57,13 @@ Allan Jefrey Pereira Nobre
 |:---:|:---:|:---:|
 | A Lista informal de requisitos foi feita?|||
 | Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? |||
+| Os requisitos foram elicitados gerando essa lista? ||| 
 
 |Pergunta| Resposta |
 |:---:|:---:|
-| Qual a necessidade do Cliente, entendida através da reunião? | |
-| Quais técnicas de Elicitação foram utilizadas?| |
+| Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | |
+| Houve algum tipo de interação com o cliente para gerar essa lista? | |
+| Quais técnicas de Elicitação foram utilizadas? | |
 
 ##### 2.2.2 **Entrevistado**: 
 
