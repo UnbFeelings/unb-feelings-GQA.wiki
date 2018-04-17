@@ -25,7 +25,7 @@ Ronyell Henrique dos Santos
   </tr>
 
   <tr>
-    <td>Alguma necessidade de treinamento foi identificada?</td>
+    <td>Existe um documento para registro do planejamento dos treinamentos?</td>
     <td rowspan="7">Planejamento de Treinamentos</td>
     <td></td>
     <td></td>
@@ -33,7 +33,7 @@ Ronyell Henrique dos Santos
     <td></td>
   </tr>
   <tr>
-    <td>Existe um documento para registro do planejamento dos treinamentos?</td>
+    <td>Alguma necessidade de treinamento foi identificada?</td>
     <td></td>
     <td></td>
     <td></td>
