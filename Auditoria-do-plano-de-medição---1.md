@@ -148,9 +148,9 @@ O resultado obtido a partir da técnica de checklist foi:
 
 |              |              |
 |:-------------|:-------------|
-| **Título** |  |
-| **Descrição** |  |
-| **Data da Identificação** | |
+| **Título** | Análises do que será medido |
+| **Descrição** | As análises do que será medido não existem e/ou estão incompletas |
+| **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
 | **Tipo** |  |
 | **Complexidade** |  |
