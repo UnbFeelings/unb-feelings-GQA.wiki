@@ -20,8 +20,7 @@
 #### **Requisitos**
 ###### Critérios de Avaliação
 * Os Requisitos devem existir; 
-* A equipe de desenvolvimento deve ter sido reunida para analisar os requisitos; 
-* O cliente deve ter participado da reunião para analisar os requisitos; 
+* A equipe de desenvolvimento deve ter sido reunida para analisar os requisitos;  
 * Os requisitos devem ter sido analisados pelos membros da equipe. 
 ###### Técnicas de Auditoria
 * Checklist 
