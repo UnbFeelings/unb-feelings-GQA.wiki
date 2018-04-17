@@ -9,8 +9,9 @@ Ronyell Henrique dos Santos
 #### 1.2 Data da Auditoria
 16/04/2018
 
-#### 1.3 Lista das técnicas utilizadas durante a auditoria, assim como apresentação dos templates correspondentes de cada uma.
+#### 1.3 Técnicas.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+- [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
 ### 1.2. Resultados da Auditoria
 
