@@ -120,7 +120,7 @@ Ronyell Henrique dos Santos
 |||
 |:-------------|:-------------|
 | **Título** | Treinamentos não planejados |
-| **Descrição** | Houveram treinamentos feitos, no entanto os treinamentos não foram planejados para o ciclo, ao menos não existem evidências que isso foi feito  |
+| **Descrição** | Houveram treinamentos, segundo alguns integrantes da equipe, no entanto os treinamentos não foram planejados para o ciclo, ao menos não existem evidências que isso foi feito.  |
 | **Data da Identificação** | 16/04/2018 |
 | **Autor** | Ronyell Henrique dos Santos |
 | **Tipo** | Planejamento |
