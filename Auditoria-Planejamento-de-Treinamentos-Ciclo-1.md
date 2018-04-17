@@ -18,8 +18,8 @@ Ronyell Henrique dos Santos
   <tr>
     <th>Planejamento de Treinamentos</th>
     <th>O que Verificar? (Sugestões)</th>
-    <th>Conformidade</th>
-    <th>Não Conformidade</th>
+    <th>C</th>
+    <th>NC</th>
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
