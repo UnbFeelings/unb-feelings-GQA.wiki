@@ -14,8 +14,8 @@
 | [#ISSUE][#ISSUE] | 17/04/2018 à 19/04/2018 | [@Matheusss03](https://github.com/Matheusss03) | [Incremento de Software][Incremento de Software] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software---Ciclo-1) |
 | [#32][#32] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Backlog da Release Refinado][Backlog da Release Refinado] | [Resultado][Resultado Backlog da Release Refinado - 1] |
 | [#39][#39] | 18/04/2018 à 19/04/2018 | [@rdlenke](https://github.com/Rdlenke) | [Relatório da Retrospectiva][Relatório da Retrospectiva] | [Resultado][Resultado-Relatório-Retrospectiva-1] | 
-| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] | |
-| [#ISSUE][#ISSUE] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
+| [#50][#50] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição][Plano de medição] | |
+| [#53][#53] | 18/04/2018 à 19/04/2018 | [@maugustoo](https://github.com/maugustoo) | [Plano de medição Refinado][Plano de medição Refinado] | |
 | [#33][#33] | 19/04/2018 à 21/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Processo][Métricas de Processo] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-Processo-Ciclo-1) |
 | [#35][#35] | 20/04/2018 à 22/04/2018 | [@igor-gme](https://github.com/igor-gme) | [Métricas de Código][Métricas de Código] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-de-C%C3%B3digo-Ciclo-1) |
 | [#47][#47] | 20/04/2018 à 22/04/2018 | [@joaopaulonsoares](https://github.com/joaopaulonsoares) | [Documentação da análise das Métricas][Documentação da análise das Métricas] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Documenta%C3%A7%C3%A3o-da-An%C3%A1lise-das-M%C3%A9tricas-Ciclo-1) |
@@ -100,5 +100,10 @@
 [#48]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/48
 
 [#49]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/49
+
+[#50]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/50
+
+[#53]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/53
+
 
 [#ISSUE]:https://
