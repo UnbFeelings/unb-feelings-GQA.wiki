@@ -152,9 +152,9 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
 | **Tipo** | Controle de qualidade |
-| **Complexidade** |  |
+| **Complexidade** | Com base na matriz GUT temos a Gravidade 4, a Urgência 4 e a Tendência 5 = 80, logo será dado 1 dia para prazo de correção |
 | **Recomendações** |  |
-| **Prazo** |  |
+| **Prazo** | 18/04/2018 |
 
 
 |||
@@ -164,6 +164,6 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Data da Identificação** | 17/04/2018 |
 | **Autor** | Marcelo Augusto |
 | **Tipo** | Controle de qualidade |
-| **Complexidade** |  |
+| **Complexidade** | Com base na matriz GUT temos a Gravidade 4, a Urgência 4 e a Tendência 5 = 80, logo será dado 1 dia para prazo de correção |
 | **Recomendações** |  |
-| **Prazo** |  |
+| **Prazo** | 18/04/2018 |
