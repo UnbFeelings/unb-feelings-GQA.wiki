@@ -125,7 +125,7 @@ Ronyell Henrique dos Santos
 | **Autor** | Ronyell Henrique dos Santos |
 | **Tipo** | Planejamento |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 18 pontos, o que se encaixa em problemas simples, mesmo que isso indique 5 dias para resolução, o tempo não se aplica a esse caso, uma vez que os treinamentos já foram realizados.|
-| **Recomendações** | É recomendado que o planejamento dos treinamentos ocorram ao final/começo de cada sprint, modificando assim o processo de desenvovimento, onde os treinamentos são identificados no início da release. Também é recomendado que gerem evidências dos treinamentos, como o planejamento da sprint |
+| **Recomendações** | É recomendado que o planejamento dos treinamentos ocorra ao final/começo de cada sprint, modificando assim o processo de desenvovimento, onde os treinamentos são identificados no início da release. Também é recomendado que gerem evidências dos treinamentos, como o planejamento da sprint |
 | **Prazo** | Não se aplica |
 
 |               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
