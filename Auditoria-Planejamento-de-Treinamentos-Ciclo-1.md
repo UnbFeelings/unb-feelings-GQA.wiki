@@ -28,49 +28,49 @@ Ronyell Henrique dos Santos
     <td>Existe um documento para registro do planejamento dos treinamentos?</td>
     <td rowspan="7">Planejamento de Treinamentos</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Alguma necessidade de treinamento foi identificada?</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Os objetivos dos treinamentos existem no planejamento?</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>No documento de treinamento existe a descrição do que será ministrado?</td>
-    <td align="center"></td>
     <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td> Responsáveis foram definidos para cada treinamento?</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Os horários e a datas estão presentes no documento de planejamento?</td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>As ferramentas utilizadas no treinamento estão definidas no planejamento? </td>
     <td></td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
   </tr>
