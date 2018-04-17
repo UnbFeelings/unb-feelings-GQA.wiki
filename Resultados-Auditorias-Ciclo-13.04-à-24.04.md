@@ -4,8 +4,8 @@
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] | |
-| [#ISSUE][#ISSUE] | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado---Ciclo-1) |
-| [#ISSUE][#ISSUE] | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado---Ciclo-1)|
+| [#45](https://github.com/UnbFeelings/unb-feelings-GQA/issues/45) | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado---Ciclo-1) |
+| [#46](https://github.com/UnbFeelings/unb-feelings-GQA/issues/46) | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado---Ciclo-1)|
 | [#ISSUE][#ISSUE] | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Planejamento de Treinamentos][Planejamento de Treinamentos] | |
 | [#ISSUE][#ISSUE] | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Backlog da Sprint][Backlog da Sprint] | |
 | [#40](https://github.com/UnbFeelings/unb-feelings-GQA/issues/40) | 17/04/2018 à 19/04/2018| [@naiieandrade](https://github.com/naiieandrade) | [Backlog][Backlog] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Ciclo-1) |
