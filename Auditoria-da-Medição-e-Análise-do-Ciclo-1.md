@@ -38,7 +38,7 @@ As métricas foram definidas de acordo com o GQM, na definição do plano de an�
 
 ## 4 Não conformidades
 
-## NC 01 Não realização da coleta de métricas
+## [NC 01 Não realização da coleta de métricas](https://github.com/UnbFeelings/unb-feelings-docs/issues/18)
 
 |||
 |:-------------|:-------------|
@@ -49,7 +49,7 @@ As métricas foram definidas de acordo com o GQM, na definição do plano de an�
 | **Tipo** | Desenvolvimento e Processo |
 | **Complexidade** | Com base na Política de Não Conformidades utilizando a matriz GUT, obteve-se uma pontuação de 48 pontos, o que se encaixa em problema mediano, assim o prazo para resolução da Não conformidade é de 3 dias |
 | **Recomendações** | É recomendável que o time de processo se reúna com o time de desenvolvimento para discutir a importância da coleta de métricas e como fazê-la.  |
-| **Prazo** | 19/04/2018* A definir |
+| **Prazo** | 20/04/2018 |
 
 |Pergunta| Gravidade |Urgência |Tendência|GUT|
 |:---:|:---:|:---:|:---:|:---:|
