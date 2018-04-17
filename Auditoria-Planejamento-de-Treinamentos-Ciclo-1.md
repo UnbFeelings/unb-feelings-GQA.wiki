@@ -1,6 +1,3 @@
-Planejamento de Treinamentos
-===
-
 ### 1. Identificadores da Auditoria
 
 #### 1.1 Auditor
@@ -13,9 +10,9 @@ Ronyell Henrique dos Santos
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
 - [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
-### 1.2. Resultados da Auditoria
+### 2. Resultados da Auditoria
 
-#### 1.2.1 Checklist
+#### 2.1 Checklist
 
 <table>
   <tr>
@@ -79,7 +76,7 @@ Ronyell Henrique dos Santos
   </tr>
 </table>
 
-#### 1.2.2 Entrevista
+#### 2.2 Entrevista
 
 **Entrevistado**: Gabriela Alves
 
@@ -131,7 +128,5 @@ Ronyell Henrique dos Santos
 | **Recomendações** | Sugestões para resolver a **NC** |
 | **Prazo** | Data limite para resolução da **NC** |
 
-### 1.3. Anexos
 
-Anexos considerados importantes.
 
