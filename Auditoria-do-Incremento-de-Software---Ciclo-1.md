@@ -34,7 +34,7 @@ Para a auditoria em questão foi utilizada as seguintes técnicas seguindo o _te
 | 2º| A Sprint atual foi planejada? | | |
 | 3º| O Planejamento está descrito na Wiki? | | |
 | 4º| As estórias da Sprint passada foram todas concluídas? | | |
-| 6º| Elas estão na Branch funcional? | | |
+| 6º| As estórias feitas estão na Branch funcional? | | |
 | 7º| As funcionalidades estão integradas (integração contínua)? | | |
 
 ### 2.2 - Não Conformidades Encontradas
