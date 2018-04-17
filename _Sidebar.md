@@ -27,7 +27,7 @@
    * [:mag_right: Planejar Auditorias do Ciclo][Planejar Auditorias do Ciclo]
    * [:mag_right: Executar Auditoria][Executar Auditoria]
 
-## **:calendar: Planejamento/Resultado das Auditorias**
+## **:calendar: Planejamento e Resultado das Auditorias**
  * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
 
 ## **:bar_chart: Análise de Resultados**
