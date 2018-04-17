@@ -26,7 +26,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição existe?</td>
-    <td></td>
+    <td>O plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -34,7 +34,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição está seguindo o GQM?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -42,7 +42,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -50,7 +50,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -58,7 +58,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição contêm as análises do que será medido?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -66,7 +66,7 @@ Para a realização dessa auditoria, foi realizado um _checklist_ para analisar 
   </tr>
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -95,7 +95,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição existe?</td>
-    <td></td>
+    <td>O plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -103,7 +103,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição está seguindo o GQM?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -111,7 +111,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -119,7 +119,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -127,7 +127,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição contêm as análises do que será medido?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
@@ -135,7 +135,7 @@ O resultado obtido a partir da técnica de checklist foi:
   </tr>
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
-    <td></td>
+    <td>Os tópicos do plano de medição</td>
     <td></td>
     <td></td>
     <td></td>
