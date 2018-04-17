@@ -88,8 +88,8 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <th>Plano de medição</th>
     <th>Oque Verificar? (Sugestões)</th>
-    <th>Conformidade</th>
-    <th>Não Conformidade</th>
+    <th>C</th>
+    <th>NC</th>
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
