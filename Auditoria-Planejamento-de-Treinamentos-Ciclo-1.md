@@ -29,50 +29,50 @@ Ronyell Henrique dos Santos
     <td rowspan="7">Planejamento de Treinamentos</td>
     <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
+    <td>Foram feitos treinamentos pelos relatos de integrantes da equipe, mas estes não foram formalizados, portanto não existem evidências objetivas dos treinamentos planejados e/ou executados.</td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td>Alguma necessidade de treinamento foi identificada?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td>Os objetivos dos treinamentos existem no planejamento?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td>No documento de treinamento existe a descrição do que será ministrado?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td> Responsáveis foram definidos para cada treinamento?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td>Os horários e a datas estão presentes no documento de planejamento?</td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
   <tr>
     <td>As ferramentas utilizadas no treinamento estão definidas no planejamento? </td>
     <td></td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não há indícios da existência de um documento de planejamento de treinamentos.</td>
   </tr>
 </table>
 
@@ -119,14 +119,16 @@ Ronyell Henrique dos Santos
 
 |||
 |:-------------|:-------------|
-| **Título** | Título da **NC** |
-| **Descrição** | Descrição detalhada da **NC** caso seja necessário |
-| **Data da Identificação** | Data em que a **NC** foi identificada |
-| **Autor** | Pessoa que descreveu a **NC** |
-| **Tipo** | Contexto ao qual a **NC** está associada |
-| **Complexidade** | Nível de dificuldade associado para resolver a **NC** |
-| **Recomendações** | Sugestões para resolver a **NC** |
-| **Prazo** | Data limite para resolução da **NC** |
+| **Título** | Treinamentos não planejados |
+| **Descrição** | Houveram treinamentos feitos, no entanto os treinamentos não foram planejados para o ciclo, ao menos não existem evidências que isso foi feito  |
+| **Data da Identificação** | 16/04/2018 |
+| **Autor** | Ronyell Henrique dos Santos |
+| **Tipo** | Garantia da Qualidade |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 18 pontos, o que se encaixa em problemas simples, mesmo que isso indique 5 dias para resolução, o tempo não se aplica a esse caso, uma vez que os treinamentos já foram realizados.|
+| **Recomendações** | É recomendado que o planejamento dos treinamentos ocorram ao final/começo de cada sprint, modificando assim o processo de desenvovimento, onde os treinamentos são identificados no início da release. Também é recomendado que gerem evidências dos treinamentos, como o planejamento da sprint |
+| **Prazo** | Não se aplica |
 
-
+|               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
+|:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
+| NC 01  | 2 | 3 | 3 | 18 |
 
