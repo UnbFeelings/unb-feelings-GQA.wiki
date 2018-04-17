@@ -1,0 +1,79 @@
+Requisitos
+===
+
+### 1. Identificadores da Auditoria
+
+#### 1.1 Auditor
+
+Allan Jefrey Pereira Nobre
+
+#### 1.2 Data da Auditoria
+
+17/04/2018
+
+#### 1.3 Técnicas
+- [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+- [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
+
+### 2. Resultados da Auditoria
+
+#### 2.1 Checklist
+
+**C**: Conformidade;
+**NC**: Não Conformidade;
+
+<table>
+  <tr>
+    <th>Requisitos</th>
+    <th>O que Verificar? (Sugestões)</th>
+    <th>C</th>
+    <th>NC</th>
+    <th>Observação</th>
+    <th>Evidências</th>
+  </tr>
+  <tr>
+   <tr>
+    <td>Os Requisitos existem?</td>
+    <td rowspan="8">Os Requisitos</td>
+    <td></td>
+    <td align="center"></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+#### 2.2 Entrevista
+
+##### 2.2.1 **Entrevistado**: 
+
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| A equipe de desenvolvimento foi reunida para analisar os Requisitos? |||
+| Os requisitos foram analisados pela equipe? |||
+
+##### 2.2.2 **Entrevistado**: 
+
+...
+
+##### 2.2.3 **Entrevistado**: 
+
+...
+
+### 3. Não conformidades
+
+#### 3.1 Não conformidade X
+
+|||
+|:-------------|:-------------|
+| **Título** | --- |
+| **Descrição** | --- |
+| **Data da Identificação** | --- |
+| **Autor** | Allan Jefrey Pereira Nobre |
+| **Tipo** | --- |
+| **Complexidade** | --- |
+| **Recomendações** | --- |
+| **Prazo** | --- |
+
+### 4. Anexos
+
+Não são necessários.
