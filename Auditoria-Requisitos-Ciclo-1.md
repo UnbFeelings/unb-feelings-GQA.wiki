@@ -35,10 +35,10 @@ Allan Jefrey Pereira Nobre
    <tr>
     <td>Os Requisitos existem?</td>
     <td rowspan="8">Os Requisitos</td>
+    <td align="center"> X </td>
     <td></td>
-    <td align="center"></td>
-    <td></td>
-    <td></td>
+    <td> Esse artefato foi procurado nos repositórios de todas as frentes de desenvolvimento na data de 17/04/2018, sendo encontrado no repositório de documentos, na Wiki. </td>
+    <td> O documento encontra-se nesse [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Ensino). </td>
   </tr>
 </table>
 
