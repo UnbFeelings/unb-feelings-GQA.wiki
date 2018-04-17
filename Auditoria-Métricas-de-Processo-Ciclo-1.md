@@ -23,12 +23,7 @@ Foi utilizado a técnica de Checklist, observando-se quais métricas de processo
 | Existe algum artefato ou documento que especifica quais as métricas de processo devem ser coletadas? |   |    |  X  |   |  Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina. |
 | Existe algum artefato ou documento que especifica quais as técnicas que serão utilizadas para a coleta de cada métrica?   |   |    |  X  |   | Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina.  |
 |  As coletas das métricas de processo foram feitas?  |   |    |  X  |   |   |
-| Existe algum documento registrando o resultado da coleta de métricas de processo? |  |    |  X  |   |  Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina. |
-|  A métrica "XXX" foi coletada?  | Quadro de conhecimento, registro de daily, velocity, burndown, etc.  |    | X   | Como não foram definidas quais métricas foram coletadas, não é possivel identificar esta métrica. |   |
-|  A métrica "XXX" foi coletada?  | Quadro de conhecimento, registro de daily, velocity, burndown, etc.  |    |  X  | Como não foram definidas quais métricas foram coletadas, não é possivel identificar esta métrica.  |   |
-|  A métrica "XXX" foi coletada?  | Quadro de conhecimento, registro de daily, velocity, burndown, etc.  |    |  X  | Como não foram definidas quais métricas foram coletadas, não é possivel identificar esta métrica.  |   |
-|  A métrica "XXX" foi coletada?  | Quadro de conhecimento, registro de daily, velocity, burndown, etc.  |    |  X  | Como não foram definidas quais métricas foram coletadas, não é possivel identificar esta métrica.  |   |
-|  A métrica "XXX" foi coletada?  | Quadro de conhecimento, registro de daily, velocity, burndown, etc.  |    |  X  | Como não foram definidas quais métricas foram coletadas, não é possivel identificar esta métrica.  |   |
+| Existe algum documento registrando o resultado da coleta de métricas de processo? | Quadro de conhecimento, registro de daily, velocity, burndown, etc. |    |  X  |   |  Não foram encontradas evidências de tal documento nas _"wikis"_ da disciplina. |
 
 #### 2.2 Não conformidades
 
