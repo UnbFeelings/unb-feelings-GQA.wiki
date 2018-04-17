@@ -36,16 +36,16 @@ Allan Jefrey Pereira Nobre
     <td>A Lista informal de requisitos existe?</td>
     <td rowspan="8">A Lista informal de requisitos</td>
     <td></td>
-    <td align="center"></td>
-    <td></td>
-    <td></td>
+    <td align="center"> X </td>
+    <td> Esse artefato foi procurado nos repositórios de todas as frentes de desenvolvimento na data de 16/04/2018, contudo não foi encontrado. </td>
+    <td> Acessar os repositórios das frentes de desenvolvimento e analisar as alterações até a data de 16/04/2018. Ao realizar essa ação será evidenciada a inexistência do artefato. </td>
   </tr>
   <tr>
     <td>Os Requisitos estão escritos em linguagem informal nessa lista?</td>
     <td></td>
-    <td align="center"></td>
-    <td></td>
-    <td></td>
+    <td align="center"> X </td>
+    <td> O Artefato não existe, logo esse aspecto não pôde ser avaliado. </td>
+    <td> Acessar os repositórios das frentes de desenvolvimento e analisar as alterações até a data de 16/04/2018. Ao realizar essa ação será evidenciada a inexistência do artefato. </td>
   </tr>
 </table>
 
