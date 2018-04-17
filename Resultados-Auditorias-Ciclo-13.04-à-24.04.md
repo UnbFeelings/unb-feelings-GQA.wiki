@@ -1,6 +1,6 @@
 ## 1. Planejamento e Resultados
 
-| ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
+| ID da Issue | Data Planejada da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
 | [#44][#44] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-1) |
 | [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] | |
