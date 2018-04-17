@@ -157,3 +157,13 @@ O resultado obtido a partir da técnica de checklist foi:
 | **Recomendações** |  |
 | **Prazo** |  |
 
+|              |              |
+|:-------------|:-------------|
+| **Título** | Planejamento de coleta |
+| **Descrição** | Os planejamentos de coletas não existem |
+| **Data da Identificação** | 17/04/2018 |
+| **Autor** | Marcelo Augusto |
+| **Tipo** |  |
+| **Complexidade** |  |
+| **Recomendações** |  |
+| **Prazo** |  |
