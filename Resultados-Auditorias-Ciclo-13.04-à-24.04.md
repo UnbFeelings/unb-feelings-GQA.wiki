@@ -3,7 +3,7 @@
 | ID da Issue | Data Planejada da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
 | [#44][#44] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-1) |
-| [#ISSUE][#ISSUE] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] | |
+| [#49][#49] | 13/04/2018 à 15/04/2018 | [@AllanNobre](https://github.com/AllanNobre) | [Requisitos][Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Requisitos-Ciclo-1) |
 | [#45](https://github.com/UnbFeelings/unb-feelings-GQA/issues/45) | 14/04/2018 à 16/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Validado][Backlog Validado] |[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado---Ciclo-1) |
 | [#46](https://github.com/UnbFeelings/unb-feelings-GQA/issues/46) | 15/04/2018 à 17/04/2018 | [@thiagonf](https://github.com/thiagonf) | [Backlog Refinado][Backlog Refinado] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado---Ciclo-1)|
 | [#43](https://github.com/UnbFeelings/unb-feelings-GQA/issues/43) | 16/04/2018 à 18/04/2018 |[@Ronyell](https://github.com/Ronyell)| [Planejamento de Treinamentos][Planejamento de Treinamentos] |[Resultados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Planejamento-de-Treinamentos-Ciclo-1) |
@@ -98,5 +98,7 @@
 [#47]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/47
 
 [#48]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/48
+
+[#49]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/49
 
 [#ISSUE]:https://
