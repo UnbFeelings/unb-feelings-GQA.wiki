@@ -8,6 +8,7 @@ Jonathan Nogueira Rufino
 
 #### 1.3 Técnicas.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+- [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
 
 ### 2. Resultados da Auditoria
 
