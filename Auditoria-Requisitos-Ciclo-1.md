@@ -58,7 +58,7 @@ Allan Jefrey Pereira Nobre
 | A equipe de desenvolvimento foi reunida para analisar os Requisitos? | X ||
 | Os requisitos foram analisados pela equipe? | X ||
 
-##### 2.2.3 **Entrevistado**: Gabriela
+##### 2.2.3 **Entrevistado**: Gabriela Alves da Gama
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
