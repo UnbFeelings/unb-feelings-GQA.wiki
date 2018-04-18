@@ -44,20 +44,26 @@ Allan Jefrey Pereira Nobre
 
 #### 2.2 Entrevista
 
-##### 2.2.1 **Entrevistado**: 
+##### 2.2.1 **Entrevistado**: Eliseu Egewarth
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-| A equipe de desenvolvimento foi reunida para analisar os Requisitos? |||
-| Os requisitos foram analisados pela equipe? |||
+| A equipe de desenvolvimento foi reunida para analisar os Requisitos? | X ||
+| Os requisitos foram analisados pela equipe? | X ||
 
-##### 2.2.2 **Entrevistado**: 
+##### 2.2.2 **Entrevistado**: Renata Francelino
 
-...
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| A equipe de desenvolvimento foi reunida para analisar os Requisitos? | X ||
+| Os requisitos foram analisados pela equipe? | X ||
 
-##### 2.2.3 **Entrevistado**: 
+##### 2.2.3 **Entrevistado**: Gabriela
 
-...
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| A equipe de desenvolvimento foi reunida para analisar os Requisitos? | X ||
+| Os requisitos foram analisados pela equipe? | X ||
 
 ### 3. Não conformidades
 
