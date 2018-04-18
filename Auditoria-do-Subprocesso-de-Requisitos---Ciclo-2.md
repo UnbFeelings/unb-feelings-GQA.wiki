@@ -2,6 +2,9 @@
 
 ### 1.1 Auditor
 
+```
+Pedro Ivo de Andrade
+```
 
 ### 1.2 Data da Auditoria
 16/04/2018
@@ -9,17 +12,18 @@
 ### 1.3 Lista das técnicas utilizadas
 
 * [Entrevista](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Entrevista)
-
+* [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
 
 ## 2 Resultados da Auditoria
 
 
 ## 3 Técnicas
+### 3.1 Entrevista
 
-
-### Entrevista
-
-Entrevistado: 
+Entrevistado:
+```
+Eliseu Egewarth
+``` 
 
 |Pergunta| Resposta |
 |:---:|:---:|
@@ -33,10 +37,13 @@ Entrevistado:
 | | |
 | | |
      
+### 3.2 Checklist
+
+
 
 ## 4 Não conformidades
 
-## NC 01 Nome da nãoconformidade
+## NC 01 Nome da não-conformidade
 
 |||
 |:-------------|:-------------|
