@@ -58,7 +58,9 @@ Jonathan Nogueira Rufino
 </table>
 
 
-### 3 Não conformidades
+### 3. Não conformidades
+
+#### 3.1 Não conformidade 01
 
 |||
 |:-------------|:-------------|
@@ -66,7 +68,7 @@ Jonathan Nogueira Rufino
 | **Descrição** | Não foram realizadas coletas de métricas de código fonte, ou se foram, não estão descritas em um artefato de acordo com o proposto pelo processo.  |
 | **Data da Identificação** | 17/04/2018 |
 | **Autor** | Jonathan Nogueira Rufino |
-| **Tipo** | Planejamento |
+| **Tipo** | Medição e Análise |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 18 pontos, o que caracteriza esta NC como um problema simples. No entanto destaca-se que a qualidade do produto final pode ser afetada negativamente devido a este problema. |
 | **Recomendações** | É recomendado a integração de ferramentas de análise de código para que as métricas possam ser geradas automaticamente, sem que haja a necessidade de atribuir esta tarefa a uma pessoa. No entanto recomenda-se definir um responsável pela elaboração do relatório de métricas bem como a definição das ações a serem tomadas para os casos em que os valores aferidos são insatisfatórios tendo como base os indicadores definidos |
 | **Prazo** | 5 dias |
@@ -75,3 +77,5 @@ Jonathan Nogueira Rufino
 |:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
 | NC 01  | 3 | 3 | 3 | 18 |
 
+### 4. Anexos
+Não são necessários.
