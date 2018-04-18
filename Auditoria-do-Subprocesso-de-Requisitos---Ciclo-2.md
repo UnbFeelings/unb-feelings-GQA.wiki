@@ -54,9 +54,9 @@ Eliseu Egewarth
 
 | Artefato/Requisito/Técnica | Presença | Observações |
 | --- | --- | --- |
-| Reunião com cliente | ✔️  | |
+| Reunião com cliente | ✔️  | - |
 | Lista Informal de Requisitos | ❌  | Além do artefato não existir o Gerente da Equipe desconhece a existência do artefato no processo. |
-| Validação de Requisitos com o Cliente| ✔️  | |
+| Validação de Requisitos com o Cliente| ✔️  | - |
 | Backlog | ❌ | Os Backlogs não foram documentados.|
 
 
