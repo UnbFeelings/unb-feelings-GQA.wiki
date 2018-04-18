@@ -16,7 +16,7 @@ Jonathan Nogueira Rufino
 
 <table>
   <tr>
-    <th>Relatório Final</th>
+    <th>Melhoria da qualidade do processo ou do produto</th>
     <th>O que Verificar? (Sugestões)</th>
     <th>C</th>
     <th>NC</th>
@@ -25,8 +25,8 @@ Jonathan Nogueira Rufino
   </tr>
 
   <tr>
-    <td>Existe um documento com o registro das métricas de código fonte coletadas?</td>
-    <td rowspan="7">Resultado das métricas de código e ações a serem tomadas para as métricas insatisfatórias</td>
+    <td>Existe um artefato que aborde a melhoria da qualidade do processo ou do produto?</td>
+    <td rowspan="7">Definição das ações a serem tomadas para os pontos críticos identificados</td>
     <td></td>
     <td>X</td>
     <td></td>
@@ -34,7 +34,7 @@ Jonathan Nogueira Rufino
   </tr>
 
   <tr>
-    <td>O documento contém o resultado das métricas coletadas?</td>
+    <td>Foram definidas ações a serem tomadas caso algum ponto de melhoria seja identificado</td>
     <td></td>
     <td>X</td>
     <td></td>
@@ -42,15 +42,7 @@ Jonathan Nogueira Rufino
   </tr>
 
   <tr>
-    <td>O documento apresenta a evolução histórica das métricas coletadas?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td>Não há indícios da existência de um documento com métricas coletadas do projeto.</td>
-  </tr>
-
-  <tr>
-    <td>O documento relaciona o valor das métricas coletadas com os indicadores definidos no processo de medição e análise?</td>
+    <td>Foram estabelecidos os objetivos ou novos valores (no caso de métricas) a serem alcançados após a definição das ações a serem tomadas?</td>
     <td></td>
     <td>X</td>
     <td></td>
