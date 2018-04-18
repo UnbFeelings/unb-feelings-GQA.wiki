@@ -25,7 +25,7 @@ Jonathan Nogueira Rufino
 
   <tr>
     <td>Existe um documento com o registro das métricas de código fonte coletadas?</td>
-    <td rowspan="7">Resultado das métricas de código e ações a serem tomadas para as métricas insatisfatórias</td>
+    <td rowspan="7">Resultado das métricas de código</td>
     <td></td>
     <td>X</td>
     <td></td>
