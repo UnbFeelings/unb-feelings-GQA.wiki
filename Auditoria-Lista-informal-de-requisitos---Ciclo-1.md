@@ -51,19 +51,19 @@ Allan Jefrey Pereira Nobre
 
 #### 2.2 Entrevista
 
-##### 2.2.1 **Entrevistado**: 
+##### 2.2.1 **Entrevistado**: Eliseu Egewarth
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-| A Lista informal de requisitos foi feita?|||
-| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? |||
-| Os requisitos foram elicitados gerando essa lista? ||| 
+| A Lista informal de requisitos foi feita?| X OBS: "...mas não foi documentada na Wiki..." ||
+| Houve algum tipo de interação com o cliente para gerar essa lista? | X ||
+| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? | X OBS: "...aconteceu uma reunião com o cliente..." ||
+| Os requisitos foram elicitados gerando essa lista? | X OBS: "...mas não está documentada na Wiki..." || 
 
 |Pergunta| Resposta |
 |:---:|:---:|
-| Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | |
-| Houve algum tipo de interação com o cliente para gerar essa lista? | |
-| Quais técnicas de Elicitação foram utilizadas? | |
+| Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | Uma rede social para análise psicológica e estatística das disciplinas que afetam a saúde mental dos discentes e docentes da UnB, com o escopo focado no Campus FGA. |
+| Quais técnicas de Elicitação foram utilizadas? | Reunião. |
 
 ##### 2.2.2 **Entrevistado**: 
 
