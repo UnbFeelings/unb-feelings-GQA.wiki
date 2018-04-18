@@ -70,7 +70,7 @@ Jonathan Nogueira Rufino
 | **Autor** | Jonathan Nogueira Rufino |
 | **Tipo** | Medição e Análise |
 | **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 18 pontos, o que caracteriza esta NC como um problema simples. No entanto destaca-se que a qualidade do produto final pode ser afetada negativamente devido a este problema. |
-| **Recomendações** | É recomendado a integração de ferramentas de análise de código para que as métricas possam ser geradas automaticamente, sem que haja a necessidade de atribuir esta tarefa a uma pessoa. No entanto recomenda-se definir um responsável pela elaboração do relatório de métricas bem como a definição das ações a serem tomadas para os casos em que os valores aferidos são insatisfatórios tendo como base os indicadores definidos |
+| **Recomendações** | É recomendado a integração de ferramentas de análise de código para que as métricas possam ser geradas automaticamente, sem que haja a necessidade de atribuir esta tarefa a uma pessoa. No entanto recomenda-se definir um responsável pela elaboração do relatório de métricas. |
 | **Prazo** | 5 dias |
 
 |               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
