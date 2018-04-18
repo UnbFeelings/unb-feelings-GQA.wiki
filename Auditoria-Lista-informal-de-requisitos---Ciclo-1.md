@@ -55,10 +55,10 @@ Allan Jefrey Pereira Nobre
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-| A Lista informal de requisitos foi feita?| X OBS: "...mas não foi documentada na Wiki..." ||
+| A Lista informal de requisitos foi feita?| X <br> OBS: "...mas não foi documentada na Wiki..." ||
 | Houve algum tipo de interação com o cliente para gerar essa lista? | X ||
-| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? | X OBS: "...aconteceu uma reunião com o cliente..." ||
-| Os requisitos foram elicitados gerando essa lista? | X OBS: "...mas não está documentada na Wiki..." || 
+| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? | X <br> OBS: "...aconteceu uma reunião com o cliente..." ||
+| Os requisitos foram elicitados gerando essa lista? | X <br> OBS: "...mas não está documentada na Wiki..." || 
 
 |Pergunta| Resposta |
 |:---:|:---:|
