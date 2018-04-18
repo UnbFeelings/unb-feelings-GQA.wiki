@@ -215,6 +215,7 @@
 - As métricas devem estar relacionadas com os indicadores definidos
 ###### Técnicas de Auditoria
 * Checklist
+* Entrevista
 
 #### Melhoria da qualidade do processo ou do produto
 ###### Critérios de Avaliação
