@@ -65,13 +65,33 @@ Allan Jefrey Pereira Nobre
 | Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | Uma rede social para análise psicológica e estatística das disciplinas que afetam a saúde mental dos discentes e docentes da UnB, com o escopo focado no Campus FGA. |
 | Quais técnicas de Elicitação foram utilizadas? | Reunião. |
 
-##### 2.2.2 **Entrevistado**: 
+##### 2.2.2 **Entrevistado**: Gabriela Alves da Gama
 
-...
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| A Lista informal de requisitos foi feita?| X ||
+| Houve algum tipo de interação com o cliente para gerar essa lista? | X <br> OBS: "...O Jonathan explicou pra gente a ideia do projeto, o que ele queria pro software, as telas tudo..." ||
+| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? | X ||
+| Os requisitos foram elicitados gerando essa lista? || X | 
 
-##### 2.2.3 **Entrevistado**: 
+|Pergunta| Resposta |
+|:---:|:---:|
+| Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | A necessidade é de um software em que os alunos possam compartilhar sentimentos relacionados ao contexto da UNB. A ideia surgiu da #unbFeelings. |
+| Quais técnicas de Elicitação foram utilizadas? | Entrevista. |
 
-...
+##### 2.2.3 **Entrevistado**: Renata Francelino de Souza
+
+|Pergunta| Sim |Não |
+|:---:|:---:|:---:|
+| A Lista informal de requisitos foi feita?| X ||
+| Houve algum tipo de interação com o cliente para gerar essa lista? | X ||
+| Aconteceu uma reunião com o Cliente para definir requisitos de forma informal? | X ||
+| Os requisitos foram elicitados gerando essa lista? | X || 
+
+|Pergunta| Resposta |
+|:---:|:---:|
+| Qual a necessidade e o problema apresentados pelo Cliente, entendida através da reunião? | Criar um app que permite a publicação de forma anônima de sentimentos dos usuários. |
+| Quais técnicas de Elicitação foram utilizadas? | Nenhuma. |
 
 ### 3. Não conformidades
 
