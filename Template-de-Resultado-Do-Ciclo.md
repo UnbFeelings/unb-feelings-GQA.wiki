@@ -53,13 +53,11 @@
 
 <table>
   <tr>
-    <th>Código do Objeto</th>
     <th>Objeto</th>
     <th>Técnica Utilizada</tH>
     <th>Template</tH>
   </tr>
   <tr>
-    <td>XXX</td>
     <td>Objeto X</td>
     <td>Técnica X</td>
     <td>Template X</td>
