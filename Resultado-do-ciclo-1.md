@@ -391,8 +391,6 @@
 
 ### 2.6 Não conformidades não solucionadas
 
-<p align="justify">Durante o processo de auditorias, as não conformidades encontradas são identificadas e sugestões de solução são apresentadas.Este tópico contém as não conformidades levantadas que não foram solucionadas no prazo determinado.
-
 Estas serão apresentadas no seguinte formato:
 
 <table>
@@ -423,8 +421,6 @@ Anexos considerados importantes.
 
 
 ### 2.9 Propostas de Melhoria levantadas pela equipe de qualidade
- 
-<p align="justify">A equipe de garantia da qualidade possui um conhecimento a cerca da organização que permite realizar propostas de melhorias em alguns pontos que forem observados.Essas propostas podem ser relacionadas a atividades,artefatos gerados pelo processo, práticas adotadas pelas outras equipes, assim como propostas gerais para bom andamento do projeto.
 
 Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
 
