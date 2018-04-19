@@ -123,7 +123,7 @@
     <th>Proposta de Solução</th>
   </tr>
   <tr>
-    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/44">#44</a></th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/44">44</a></th>
     <td>Inexistência da Lista Informal de Requisitos</td>
     <td>Leve</td>
     <td>Equipe de Processo</td>
@@ -152,7 +152,7 @@
     <td>É recomendado que o planejamento dos treinamentos ocorra ao final/começo de cada sprint, modificando assim o processo de desenvovimento, onde os treinamentos são identificados no início da release. Também é recomendado que gerem evidências dos treinamentos principalmente com a criação do documento de planejamento dos treinamentos.</td>
   </tr>
   <tr>
-    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/38">#38</a></th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/38">38</a></th>
     <td>Falta de evidências da realização do planejamento da sprint</td>
     <td>Crítico</td>
     <td>Equipe de Processo</td>
@@ -334,7 +334,6 @@
     <td>Importante consolidar um post-morten identificando quais foram as principais dificuldades da equipe de desenvolvimento em relação as tecnologias utilizadas, e também se possível documentar as soluções destes problemas para gestão do conhecimento.</td>
   </tr>
   <tr>
-
     <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/51">51</a></th>
     <td>Não documentação da Lista Informal de Requisitos</td>
     <td>Leve</td>
