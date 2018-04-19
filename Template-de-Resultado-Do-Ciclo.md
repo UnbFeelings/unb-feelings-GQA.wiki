@@ -39,13 +39,11 @@
     <th>Código Objeto</th>
     <th>Objeto</th>
     <th>Atividade relacionada a este objeto no processo</th>
-    <th>Motivo da escolha do objeto</th>
   </tr>
   <tr>
     <th>XXX</th>
     <td>Artefato X</td>
     <td>Atividade X</td>
-    <td>Motivo X</td>
   </tr>
 </table>
 
