@@ -27,26 +27,26 @@ Jonathan Nogueira Rufino
   <tr>
     <td>Existe um artefato que aborde a melhoria da qualidade do processo ou do produto?</td>
     <td rowspan="7">Definição das ações a serem tomadas para os pontos críticos identificados</td>
-    <td></td>
     <td>X</td>
     <td></td>
-    <td>Não há indícios da existência de um documento com métricas coletadas do projeto.</td>
+    <td></td>
+    <td>Foi elaborado um GQM tanto para produto quanto para processo</td>
   </tr>
 
   <tr>
     <td>Foram definidas ações a serem tomadas caso algum ponto de melhoria seja identificado</td>
-    <td></td>
     <td>X</td>
     <td></td>
-    <td>Não há indícios da existência de um documento com métricas coletadas do projeto.</td>
+    <td></td>
+    <td>O GQM estipula ações específicas a serem tomadas para cada problema identificado no processo e no produto</td>
   </tr>
 
   <tr>
     <td>Foram estabelecidos os objetivos ou novos valores (no caso de métricas) a serem alcançados após a definição das ações a serem tomadas?</td>
-    <td></td>
     <td>X</td>
     <td></td>
-    <td>Não há indícios da existência de um documento com métricas coletadas do projeto.</td>
+    <td>O GQM do produto estipula apenas que os indicadores recomendados devem ser alcançados, não é levado em consideração que é necessário primeiro uma análise do esforço necessário para atingir tais indicadores</td>
+    <td></td>
   </tr>
 </table>
 
@@ -54,21 +54,7 @@ Jonathan Nogueira Rufino
 ### 3. Não conformidades
 
 #### 3.1 Não conformidade 01
-
-|||
-|:-------------|:-------------|
-| **Título** | Relátorio de métricas inexistente |
-| **Descrição** | Não foram realizadas coletas de métricas de código fonte, ou se foram, não estão descritas em um artefato de acordo com o proposto pelo processo.  |
-| **Data da Identificação** | 17/04/2018 |
-| **Autor** | Jonathan Nogueira Rufino |
-| **Tipo** | Medição e Análise |
-| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 18 pontos, o que caracteriza esta NC como um problema simples. No entanto destaca-se que a qualidade do produto final pode ser afetada negativamente devido a este problema. |
-| **Recomendações** | É recomendado a integração de ferramentas de análise de código para que as métricas possam ser geradas automaticamente, sem que haja a necessidade de atribuir esta tarefa a uma pessoa. No entanto recomenda-se definir um responsável pela elaboração do relatório de métricas. |
-| **Prazo** | 5 dias |
-
-|               Não Conformiade |           Gravidade           |       Urgência      |   Tendência     | GUT |
-|:---------------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-----------------:|
-| NC 01  | 3 | 3 | 3 | 18 |
+Não foram encontradas não conformidadas.
 
 ### 4. Anexos
 Não são necessários.
