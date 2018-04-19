@@ -123,251 +123,251 @@
     <th>Proposta de Solução</th>
   </tr>
   <tr>
-    <th>[#44][#44]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/44">#44</a></th>
     <td>Inexistência da Lista Informal de Requisitos</td>
     <td>Leve</td>
     <td>Equipe de Processo</td>
     <td>Procurar trazer o cliente para dentro do processo de desenvolvimento o máximo possível, já que essa fase inicial de requisitos foi afetada pela falta desse artefato previsto no processo.</td>
   </tr>
   <tr>
-    <th>[#45](https://github.com/UnbFeelings/unb-feelings-GQA/issues/45)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/45">45</a></th>
     <td>Inexistência do Backlog Validado</td>
     <td>Crítica</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentação do Backlog e em seguida refina-lo</td>
   </tr>
   <tr>
-    <th>[#46](https://github.com/UnbFeelings/unb-feelings-GQA/issues/46)</th>
-    <td>Inexistência do Backlog Refinado
-</td>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/46">46</a></th>
+    <td>Inexistência do Backlog Refinado</td>
     <td>Crítica</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentação do Backlog e em seguida refinalo-lo
 </td>
   </tr>
   <tr>
-    <th>[#43](https://github.com/UnbFeelings/unb-feelings-GQA/issues/43)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/43">43</a></th>
     <td>Treinamentos não planejados</td>
     <td>Simples</td>
     <td>Equipe de Processo</td>
     <td>É recomendado que o planejamento dos treinamentos ocorra ao final/começo de cada sprint, modificando assim o processo de desenvovimento, onde os treinamentos são identificados no início da release. Também é recomendado que gerem evidências dos treinamentos principalmente com a criação do documento de planejamento dos treinamentos.</td>
   </tr>
   <tr>
-    <th>[#38](https://github.com/UnbFeelings/unb-feelings-GQA/issues/38)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/38">#38</a></th>
     <td>Falta de evidências da realização do planejamento da sprint</td>
     <td>Crítico</td>
     <td>Equipe de Processo</td>
     <td>Criar milestone para cada sprint, relacionar as issues às sprints(milestones), designar recursos para cada issue, escrever no corpo da issue a história em voz de usuário e seus critérios de aceitação, criar epics ou tags representando as features e indicar seus relacionamentos para garantir uma melhor rastreabilidade. Documentar planejamento das sprints subsequêntes.</td>
   </tr>
   <tr>
-    <th>[#40](https://github.com/UnbFeelings/unb-feelings-GQA/issues/40)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/40">40</a></th>
     <td>Inexistência da documentação das features</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Definir quais as métricas devem ser coletadas e realizá-las periodicamente</td>
   </tr>
   <tr>
-    <th>[#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/42">42</a></th>
     <td>Inexistência da documentação do Backlog</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Definir quais as métricas devem ser coletadas e realizá-las periodicamente</td>
   </tr>
   <tr>
-    <th>[#34](https://github.com/UnbFeelings/unb-feelings-GQA/issues/34)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/34">34</a></th>
     <td>Inexistência do Plano de Medição</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Baseando-se no processo de medição, um plano de medição deve ser criado para que a equipe de desenvolvimento possa realizar seus testes de acordo com o mesmo e, assim, obter a qualidade desejada.</td>
   </tr>
   <tr>
-    <th>[#37](https://github.com/UnbFeelings/unb-feelings-GQA/issues/37)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/37">37</a></th>
     <td>Não Realização do Incremento de Software</td>
     <td>Crítica</td>
     <td>Equipe de Processo e Equipe de Desenvolvimento</td>
     <td>Para que o [processo metodológico](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo) descrito seja seguido, é necessário que incrementos de Software sejam integrados para que assim funcionalidades do produto sejam implementadas assim que acabadas.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>Não existe indícios claros de quando uma sprint acabou</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Um documento físico seria melhor, porém a documentação pode ser feita nas próprias issues.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>Histórias finalizadas não documentadas</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>Histórias não finalizadas não documentadas</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>Os motivos pelos quais uma história não foi concluída não foram documentadas.</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues, assim como as razões pelos quais elas não foram concluídas.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>As dívidas para próximas sprints não foram identificadas nem documentadas</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Indicar nas issues de qual sprint elas são. Indicar, que histórias não foram finalizadas, nas próprias issues, assim como as razões pelos quais elas não foram concluídas. Diferenciar as issues que são dívidas por meio de labels.</td>
   </tr>
   <tr>
-    <th>[#32][#32]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/32">32</a></th>
     <td>O Backlog da release não foi replanejado/repriorizado</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Criar o artefato, e repriorizá-lo a cada sprint.</td>
   </tr>
   <tr>
-    <th>[#39][#39]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/39">39</a></th>
     <td>Sprint não foi finalizada</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Um documento físico seria melhor, porém a documentação pode ser feita nas próprias issues.</td>
   </tr>
   <tr>
-    <th>[#39][#39]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/39">39</a></th>
     <td>Revisão não realizada</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar melhor as sprints, tanto em planejamento quanto em finalização. Documentar a realização da revisão juntamente com as sprints.</td>
   </tr>
   <tr>
-    <th>[#39][#39]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/39">39</a></th>
     <td>O relatório da retrospectiva não existe</td>
     <td>-</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Documentar a retrospectiva de cada sprint, indicando o que foi bom e o que foi ruim nas iterçaões.</td>
   </tr>
   <tr>
-    <th>[#50][#50]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/50">50</a></th>
     <td>Análises do que será medido</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>---</td>
   </tr>
   <tr>
-    <th>[#50][#50]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/50">50</a></th>
     <td>Planejamento de coleta</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>---</td>
   </tr>
   <tr>
-    <th>[#53][#53]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/53">53</a></th>
     <td>Métricas sem técnicas de coleta</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>---</td>
   </tr>
   <tr>
-    <th>[#53][#53]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/53">53</a></th>
     <td>Métricas sem indicadores</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>---</td>
   </tr>
   <tr>
-    <th>[#33][#33]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/33">33</a></th>
     <td>Inexistência da documentação das métricas de processo</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Definir quais as métricas devem ser coletadas e realizá-las periodicamente.</td>
   </tr>
   <tr>
-    <th>[#35][#35]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/35">35</a></th>
     <td>Inexistência da documentação com os resultados das métricas de código</td>
     <td>Média</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Coletar as métricas de código periodicamente.</td>
   </tr>
   <tr>
-    <th>[#47][#47]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/47">47</a></th>
     <td>Inexistência da Documentação da análise das métricas</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>Que seja realizada a coleta da métricas do estado atual do projeto e em seguida realizar a análise das mesmas e a documentação do resultado obtido</td>
   </tr>
   <tr>
-    <th>[#48][#48]</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/48">48</a></th>
     <td>Inexistência do Relatório de Desempenho</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>Que seja realizada a análise das métricas após obtê-las e assim realizar a confecção do Relatório de Desempenho</td>
   </tr>
   <tr>
-    <th>[#55](https://github.com/UnbFeelings/unb-feelings-GQA/issues/55)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/55">55</a></th>
     <td>Relatório de métricas inexistente</td>
     <td>Leve</td>
     <td>Equipe de Desenvolvimento</td>
     <td>É recomendado a integração de ferramentas de análise de código para que as métricas possam ser geradas automaticamente, sem que haja a necessidade de atribuir esta tarefa a uma pessoa. No entanto recomenda-se definir um responsável pela elaboração do relatório de métricas.</td>
   </tr>
   <tr>
-    <th>[#52](https://github.com/UnbFeelings/unb-feelings-GQA/issues/52)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/52">52</a></th>
     <td>Não utilização/adesão ao processo de Desenvolvimento</td>
     <td>Crítica</td>
     <td>Equipe de Processo</td>
     <td>É recomendável que o time de processo se reúna com o time de desenvolvimento para discutir o que causou tanta repulsa ao processo, avaliar atividades que não são facilitadoras da produtividade da equipe e artefatos que não são relevantes ao processo.</td>
   </tr>
   <tr>
-    <th>[#52](https://github.com/UnbFeelings/unb-feelings-GQA/issues/52)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/52">52</a></th>
     <td>Não documentação do Backlog</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Além de documentar os requisitos, verificar se eles estão sendo implementados conforme o cliente lhes pediu. Além disso, reunir com a equipe de processos para definir o nível de detalhamento desses requisitos, a forma de escrita do Backlog e os critérios de aceitação das histórias.</td>
   </tr>
   <tr>
-    <th>[#52](https://github.com/UnbFeelings/unb-feelings-GQA/issues/52)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/52">52</a></th>
     <td>Ausência de Planejamento de Treinamentos</td>
     <td>Média</td>
     <td>Equipe de Processo</td>
     <td>Importante consolidar um post-morten identificando quais foram as principais dificuldades da equipe de desenvolvimento em relação as tecnologias utilizadas, e também se possível documentar as soluções destes problemas para gestão do conhecimento.</td>
   </tr>
   <tr>
-    <th>[#51](https://github.com/UnbFeelings/unb-feelings-GQA/issues/51)</th>
+
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/51">51</a></th>
     <td>Não documentação da Lista Informal de Requisitos</td>
     <td>Leve</td>
     <td>Equipe de Processo</td>
     <td>Reunir com o cliente e tentar extrair das primeiras reuniões os requisitos que foram elicitados, esboços de interface, etc.</td>
   </tr>
   <tr>
-    <th>[#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/42">42</a></th>
     <td>Não realização do Planejamento da Sprint</td>
     <td>Crítica</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário em que todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião.</td>
   </tr>
   <tr>
-    <th>[#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/42">42</a></th>
     <td>Não realização da Daily Meeting</td>
     <td>Leve</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Reavaliar no processo se é realmente necessário a realização de reuniões de daily meeting já que a equipe já faz essa comunicação rapidamente via telegram.</td>
   </tr>
   <tr>
-    <th>[#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/42">42</a></th>
     <td>Não realização de testes no desenvolvimento</td>
     <td>Crítica</td>
     <td>Equipe de Desenvolvimento</td>
     <td>Aceitação de pull requests apenas que possuam testes relacionados as features.</td>
   </tr>
   <tr>
-    <th>[#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42)</th>
+    <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/42">42</a></th>
     <td>Não realização de reuniões de retrospectiva da sprint</td>
     <td>Crítica</td>
     <td>Equipe de Desenvolvimento</td>
-    <td>	A reunião de retrospectiva da sprint é fundamental para diagnóstico do processo, sendo assim, recomenda-se a realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário que todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião</td>
+    <td>A reunião de retrospectiva da sprint é fundamental para diagnóstico do processo, sendo assim, recomenda-se a realização da reunião durante o perído da aula (na terça ou na quinta as 14hrs) que é um horário que todo grupo estará disponível e a maioria presente. O scrum master deve ser responsável por organização da reunião</td>
   </tr>
   <tr>
     <th><a href="https://github.com/UnbFeelings/unb-feelings-GQA/issues/36">#36</a></th>
