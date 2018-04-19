@@ -4,7 +4,7 @@
 Jonathan Nogueira Rufino
 
 #### 1.2 Data da Auditoria
-17/04/2018
+18/04/2018
 
 #### 1.3 Técnicas.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
