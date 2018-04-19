@@ -135,16 +135,16 @@ Estas serão apresentadas no seguinte formato:
   </tr>
 </table>
 
-### 2.7 Propostas de Melhoria levantadas pela equipe de qualidade
+### 2.7 Anexos
+
+Anexos considerados importantes.
+
+### 2.8 Análise de Causa Efeito
+
+Utilizar uma técnica para fazer a análise de Causa-Efeito de acordo com a análise das não conformidades do Ciclo.
+
+### 2.9 Propostas de Melhoria levantadas pela equipe de qualidade
  
 <p align="justify">A equipe de garantia da qualidade possui um conhecimento a cerca da organização que permite realizar propostas de melhorias em alguns pontos que forem observados.Essas propostas podem ser relacionadas a atividades,artefatos gerados pelo processo, práticas adotadas pelas outras equipes, assim como propostas gerais para bom andamento do projeto.
 
 Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
-
-### 2.8 Anexos
-
-Anexos considerados importantes.
-
-### 2.9 Análise de Causa Efeito
-
-Utilizar uma técnica para fazer a análise de Causa-Efeito de acordo com a análise das não conformidades do Ciclo.
