@@ -26,24 +26,16 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
     <th>Observação</th>
     <th>Evidências</th>
   </tr>
- <tr>
-    <td>Tem ata de reunião de planejamento do Backlog?</td>
-    <td rowspan="2"> Backlog</td>
-    <td></td>
-    <td></td>
-    <td>X</td>
-    <td>O backlog foi documentado por meio de <i>issues</i>.</td>
-  </tr>
 <tr>
     <td>O backlog está documentado?</td>
     <td></td>
     <td>X</td>
-    <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+    <td>O backlog foi documentado por meio de <i>issues</i>.</td>
+    <td>Não está documentado na wiki</td>
   </tr>
   <tr>
     <td>Os requisitos estão documentados?</td>
-    <td rowspan="2"> Requisitos</td>
+    <td rowspan="3"> Requisitos</td>
     <td>X</td>
     <td></td>
     <td></td>
@@ -56,6 +48,13 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
     <td></td>
     <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
   </tr>
+ <tr>
+    <td>Os épicos foram definidos?</td>
+    <td></td>
+    <td>X</td>
+    <td></td>
+    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+  </tr>
 
 </table>
 
@@ -63,25 +62,36 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 
 **Entrevistado**: Harrison, Guilherme
 
-|Pergunta| Sim |Não |
-|:---:|:---:|:---:|
+|Pergunta| Resposta |
+|:---:|:---:|
 | Teve reunião de planejamento de Backlog?| Sim, foram feitas durante a sala. E as mudanças que teve também foram realizadas na sala. |
 | O backlog foi validado com o cliente?| Sim, tivemos várias reuniões onde a gente tirou várias dúvidas sobre o que ele queria e como ele queria as coisas.|
-| O backlog foi documentado? | Sim, por _issues_ no repositório da api no [link](https://github.com/UnbFeelings/unb-feelings-api/issues?q=is%3Aissue+is%3Aclosed)|
-| Foram feitos os épicos?| Sim, tivemos várias reuniões onde a gente tirou várias dúvidas sobre o que ele queria e como ele queria as coisas.|
-
+| O backlog foi documentado? | Sim, por _issues_ no repositório da api no [link](https://github.com/UnbFeelings/unb-feelings-api/issues?q=is%3Aissue+is%3Aclosed). Não foi visto a necessidade de documentar em outro lugar, já que nas _issues_ têm quem fez e as datas.|
+| Foram feitos os épicos?| Não, porque não tinha o porque. |
+| Foram feitos as **features**?| Não, só foi levantado a estrutura do projeto, no caso do back era entender as entidades e seus relacionamentos, pra criar a API. |
 
 
 #### 2.3 Não conformidades
 
 |||
 |:-------------|:-------------|
-| **Título** | **NC 02** - Inexistência da documentação das _features_. |
-| **Descrição** | Definição e documentação das _features_. |
+| **Título** | **NC 01** - Inexistência da documentação do Backlog. |
+| **Descrição** | Definição e documentação do Backlog. |
 | **Data da Identificação** | 18/04/2018  |
 | **Autor** | Naiara Andrade |
 | **Tipo** | Controle de Qualidade |
-| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 64 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 45 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
+| **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
+| **Prazo** | 21/04/2018 |
+
+|||
+|:-------------|:-------------|
+| **Título** | **NC 02** - Inexistência da documentação dos _épicos_ e das _features_. |
+| **Descrição** | Definição e documentação dos _épicos_ e das _features_. |
+| **Data da Identificação** | 18/04/2018  |
+| **Autor** | Naiara Andrade |
+| **Tipo** | Controle de Qualidade |
+| **Complexidade** | Com base na [Política de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-N%C3%A3o-Conformidades) utilizando a matriz GUT, obteve-se uma pontuação de 45 pontos, o que se encaixa em problemas medianos, assim o prazo para resolução da Não conformidade é de 3 dias. |
 | **Recomendações** | Definir quais as métricas devem ser coletadas e realizá-las periodicamente. |
 | **Prazo** | 21/04/2018 |
 
