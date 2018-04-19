@@ -78,4 +78,4 @@ Jonathan Nogueira Rufino
 | NC 01  | 3 | 3 | 3 | 18 |
 
 ### 4. Anexos
-Não são necessários.
+Esta auditoria não era necessária porque este artefato só é gerado no fim do semestre. Portanto, a sua execução foi ignorada para este ciclo.
