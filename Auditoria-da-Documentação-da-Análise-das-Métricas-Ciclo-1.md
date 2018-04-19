@@ -8,60 +8,7 @@ Data: 15/04/2018
 
 #### 1.4. Técnicas Utilizadas
 
-Para esta auditoria, está sendo utilizada a técnica de checklist.O template utilizado está disponível a seguir:
-
-Para a realização dessa auditoria, foi realizado um checklist para analisar os pontos necessários.O checklist utilizado está disponível a seguir: 
-
-<table>
-  <tr>
-    <th>Artefato/Requisito</th>
-    <th>Oque Verificar? (Sugestões)</th>
-    <th>Conformidade</th>
-    <th>Não Conformidade</th>
-    <th>Observação</th>
-    <th>Evidências</th>
-  </tr>
-  <tr>
-    <td>A documentação da análise das métricas deve ser realizada após a coleta das métricas.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Esse plano deve ser realizada pela equipe de processo</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Esse plano deve ser realizado no período planejado.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>As métricas com valor satisfatório devem ser apresentadas.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>As métricas com valor insatisfatório devem ser apresentadas.</td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+Para esta auditoria, está sendo utilizada a técnica de checklist.
 
 ----
 
