@@ -28,6 +28,7 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
   </tr>
 <tr>
     <td>O backlog está documentado?</td>
+    <td>Backlog</td>
     <td></td>
     <td>X</td>
     <td>O backlog foi documentado por meio de <i>issues</i>.</td>
