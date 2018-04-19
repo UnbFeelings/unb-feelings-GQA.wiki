@@ -1,37 +1,33 @@
 ## 1. Resultado do Ciclo
-<p align="justify">O Resultado do Ciclo é um relatório gerado após a realização das auditorias, contendo uma análise mais consolidada dos dados obtidos após a realização das auditorias.Em outras palavras, este resultado contém um resumo do que foi encontrado por todos auditores assim como o que aconteceu durante o processo de auditoria.
 
-## 2. Template para o Resultado do Ciclo
-
-### 2.1 Informações iniciais
+### 1.1 Informações iniciais
 
 <p align="justify">Inicialmente o Resultado do Ciclo deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
 
 <table>
   <tr>
     <th>Código da Auditoria</th>
-    <td>XXX</td>
+    <td>Ciclo 1</td>
   </tr>
   <tr>
     <th>Data de Planejamento</th>
-    <td>XX/XX/XXXX</td>
+    <td>13/04/2018 à 24/04/2018</td>
   </tr>
   <tr>
     <th>Data de Execução</th>
-    <td>XX/XX/XXXX</td>
+    <td>13/04/2018 à 24/04/2018</td>
   </tr>
   <tr>
     <th>Data da Finalização</th>
-    <td>XX/XX/XXXX</td>
+    <td>13/04/2018 à 24/04/2018</td>
   </tr>
   <tr>
     <th>Revisor do Documento:</th>
-    <td>Fulano de Tal</td>
+    <td>Equipe de Gqa</td>
   </tr>
 </table>
 
-### 2.2 Objetos auditados
-### 2.2 Objetos Auditados
+### 1.2 Objetos Auditados
 
 |Código Objeto|Objeto|Atividade relacionada a este objeto no processo|
 |:--:|:--:|:--:|
@@ -60,7 +56,7 @@
 | [#42][#42] | Subprocesso Desenvolvimento | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
 | [#36][#36] | Medição e Análise | [Medição e Análise][Medição e Análise] |
 
-### 2.3 Técnicas Utilizadas
+### 1.3 Técnicas Utilizadas
 
 |  Issue  |         Objeto          |   Técnica Utilizada    |       Template        |
 |:-------------------------:|:-----------------------:|:---------------------------:|:-----------------------:|
@@ -89,7 +85,7 @@
 |   [#42][#42]             |[Subprocesso Desenvolvimento][Subprocesso Desenvolvimento]| Entrevista  | [Entrevista][Entrevista]|
 |   [#36][#36]             |[Medição e Análise][Medição e Análise]| Entrevista| [Entrevista][Entrevista] |
 
-### 2.4 Auditores
+### 1.4 Auditores
 | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:-----------------:|:-----------------:|:-------------:|
 | [@AllanNobre](https://github.com/AllanNobre) | [Lista informal de Requisitos][Lista informal de Requisitos] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-1) |
@@ -117,7 +113,7 @@
 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento-Ciclo-1)|
 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Medi%C3%A7%C3%A3o-e-An%C3%A1lise-do-Ciclo-1)|
 
-### 2.5 Resumo das Não Conformidades
+### 1.5 Resumo das Não Conformidades
 <table>
   <tr>
     <th>Issue da Auditoria</th>
@@ -389,7 +385,7 @@
   </tr>
 </table>
 
-### 2.6 Não conformidades não solucionadas
+### 1.6 Não conformidades não solucionadas
 
 Estas serão apresentadas no seguinte formato:
 
@@ -410,17 +406,17 @@ Estas serão apresentadas no seguinte formato:
   </tr>
 </table>
 
-### 2.7 Anexos
+### 1.7 Anexos
 
 Anexos considerados importantes.
 
-### 2.8 Análise de Causa Efeito
+### 1.8 Análise de Causa Efeito
 ![](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Ishikawa-Ciclo-1.png)
 
 [Ishkawa - clique para ampliar](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Ishikawa-Ciclo-1.png)
 
 
-### 2.9 Propostas de Melhoria levantadas pela equipe de qualidade
+### 1.9 Propostas de Melhoria levantadas pela equipe de qualidade
 
 Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
 
