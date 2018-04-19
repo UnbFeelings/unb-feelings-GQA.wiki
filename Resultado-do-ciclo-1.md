@@ -411,9 +411,29 @@ Estas serão apresentadas no seguinte formato:
 Anexos considerados importantes.
 
 ### 1.8 Análise de Causa Efeito
+
+As auditorias realizadas pela equipe de GQA constataram que o maior problema na execução do processo é que, na realidade, ele não foi executado. Isto foi evidenciado pelo fato de que na maioria das audiotiras, os artefatos que deveriam ser produtos de atividades do processo se quer existiam.
+
+Tendo em mente que o maior problema é que o processo não foi seguido, a equipe realizou um _brainstorm_ para tentar identificar quais seriam as maiores razões para este problema ter acontecido. Estas causas podem ser encontradas no Diagrama de Causa e Efeito mostrado abaixo.
+
 ![](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Ishikawa-Ciclo-1.png)
 
 [Ishkawa - clique para ampliar](https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Ishikawa-Ciclo-1.png)
+
+As possíveis razões foram divididas em quatro áreas:
+
+* Problemas relacionados a falta de conhecimento de todos os membros da empresa em relação às atividades que sua respectiva área iria desenvolver, denotados na área **Conhecimento**.
+* Problemas relacionados aos próprios integrantes da empresa, descritos na área **Pessoas**.
+* Problemas relacionados à gerência da empresa, descritos na área **Gerência**.
+* Problemas relacionados à comunicação dentro e fora das áreas da empresa, descritos na área **Comunicação**.
+
+A equipe GQA indetificou que, no âmbito gerencial, a dificuldade de entender qual era o escopo de cada uma das áreas da empresa tornou o gerenciamento das atividades muito difícil, porque os membros não sabiam até onde deveriam ir em seu fluxo de trabalho. Outro problema que ocorreu neste mesmo contexto foi a inexistência de um **Plano de Gerenciamento** para cada área, que auxiliasse a controlar quais seriam as atividades e quais seriam os membros alocados para tal. Outro aspecto relevante foi o controle ruim do cronograma por parte de todas as equipes, que não foram capazes de planejar e executar as atividades em tempo hábil em relação aos ciclos da disciplina.
+
+No âmbito de conhecimento, as maiores causas foram não saber qual seria o nível necessário de detalhamento no processo, o que prejudicou o entendimento da equipe de desenvolvimento e também a realização de auditorias por parte da equipe de GQA, e a demora para o início da execução das atividades, o que fez com que nem todos os ciclos fossem completos.
+
+No âmbito de comunicação, as maiores causas são a falha de comunicação geral, tanto entre as diferentes equipes da área quanto dentro delas. A equipe de GQA acredita que uma das causas para esta comunicação ter sido ruim foi escolha inadequada, ou a falta de escolha, de uma ferramenta de comunicação que suportasse o tamanho das equipes.
+
+Por fim, na família de causas relacionadas à pessoas, as causas identificadas foram a dificuldade de definições de papéis, o que significa que os membros da empresa não foram capazes de identificar qual era, de fato, sua posição na empresa, tampouco quais seriam as atividdes que cada um iria realizar, o relacionamento gerente/equipe, que não foi forte o suficiente para que os riscos relacionados à não execução do processo fossem identificados e mitigados, e também, a falta de engajamento geral por parte dos membros da empresa. A equipe GQA acredita que a falta de engajamento é, na verdade, a maior causa do problema identificado, já que uma equipe devidamente engajada deveria ser capaz de executar o processo, apesar de todos os outros problemas levantados.
 
 
 ### 1.9 Propostas de Melhoria levantadas pela equipe de qualidade
