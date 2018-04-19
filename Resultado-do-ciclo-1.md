@@ -386,24 +386,7 @@
 
 ### 1.6 Não conformidades não solucionadas
 
-Estas serão apresentadas no seguinte formato:
-
-<table>
-  <tr>
-    <th>Código Objeto</th>
-    <th>Não Conformidade</th>
-    <th>Complexidade</th>
-    <th>Responsável</th>
-    <th>Proposta de Solução</th>
-  </tr>
-  <tr>
-    <th>XXX</th>
-    <td>Não conformidade X</td>
-    <td>Grave</td>
-    <td>Equipe X </td>
-    <td>Isto pode ser resolvido realizando tal atividade de tal maneira.</td>
-  </tr>
-</table>
+Devido ao atraso no cronograma de auditorias, não foi possível documentar a resolução das não conformidades. Pois a data para solução de todas tem como prazo mínimo a data de hoje(19/04/2018).
 
 ### 1.7 Anexos
 
@@ -435,9 +418,6 @@ No âmbito de comunicação, as maiores causas são a falha de comunicação ger
 Por fim, na família de causas relacionadas à pessoas, as causas identificadas foram a dificuldade de definições de papéis, o que significa que os membros da empresa não foram capazes de identificar qual era, de fato, sua posição na empresa, tampouco quais seriam as atividdes que cada um iria realizar, o relacionamento gerente/equipe, que não foi forte o suficiente para que os riscos relacionados à não execução do processo fossem identificados e mitigados, e também, a falta de engajamento geral por parte dos membros da empresa. A equipe GQA acredita que a falta de engajamento é, na verdade, a maior causa do problema identificado, já que uma equipe devidamente engajada deveria ser capaz de executar o processo, apesar de todos os outros problemas levantados.
 
 
-### 1.9 Propostas de Melhoria levantadas pela equipe de qualidade
-
-Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
 
 ----
 [Elicitar Requisitos]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2211-elicitar-requisitos  
