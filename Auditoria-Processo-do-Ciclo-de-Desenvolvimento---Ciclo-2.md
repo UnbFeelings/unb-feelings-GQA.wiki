@@ -47,14 +47,13 @@ Aplicando o framework dos porquês identificou-se inicialmente que **o processo 
 
 ### 3.2 Checklist
 
-| Artefato/Requisito/Técnica | Presença | Observações |
-| --- | --- | --- |
-| Seguir o Processo de desenvolvimento | ❌  | - |
-| Backlog do Produto | ❌ | Conforme citado na [auditoria de subprocesso de requisitos]() |
-| Planejamento de Treinamentos| ❌  | - |
-| Planejamento das Auditorias | ✔️ | - |
-| Incremento de Software | ✔️ | - |
-
+| Processo/Artefato | O que verificar? | Conformidade | Não Conformidade | Observação | Evidência |
+| --- | --- | --- | --- | --- | --- |
+| Adesão ao processo | Pessoas, Artefatos, Atividades realizadas |  | ❌ | - | Ausência de artefatos, pessoas alegando dificuldade em seguir o processo, conhecer as atividades do processo. |
+| Backlog do Produto | Backlog |  | ❌  | Os backlogs não foram documentados, mas há evidências que ele existe | Incremento de produto, funcionalidades, reunião de validação de requisitos. |
+| Planejamento de Treinamentos | Wiki, Pessoas |  | ❌  | Não há documentação do planejamento, mas há evidências. | Treinamento no início do ciclo. |
+| Planejamento das Auditorias | Wiki | ❌  | |  | Wiki |
+| Incremento de Software | Github | ❌  |  | - | Github |
 
 ## 4 Não conformidades
 
