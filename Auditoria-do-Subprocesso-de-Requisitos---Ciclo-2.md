@@ -52,47 +52,12 @@ Eliseu Egewarth
      
 ### 3.2 Checklist
 
-| Artefato/Requisito/Técnica | Presença | Observações |
-| --- | --- | --- |
-| Reunião com cliente | ✔️  | - |
-| Lista Informal de Requisitos | ❌  | Além do artefato não existir o Gerente da Equipe desconhece a existência do artefato no processo. |
-| Validação de Requisitos com o Cliente| ✔️  | - |
-| Backlog | ❌ | Os Backlogs não foram documentados.|
-
-<table>
-  <tr>
-    <th>Artefato/Requisito</th>
-    <th>Oque Verificar? (Sugestões)</th>
-    <th>Conformidade</th>
-    <th>Não Conformidade</th>
-    <th>Observação</th>
-    <th>Evidências</th>
-  </tr>
-  <tr>
-    <td>EX: O plano de medição existe?</td>
-    <td rowspan="3">O plano de medição</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>O plano de medição está seguindo o GQM?</td>
-    <td></td>
-    <td>X</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>O plano de medição contêm os objetivos estratégicos?</td>
-    <td>X</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
-
+| Artefato/Requisito/Técnica | O que verificar? | Conformidade | Não Conformidade | Observação | Evidência |
+| --- | --- | --- | --- | --- | --- |
+| Reunião com cliente | Requisitos, Atas de Reunião | ❌  |  |  | - |
+| Lista Informal de Requisitos | Esboços, protótipos, funcionalidades anotadas |  | ❌  |  | Para chegar aos requisitos propriamente implementados com certeza houve uma versão primitiva dos requisitos |
+| Validação de Requisitos com o Cliente | - | ❌  |  | - | Entrevistas |
+| Backlog | Wiki, Issues |  | ❌ | Não há documentação dos backlogs, mas há evidências que ele existe. | Implementação de funcionalidades no repositório |
 
 ## 4 Não Conformidades
 
