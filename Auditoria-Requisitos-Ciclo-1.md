@@ -38,7 +38,7 @@ Allan Jefrey Pereira Nobre
     <td align="center"> X </td>
     <td></td>
     <td> Esse artefato foi procurado nos repositórios de todas as frentes de desenvolvimento na data de 17/04/2018, sendo encontrado no repositório de documentos, na Wiki. </td>
-    <td> O documento encontra-se nesse [link](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Ensino). </td>
+    <td> O documento encontra-se nesse <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Ensino">link</a>. </td>
   </tr>
 </table>
 
