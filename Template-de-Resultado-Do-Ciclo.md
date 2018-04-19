@@ -77,14 +77,17 @@ O link para o resultado bruto é importante pois este vai conter as não conform
 <table>
   <tr>
     <th>Nome do Auditor</th>
+    <th>Objeto de Auditoria</th>
     <th>Resultado Bruto</th>
   </tr>
   <tr>
     <td>Fulano</td>
+    <th>Objeto de Auditoria</th>
     <td>Link para resultado</td>
   </tr>
   <tr>
     <td>Ciclano</td>
+    <th>Objeto de Auditoria</th>
     <td>Link para resultado</td>
   </tr>
 </table>
