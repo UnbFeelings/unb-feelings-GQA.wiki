@@ -141,14 +141,10 @@ Estas serão apresentadas no seguinte formato:
 
 Esse tópico conterá essas sugestões da equipe de garantia da qualidade para as outras equipes da organização.
 
-### 2.8 Parecer do revisor
-
-<p align="justify">Um breve parecer do revisor do revisor a cerca das dificuldades encontradas pela equipe de garantia da qualidade para a realização das atividades necessárias, assim como outras considerações consideradas importantes de serem feitas.
- 
-### 2.9 Anexos
+### 2.8 Anexos
 
 Anexos considerados importantes.
 
-### 2.10 Análise de Causa Efeito
+### 2.9 Análise de Causa Efeito
 
 Utilizar uma técnica para fazer a análise de Causa-Efeito de acordo com a análise das não conformidades do Ciclo.
