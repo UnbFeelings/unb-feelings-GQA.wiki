@@ -148,3 +148,7 @@ Esse tópico conterá essas sugestões da equipe de garantia da qualidade para a
 ### 2.9 Anexos
 
 Anexos considerados importantes.
+
+### 2.10 Análise de Causa Efeito
+
+Utilizar uma técnica para fazer a análise de Causa-Efeito de acordo com a análise das não conformidades do Ciclo.
