@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki">:smiling_imp:</a> Garantia da Qualidade</h1>
+<h1 align="center"><a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki">:angel:</a> Garantia da Qualidade</h1>
 
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
