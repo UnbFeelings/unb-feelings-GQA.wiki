@@ -21,7 +21,21 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 
 |               Membro              |           E-mail           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-|     A definir    |   A definir  | A definir |
+| Eliseu Egewarth | eliseuegewarth@gmail.com | [@eliseuegewarth](https://github.com/eliseuegewarth) |
+| Felipe Osório | felipe.osorio72@outlook.com.br | [@felipe72](https://github.com/felipe72) |
+| Gabriela Alves da Gama | gabrielaalvesdagama@gmail.com | [@gag2502](https://github.com/gag2502) |
+| Guilherme Sant'Ana | guilherme.sant_ana@outlook.com | [@GDSRS](https://github.com/GDSRS) |
+| Halê Valente Silva |   | [@halevalente](https://github.com/halevalente) |
+| Henrique Dutra |   | [@henriquedutra](https://github.com/henriquedutra) |
+| Jeferson Alves | ferreira.jefersonn@gmail.com | [@Jefersonalves](https://github.com/Jefersonalves) |
+| Gustavo Lopes | gustavo.ldbrito@gmail.com | [@lopes05](https://github.com/lopes05) |
+| Mariana Mendes | mare.s.mendes@gmail.com | [@marimendes](https://github.com/marimendes) |
+| Mateus de Morais | mateusmorais@hotmail.com.br | [@mateusdemorais](https://github.com/mateusdemorais) |
+| Harrison Pedro | hpedro1195@gmail.com | [@peddrro](https://github.com/peddrro) |
+| Renata Francelino | renatarfsouza@gmail.com | [@Renatafsouza](https://github.com/Renatafsouza) |
+| Victor Arnaud | victorhad@gmail.com | [@VictorArnaud](https://github.com/VictorArnaud) |
+| Wesley Araujo |   | [@wparaujo](https://github.com/wparaujo) |
+
 
 ## Time da Terceira Iteração
 
