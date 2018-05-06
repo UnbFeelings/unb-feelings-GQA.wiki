@@ -31,16 +31,18 @@
 
 |Código Objeto|Objeto|Atividade relacionada a este objeto no processo|
 |:--:|:--:|:--:|
-
+||||
 
 ### 1.3 Técnicas Utilizadas
 
 |  Issue  |         Objeto          |   Técnica Utilizada    |       Template        |
 |:-------------------------:|:-----------------------:|:---------------------------:|:-----------------------:|
+|||||
 
 ### 1.4 Auditores
 | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:-----------------:|:-----------------:|:-------------:|
+||||
 
 ### 1.5 Resumo das Não Conformidades
 <table>
