@@ -27,8 +27,6 @@
 | [#42](https://github.com/UnbFeelings/unb-feelings-GQA/issues/42) | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento-Ciclo-1)|
 | [#36](https://github.com/UnbFeelings/unb-feelings-GQA/issues/36) | 22/04/2018 à 24/04/2018 | [@fabiolamfleury](https://github.com/fabiolamfleury) | [Medição e Análise][Medição e Análise] | [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-da-Medi%C3%A7%C3%A3o-e-An%C3%A1lise-do-Ciclo-1)|
 
-Referências
-
 [Lista informal de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#lista-informal-de-requisitos
 
 [Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#requisitos
