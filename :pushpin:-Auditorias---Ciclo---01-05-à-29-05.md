@@ -2,7 +2,7 @@
 
 | ID da Issue | Data Planejada da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:-------------:|
-|[#61][#61]|07/05/2018 - 11/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](#)|
+|[#61][#61]|07/05/2018 - 11/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
 
 
 [#61]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/61
