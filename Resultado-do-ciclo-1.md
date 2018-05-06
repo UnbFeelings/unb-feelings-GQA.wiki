@@ -386,7 +386,9 @@
 
 ### 1.6 Não conformidades não solucionadas
 
-Devido ao atraso no cronograma de auditorias, não foi possível documentar a resolução das não conformidades. Pois a data para solução de todas tem como prazo mínimo a data de hoje(19/04/2018).
+O prazo para a resolução das não conformidades (NC) do ciclo passado era para o dia 19/04/2018, entretanto as não conformidades da equipe de desenvolvimento e da equipe de processo não foram solucionadas, e a não resolução dessas conformidades resulta em uma série de problemas.
+
+O quadro das não conformidades segue no tópico acima.
 
 ### 1.7 Anexos
 
