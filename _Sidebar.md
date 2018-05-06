@@ -29,11 +29,11 @@
 
 ## **:calendar: Planejamento e Resultado das Auditorias**
  * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
- * [:pushpin: Auditorias - Ciclo - 01/05 à 29/05][Auditorias 2]
+ * [:pushpin: Auditorias - Ciclo - 01/05 à 29/05]
 
 ## **:bar_chart: Análise de Resultados**
  * [:triangular_ruler: Análise - Ciclo - 13/04 à 24/04][Analise]
- * [:triangular_ruler: Análise - Ciclo - 01/05 à 29/05][Analise 2]
+ * [:triangular_ruler: Análise - Ciclo - 01/05 à 29/05]
 
 
 
