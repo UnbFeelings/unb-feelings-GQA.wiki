@@ -64,7 +64,7 @@
 
 ### 1.6 Não conformidades não solucionadas
 
-O prazo para a resolução das não conformidades (NC) eram para o dia 19/04/2018. 
+O prazo para a resolução das não conformidades (NC) era para o dia 19/04/2018. 
 As não conformidades da equipe de desenvolvimento e da equipe de processo não foram solucionadas, e a não resolução dessas conformidades acarreta uma série de problemas.
 
 O quadro das não conformidades segue no tópico acima.
