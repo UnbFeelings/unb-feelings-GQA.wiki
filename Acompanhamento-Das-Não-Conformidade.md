@@ -69,6 +69,38 @@
 | **Responsáveis** | Desenvolvimento |
 | **Observações** | ---- |
 
+|||
+|:-------------|:-------------|
+| **Título** | [Realização do Incremento de Software](https://github.com/UnbFeelings/unb-feelings-docs/issues/13)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Desenvolvimento|
+| **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Não realização de testes no desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/issues/17)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Desenvolvimento|
+| **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Não realização do Planejamento da Sprint](https://github.com/UnbFeelings/unb-feelings-docs/issues/15)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Desenvolvimento|
+| **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Adesão ao Processo de Desenvolvimento](https://github.com/UnbFeelings/unb-feelings-docs/issues/27)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Desenvolvimento|
+| **Observações** | ---- |
+
 ## Processo
 
 |||
@@ -78,3 +110,38 @@
 | **Andamento** | NC não atendida na primeira iteração |
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Métricas de Processo](https://github.com/UnbFeelings/unb-feelings-docs/issues/19)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
+
+## Qualidade
+
+|||
+|:-------------|:-------------|
+| **Título** | [Backlog da Sprint](https://github.com/UnbFeelings/unb-feelings-docs/issues/10)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Qualidade |
+| **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Relatório da Retrospectiva](https://github.com/UnbFeelings/unb-feelings-docs/issues/11)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Qualidade |
+| **Observações** | ---- |
+
+|||
+|:-------------|:-------------|
+| **Título** | [Planejamento de Treinamentos](https://github.com/UnbFeelings/unb-feelings-docs/issues/12)|
+| **Data do Relatório** | 07/05/18 |
+| **Andamento** | NC não atendida na primeira iteração |
+| **Responsáveis** | Qualidade |
+| **Observações** | ---- |
+
