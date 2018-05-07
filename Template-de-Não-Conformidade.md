@@ -25,5 +25,5 @@ As issues de não conformidades devem ser registradas segundo o modelo disponív
 | **Título** | Título da **NC** |
 | **Data do Relatório** | Data da realização do relatório |
 | **Andamento** | Indica se resolução da **NC** foi iniciada ou se ja foi resolvida |
-| **Responsáveis** | Quais integrantes estão responsáveis pela resolução da **NC** |
-| **Observações** | Considerações dos responsáveis sobre a **NC** |
+| **Responsáveis** | Qual o time responsável pela resolução da **NC** |
+| **Observações** | Considerações do time responsável sobre a**NC** |
