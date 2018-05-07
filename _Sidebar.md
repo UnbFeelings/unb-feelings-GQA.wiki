@@ -8,6 +8,8 @@
    * [:clipboard: Políticas de Gestão de Conhecimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADtica-de-Gest%C3%A3o-de-Conhecimento)  
 * [:page_facing_up: Objetos de Auditoria][objetos-de-auditoria]
   * [:clipboard: Critérios de Avaliação e Técnicas de Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria)
+  * [:clipboard: Acompanhamento das Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/AcompanhamentoDeNaoConformidade)
+
 
 ## **:scroll: Templates**
   * [:bookmark_tabs: Template de Não Conformidades](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade)
