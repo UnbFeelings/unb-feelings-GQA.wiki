@@ -20,3 +20,10 @@ As não conformidades identificadas devem ser comunicadas ao restante da equipe 
 As issues de não conformidades devem ser registradas segundo o modelo disponível em [Template para Issue de Não Conformidade](https://github.com/UnbFeelings/unb-feelings-GQA/issues/23)  
 
 ## 1.3 Template do Relatório de acompanhamento de Não Conformidade  
+|||
+|:-------------|:-------------|
+| **Título** | Título da **NC** |
+| **Data do Relatório** | Data da realização do relatório |
+| **Andamento** | Indica se resolução da **NC** foi iniciada ou se ja foi resolvida |
+| **Responsáveis** | Quais integrantes estão responsáveis pela resolução da **NC** |
+| **Observações** | Considerações dos responsáveis sobre a **NC** |
