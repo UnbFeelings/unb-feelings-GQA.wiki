@@ -22,7 +22,7 @@ As issues de não conformidades devem ser registradas segundo o modelo disponív
 ## 1.3 Template do Relatório de acompanhamento de Não Conformidade  
 |||
 |:-------------|:-------------|
-| **Título** | Título da **NC** |
+| **Título** | Título da **NC** com o link|
 | **Data do Relatório** | Data da realização do relatório |
 | **Andamento** | Indica se resolução da **NC** foi iniciada ou se ja foi resolvida |
 | **Responsáveis** | Qual o time responsável pela resolução da **NC** |
