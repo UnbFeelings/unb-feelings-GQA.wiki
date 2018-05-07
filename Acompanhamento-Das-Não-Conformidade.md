@@ -12,6 +12,9 @@
 
 -------
 # Ciclo 1
+
+Abaixo está descrita uma lista de não conformidades levantadas até o dia 07/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere. Todas são **NC's** em aberto.
+
 ## Desenvolvimento
 |||
 |:-------------|:-------------|
