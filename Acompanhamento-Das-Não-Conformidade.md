@@ -1,3 +1,7 @@
+# 1. Introdução
+
+<p align="justify">Este documento descreve o acompanhamento das Não Conformidades encontradas em auditorias, relatando o andamento, responsáveis e observações como por exemplo. O acompanhamento segue o <a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade#13-template-do-relat%C3%B3rio-de-acompanhamento-de-n%C3%A3o-conformidade">Template do Relatório de acompanhamento de Não Conformidade </a></p>
+
 -------
 [1. Ciclo 1](#ciclo-1)
  * [1.1 Desenvolvimento](#desenvolvimento)
