@@ -1,31 +1,33 @@
-# 1. Planejamento Auditorias Ciclo 03
+# 1. Planejamento Auditorias Iteração 01 - 08/05 até 15/05
 
-## 1.1 Estimar quantidade de auditorias
+## 1.1 Definição das datas de auditoria
 
-## 1.2 Estimar datas das auditorias
+* 09/05 a 11/05 - Desenvolvimento
+* 12/05 - Medição e Análise
+* 13/05 - Processo
 
-## 1.3 Selecionar os objetos das auditorias
+## 1.2 Selecionar os objetos das auditorias
 
-### 1.3.1 Desenvolvimento
-#### 1.3.1.1 Subprocesso Requisitos
+### 1.2.1 Desenvolvimento
+#### 1.2.1.1 Subprocesso Requisitos
 - [ ] [Lista informal de Requisitos][Lista informal de Requisitos]
 - [ ] [Requisitos][Requisitos]
 - [ ] [Backlog][Backlog]
 - [ ] [Backlog Validado][Backlog Validado]
 - [ ] [Backlog Refinado][Backlog Refinado]
 
-#### 1.3.1.2 Atividade Planejar Release
+#### 1.2.1.2 Atividade Planejar Release
 - [ ] [Backlog da Release][Backlog da Release]
 - [ ] [Planejamento de Treinamentos][Planejamento de Treinamentos]
 
-#### 1.3.1.3 Subprocesso Desenvolvimento
+#### 1.2.1.3 Subprocesso Desenvolvimento
 - [ ] [Backlog da Sprint][Backlog da Sprint]
 - [ ] [Testes de Software][Testes de Software]
 - [ ] [Incremento de Software][Incremento de Software]
 - [ ] [Backlog da Release Refinado][Backlog da Release Refinado]
 - [ ] [Relatório da Retrospectiva][Relatório da Retrospectiva]
 
-## 1.3.2 Medição e Análise
+## 1.2.2 Medição e Análise
 - [ ] [Plano de medição][Plano de medição]
 - [ ] [Plano de medição Refinado][Plano de medição Refinado]
 - [ ] [Métricas de Processo][Métricas de Processo]
@@ -35,13 +37,13 @@
 - [ ] [Relatório Final][Relatório Final]
 - [ ] [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto]
 
-## 1.3.3 Processo
+## 1.2.3 Processo
 - [ ] [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento]
 - [ ] [Subprocesso Requisitos][Subprocesso Requisitos]
 - [ ] [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento]
 - [ ] [Medição e Análise][Medição e Análise]
 
-### 1.4 Alocar recursos às auditorias
+### 1.3 Alocar recursos às auditorias
 
 - [@eliseuegewarth](https://github.com/eliseuegewarth)
 - [@felipe72](https://github.com/felipe72)
@@ -62,32 +64,30 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Lista informal de Requisitos][Lista informal de Requisitos] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Requisitos][Requisitos] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog Validado][Backlog Validado] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog Refinado][Backlog Refinado] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Planejamento de Treinamentos][Planejamento de Treinamentos] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog da Sprint][Backlog da Sprint] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog][Backlog] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog da Release][Backlog da Release] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Testes de Software][Testes de Software] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Incremento de Software][Incremento de Software] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Backlog da Release Refinado][Backlog da Release Refinado] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Plano de medição][Plano de medição] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Plano de medição Refinado][Plano de medição Refinado] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Métricas de Processo][Métricas de Processo] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Métricas de Código][Métricas de Código] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Relatório de Desempenho][Relatório de Desempenho] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Relatório Final][Relatório Final] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Subprocesso Requisitos][Subprocesso Requisitos] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
-| [#ISSUE][#ISSUE] | 00/05/2018 à 00/05/2018 |  | [Medição e Análise][Medição e Análise] |
-
-
+| [#64][#ISSUE] | 09/05/2018 à 09/05/2018 | @eliseuegewarth | [Lista informal de Requisitos][Lista informal de Requisitos] |
+| [#65][#ISSUE] | 09/05/2018 à 00/05/2018 | @felipe72 | [Requisitos][Requisitos] |
+| [#66][#ISSUE] | 09/05/2018 à 09/05/2018 | @gag2502 | [Backlog Validado][Backlog Validado] |
+| [#67][#ISSUE] | 09/05/2018 à 09/05/2018 | @GDSRS | [Backlog Refinado][Backlog Refinado] |
+| [#68][#ISSUE] | 10/05/2018 à 10/05/2018 | @halevalente | [Planejamento de Treinamentos][Planejamento de Treinamentos] |
+| [#69][#ISSUE] | 10/05/2018 à 10/05/2018 | @henriquedutra | [Backlog da Sprint][Backlog da Sprint] |
+| [#70][#ISSUE] | 11/05/2018 à 11/05/2018 | @Jefersonalves | [Backlog][Backlog] |
+| [#71][#ISSUE] | 12/05/2018 à 12/05/2018 | @lopes05 | [Backlog da Release][Backlog da Release] |
+| [#72][#ISSUE] | 12/05/2018 à 12/05/2018 | @marimendes | [Testes de Software][Testes de Software] |
+| [#73][#ISSUE] | 12/05/2018 à 12/05/2018 | @mateusdemorais | [Incremento de Software][Incremento de Software] |
+| [#74][#ISSUE] | 12/05/2018 à 12/05/2018 | @peddrro | [Backlog da Release Refinado][Backlog da Release Refinado] |
+| [#75][#ISSUE] | 12/05/2018 à 12/05/2018 | @Renatafsouza | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
+| [#76][#ISSUE] | 12/05/2018 à 12/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
+| [#77][#ISSUE] | 12/05/2018 à 12/05/2018 | @wparaujo | [Plano de medição Refinado][Plano de medição Refinado] |
+| [#78][#ISSUE] | 12/05/2018 à 12/05/2018 | @eliseuegewarth  | [Métricas de Processo][Métricas de Processo] |
+| [#79][#ISSUE] | 12/05/2018 à 12/05/2018 | @felipe72 | [Métricas de Código][Métricas de Código] |
+| [#80][#ISSUE] | 12/05/2018 à 12/05/2018 | @gag2502 | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
+| [#81][#ISSUE] | 12/05/2018 à 12/05/2018 | @GDSRS | [Relatório de Desempenho][Relatório de Desempenho] |
+| [#82][#ISSUE] | 12/05/2018 à 12/05/2018 | @halevalente | [Relatório Final][Relatório Final] |
+| [#83][#ISSUE] | 12/05/2018 à 12/05/2018 | @henriquedutra | [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
+| [#84][#ISSUE] | 13/05/2018 à 13/05/2018 | @Jefersonalves | [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
+| [#85][#ISSUE] | 13/05/2018 à 13/05/2018 | @lopes05 | [Subprocesso Requisitos][Subprocesso Requisitos] |
+| [#86][#ISSUE] | 13/05/2018 à 13/05/2018 | @marimendes | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
+| [#87][#ISSUE] | 13/05/2018 à 13/05/2018 | @mateusdemorais | [Medição e Análise][Medição e Análise] |
 
 [Lista informal de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#lista-informal-de-requisitos
 
