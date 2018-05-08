@@ -1,5 +1,3 @@
-# 1. Planejamento Auditorias Iteração 01 - 08/05 até 15/05
-
 ## 1.1 Definição das datas de auditoria
 
 * 09/05 a 11/05 - Desenvolvimento
