@@ -34,7 +34,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Harrison Pedro | hpedro1195@gmail.com | [@peddrro](https://github.com/peddrro) |
 | Renata Francelino | renata.rfsouza@gmail.com | [@Renatafsouza](https://github.com/Renatafsouza) |
 | Victor Arnaud | victorhad@gmail.com | [@VictorArnaud](https://github.com/VictorArnaud) |
-| Wesley Araujo |   | [@wparaujo](https://github.com/wparaujo) |
+| Wesley Araujo | wparaujo7@gmail.com | [@wparaujo](https://github.com/wparaujo) |
 
 
 ## Time da Terceira Iteração
