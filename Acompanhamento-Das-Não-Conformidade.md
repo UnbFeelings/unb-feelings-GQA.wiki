@@ -149,3 +149,12 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 07/0
 | **Responsáveis** | Qualidade |
 | **Observações** | ---- |
 
+## Análise quantitativa das **não-conformidades**
+
+Ao total são apresentadas 16 não-conformidades, onde a maioria se enquadra à equipe de desenvolvimento.
+
+![](https://i.imgur.com/l9idUmU.png)
+
+Também foi possível observar que todas as **NC's** estão em **aberto**, e não são recorrentes já que na data da elaboração deste documento, ainda não foram feitas auditorias sobre os artefatos gerados pelo processo.
+
+![](https://i.imgur.com/Jq2rsL3.png)
