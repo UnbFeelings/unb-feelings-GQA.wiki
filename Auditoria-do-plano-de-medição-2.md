@@ -46,7 +46,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td>De acordo com o plano de medição no tópico 3.2 diz que está seguindo o GQM.</td>
+    <td>De acordo com o plano de medição no tópico 3.2 diz que está seguindo o <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM">GQM</a>.</td>
   </tr>
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
@@ -54,7 +54,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td>Os objetivos estratégicos estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM>GQM</a></td>
+    <td>Os objetivos estratégicos estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM">GQM</a></td>
   </tr>
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
@@ -62,7 +62,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td>As questões derivadas de cada objetivo estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM>GQM</a></td>
+    <td>As questões derivadas de cada objetivo estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM">GQM</a></td>
   </tr>
   <tr>
     <td>O plano de medição contêm as análises do que será medido?</td>
@@ -70,7 +70,7 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td>A análise do que será medido estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM>GQM</a></td>
+    <td>A análise do que será medido estão presentes no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM">GQM</a></td>
   </tr>
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
