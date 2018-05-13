@@ -4,7 +4,7 @@
 Auditor: Victor Arnaud
 
 #### 1.3. Data da Auditoria
-Data: 10/05/2018
+Data: 12/05/2018
 
 #### 1.4. Técnicas Utilizadas
 
@@ -26,7 +26,7 @@ O resultado obtido a partir da técnica de checklist foi:
 <table>
   <tr>
     <th>Plano de medição</th>
-    <th>Oque Verificar? (Sugestões)</th>
+    <th>O que Verificar? (Sugestões)</th>
     <th>C</th>
     <th>NC</th>
     <th>Observação</th>
@@ -35,50 +35,50 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição existe?</td>
     <td>O plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>O plano de medição está na página [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)</td>
   </tr>
   <tr>
     <td>O plano de medição está seguindo o GQM?</td>
     <td>Os tópicos do plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>De acordo com o plano de medição no tópico 3.2 diz que está seguindo o GQM.</td>
   </tr>
   <tr>
     <td>O plano de medição contêm os objetivos estratégicos?</td>
     <td>Os tópicos do plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Os objetivos estratégicos estão presentes no documento [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)</td>
   </tr>
   <tr>
     <td>O plano de medição contêm as questões derivadas de cada objetivo?</td>
     <td>Os tópicos do plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>As questões derivadas de cada objetivo estão presentes no documento [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)</td>
   </tr>
   <tr>
     <td>O plano de medição contêm as análises do que será medido?</td>
     <td>Os tópicos do plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>A análise do que será medido estão presentes no documento [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)</td>
   </tr>
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
     <td>Os tópicos do plano de medição</td>
     <td></td>
+    <td>X</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>O planejamento das coletas não foi encontrada na documentação.</td>
   </tr>
 </table>
 
@@ -86,11 +86,11 @@ O resultado obtido a partir da técnica de checklist foi:
 
 |||
 |:-------------|:-------------|
-| **Título** | |
-| **Descrição** |  |
-| **Data da Identificação** |  |
-| **Autor** |  |
-| **Tipo** |  |
-| **Complexidade** |  |
+| **Título** |Planejamento de coleta |
+| **Descrição** | Os planejamentos de coletas não existem |
+| **Data da Identificação** | 12/05/2018 |
+| **Autor** | Victor Arnaud |
+| **Tipo** | Controle de qualidade |
+| **Complexidade** | Com base na matriz GUT temos a Gravidade 4, a Urgência 4 e a Tendência 4 = 64, logo será dado 3 dia para prazo de correção |
 | **Recomendações** |  |
-| **Prazo** |  |
+| **Prazo** | 15/04/2018 |
