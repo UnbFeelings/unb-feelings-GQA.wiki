@@ -74,7 +74,8 @@
 | [#73][#ISSUE] | 12/05/2018 à 12/05/2018 | @mateusdemorais | [Incremento de Software][Incremento de Software] |
 | [#74][#ISSUE] | 12/05/2018 à 12/05/2018 | @peddrro | [Backlog da Release Refinado][Backlog da Release Refinado] |
 | [#75][#ISSUE] | 12/05/2018 à 12/05/2018 | @Renatafsouza | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
-| [#76][#ISSUE] | 12/05/2018 à 12/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
+| [#76][#ISSUE] Primeiro ciclo| 07/05/2018 à 12/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
+| [#76][#ISSUE] Segundo ciclo| 21/05/2018 à 25/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
 | [#77][#ISSUE] | 12/05/2018 à 12/05/2018 | @wparaujo | [Plano de medição Refinado][Plano de medição Refinado] |
 | [#78][#ISSUE] | 12/05/2018 à 12/05/2018 | @eliseuegewarth  | [Métricas de Processo][Métricas de Processo] |
 | [#79][#ISSUE] | 12/05/2018 à 12/05/2018 | @felipe72 | [Métricas de Código][Métricas de Código] |
