@@ -46,3 +46,5 @@
 [Subprocesso de Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo
 
 [Relatório de Retrospectiva]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2
+
+[Subprocesso de requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-subprocesso-de-Requisitos---Ciclo-2
