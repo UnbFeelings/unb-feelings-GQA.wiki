@@ -6,10 +6,12 @@
 |[#72][#72]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-2)|
 |[#76][#76]|07/05/2018 - 12/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
 |[#76][#76]|21/05/2018 - 25/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-3)|
+|[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
 
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
 [#72]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/72
 [#76]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/76
+[#86]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/86
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
@@ -31,3 +33,5 @@
 [Relatório Final]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-final
 
 [Teste de software]:https://github.com/UnbFeelings/unb-feelings-web-app/tree/master/src/__tests__
+
+[Subprocesso de Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo
