@@ -8,6 +8,7 @@
 |[#76][#76]|07/05/2018 - 12/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
 |[#80][#80]|12/05/2018 à 12/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas)|
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
+|[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
 
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
@@ -15,13 +16,13 @@
 [#76]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/76
 [#80]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/80
 [#86]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/86
-
-
+[#75]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/75
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
 [peddrro]:https://github.com/peddrro
 [gag2502]:https://github.com/gag2502
+[Renatafsouza]:https://github.com/Renatafsouza
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
@@ -42,3 +43,5 @@
 [Teste de software]:https://github.com/UnbFeelings/unb-feelings-web-app/tree/master/src/__tests__
 
 [Subprocesso de Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo
+
+[Relatório de Retrospectiva]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2
