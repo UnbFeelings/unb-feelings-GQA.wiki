@@ -41,4 +41,15 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 
 |               Membro              |           E-mail           |       GitHub      |
 |:---------------------------------:|:-------------------------:|:-----------------:|
-|     A definir    |   A definir  | A definir |
+|     Daniel Teles    |     | [@danielteles](https://github.com/danielteles) |
+|     Fábio Teixeira    |     | [@fabio1079](https://github.com/fabio1079) |
+|     Gustavo Moreira    |     | [@gustavonascimento](https://github.com/gustavonascimento) |
+|     Matheus Joranhezon    |     | [@Joranhezon](https://github.com/Joranhezon) |
+|     Marcelo Cristiano    |     | [@marceloabk](https://github.com/marceloabk) |
+|     Marco Kuroiva    |     | [@MarcoRLK](https://github.com/MarcoRLK) |
+|     Marlon Mendes    |     | [@marlonbymendes](https://github.com/marlonbymendes) |
+|     Lucas Martins    |     | [@MartinsLucas](https://github.com/MartinsLucas) |
+|     Matheus Richard    |     | [@MatheusRich](https://github.com/MatheusRich) |
+|     Flavio Costa    |     | [@SkiNgK](https://github.com/SkiNgK) |
+|     ThalissonMelo    |     | [@ThalissonMelo](https://github.com/ThalissonMelo) |
+|     Ulysses Lara    |     | [@ulyssesBML](https://github.com/ulyssesBML) |
