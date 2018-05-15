@@ -5,10 +5,11 @@
 |[#66][#66]|09/05/2018 à 09/05/2018|[Gabriela Gama][gag2502]|[Backlog Validado][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado)|
 |[#71][#71]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2][Backlog da Release 2]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Ciclo-2)|
 |[#72][#72]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-2)|
+|[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
 |[#76][#76]|07/05/2018 - 12/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
 |[#80][#80]|12/05/2018 à 12/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas)|
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
-|[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
+
 
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
