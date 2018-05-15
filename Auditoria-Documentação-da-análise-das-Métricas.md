@@ -18,7 +18,7 @@ Gabriela Alves da Gama
 | :---: | :---: | :---: | :---: | :---: | :---: |
 |A documentação da análise das métricas deve ser realizada após a coleta das métricas.| Métricas Sprint 1 |  | X | Há coleta de métricas, porém não há nenhuma análise | [Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1) [Processo de Medição e Analise](https://i.imgur.com/736I2Vw.png) |
 | Esse plano deve ser realizada pela equipe de processo | Histórico de revisão do documento de Métricas Sprint 1 | X | | Os alunos que editaram o documento são da equipe de processo | [Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1)  |
-| Esse plano deve ser realizado no período planejado. | Métricas Sprint 1  | X |  | O período foi respeitado | Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1) |
+| Esse plano deve ser realizado no período planejado. | Métricas Sprint 1  | X |  | O período foi respeitado | [ Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1) |
 | As métricas com valor satisfatório devem ser apresentadas. | Métricas Sprint 1 |  | X | Não há evidências disso | [Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1) |
 | As métricas com valor insatisfatório devem ser apresentadas. | Métricas Sprint 1|  | X | Não há evidências disso | [Métricas Sprint 1](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-1) |
 
