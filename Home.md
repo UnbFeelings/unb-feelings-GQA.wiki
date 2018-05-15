@@ -30,7 +30,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Jeferson Alves | ferreira.jefersonn@gmail.com | [@Jefersonalves](https://github.com/Jefersonalves) |
 | Gustavo Lopes | gustavo.ldbrito@gmail.com | [@lopes05](https://github.com/lopes05) |
 | Mariana Mendes | mare.s.mendes@gmail.com | [@marimendes](https://github.com/marimendes) |
-| Mateus de Morais | mateusmorais@hotmail.com.br | [@mateusdemorais](https://github.com/mateusdemorais) |
+| Mateus de Morais | mateusmorais78@gmail.com | [@mateusdemorais](https://github.com/mateusdemorais) |
 | Harrison Pedro | hpedro1195@gmail.com | [@peddrro](https://github.com/peddrro) |
 | Renata Francelino | renata.rfsouza@gmail.com | [@Renatafsouza](https://github.com/Renatafsouza) |
 | Victor Arnaud | victorhad@gmail.com | [@VictorArnaud](https://github.com/VictorArnaud) |
