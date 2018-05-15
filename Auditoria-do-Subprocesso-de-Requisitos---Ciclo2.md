@@ -39,12 +39,11 @@ Entrevistado:
 
 |Pergunta| Resposta |
 |:---:|:---:|
-|Houve reunião com o cliente para elicitar os requisitos? | |
-|Há um artefato nomeado "Lista informal de requisitos", ele existe? Se sim, onde posso encontrá-lo? | |
-|Porque esse artefato existe no processo? Ele agrega valor para o cliente? | |
+|Houve reunião com o cliente para elicitar os requisitos? | Sim, foi realizada durante o período de aula. |
+|Há um artefato nomeado "Lista informal de requisitos", ele existe? Se sim, onde posso encontrá-lo? | Sim, ele pode ser encontrado em uma pasta do drive, onde contém [fotos da reunião](https://drive.google.com/drive/folders/1rM5C16fqk0GZhVcly-Jybytd3J8so-aY)  |
 |Quais técnicas de elicitação foram utilizadas? Há como evidenciar? | |
-| Existe um documento registrando os requisitos, derivado da análise dos requisitos? | |
-| Foi feita uma reunião com o cliente para validar os requisitos? | |
+| Existe um documento registrando os requisitos, derivado da análise dos requisitos? | Sim, ele está disponível na wiki, na página de [backlog da release 2](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)|
+| Foi feita uma reunião com o cliente para validar os requisitos? |O cliente validou os requisitos que foram registrados na wiki. |
 
 ### 3.2 Checklist
 
