@@ -11,7 +11,7 @@
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
 |[#65][#65]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2)|
-
+|[#81][#81]|15/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
 
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
@@ -22,6 +22,7 @@
 [#75]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/75
 [#85]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/85
 [#65]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/65
+[#81]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/81
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
@@ -30,6 +31,7 @@
 [Renatafsouza]:https://github.com/Renatafsouza
 [lopes05]:https://github.com/lopes05
 [felipe72]:https://github.com/felipe72
+[GDSRS]:https://github.com/GDSRS
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
@@ -56,3 +58,5 @@
 [Subprocesso de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#11-subprocesso-requisitos
 
 [Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#requisitos# 
+
+[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-de-desempenho
