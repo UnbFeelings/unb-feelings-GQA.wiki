@@ -25,7 +25,7 @@ Essa Wiki é utilizada em prol de armazenar e organizar os documentos e resultad
 | Felipe Osório | felipe.osorio72@outlook.com.br | [@felipe72](https://github.com/felipe72) |
 | Gabriela Alves da Gama | gabrielaalvesdagama@gmail.com | [@gag2502](https://github.com/gag2502) |
 | Guilherme Sant'Ana | guilherme.sant_ana@outlook.com | [@GDSRS](https://github.com/GDSRS) |
-| Halê Valente Silva |   | [@halevalente](https://github.com/halevalente) |
+| Halê Valente Silva | halevalente@gmail.com | [@halevalente](https://github.com/halevalente) |
 | Henrique Dutra | contato@henriquedutra.com.br  | [@henriquedutra](https://github.com/henriquedutra) |
 | Jeferson Alves | ferreira.jefersonn@gmail.com | [@Jefersonalves](https://github.com/Jefersonalves) |
 | Gustavo Lopes | gustavo.ldbrito@gmail.com | [@lopes05](https://github.com/lopes05) |
