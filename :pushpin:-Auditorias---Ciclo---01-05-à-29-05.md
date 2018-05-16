@@ -11,7 +11,7 @@
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
 |[#65][#65]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2)|
-|[#81][#81]|15/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
+|[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
 
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
