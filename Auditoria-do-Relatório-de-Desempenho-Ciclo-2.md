@@ -1,5 +1,4 @@
 #### 2.1.1 Auditor
-Deverá ser apresentado o nome do auditor que realizou a auditoria.
 
      Ex: Guilherme Sant'Ana
 
