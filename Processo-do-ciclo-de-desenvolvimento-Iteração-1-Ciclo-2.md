@@ -54,7 +54,7 @@ Dessa forma, definiu-se as sequintes questões:
     <td>A atividade de treinar novos membros aconteceu?</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
     <td></td>
   </tr>
   <tr>
@@ -62,7 +62,7 @@ Dessa forma, definiu-se as sequintes questões:
     <td>A atividade troca de equipes aconteceu?</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
     <td></td>
   </tr>
   <tr>
@@ -94,7 +94,7 @@ Dessa forma, definiu-se as sequintes questões:
     <td>O artefato de saída planejamento de treinamentos existe?</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
     <td></td>
   </tr>
   <tr>
