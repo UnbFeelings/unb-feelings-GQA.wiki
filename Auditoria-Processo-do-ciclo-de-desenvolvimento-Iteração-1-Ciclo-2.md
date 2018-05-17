@@ -22,13 +22,13 @@ Dessa forma, definiu-se as sequintes questões:
  - O artefato de saída planejamento de auditorias existe?
  - O artefato de saída planejamento de treinamentos existe?
  - Houve incremento de software
- - O artefato backlog do produto é suficientemente completo?
- - O artefato backlog da release é suficientemente completo?
+ - O artefato backlog do produto é suficientemente completo para as atividades em que é insumo?
+ - O artefato backlog da release é suficientemente completo para as atividades em que é insumo?
 
 ### 2. Resultados da Auditoria
 
 #### 2.1 Entrevista
-Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Fulano e Ciclano e também o membro da equipe de GQA Fulano2. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
+Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Marco Kuroiva e Flavio Costa. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
 <table>
   <tr>
     <th>Pergunta</th>
@@ -40,23 +40,11 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td></td>
   </tr>
   <tr>
-    <td>O artefato de entrada backlog do produto existe?</td>
+    <td>O artefato backlog do produto é suficientemente completo  para as atividades em que é insumo?</td>
     <td></td>
   </tr>
   <tr>
-    <td>O artefato de entrada backlog da release existe?</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>O artefato de saída planejamento de auditorias existe?</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>O artefato backlog do produto é suficientemente completo?</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>O artefato backlog da release é suficientemente completo?</td>
+    <td>O artefato backlog da release é suficientemente completo  para as atividades em que é insumo?</td>
     <td></td>
   </tr>
   
@@ -100,26 +88,26 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Backlog do produto</td>
     <td>O artefato de entrada backlog do produto existe?</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>[Backlog do Produto](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto)</td>
   </tr>
   <tr>
     <td>Backlog da release</td>
     <td>O artefato de entrada backlog da release existe?</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>[Backlog da Release](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)</td>
   </tr>
   <tr>
     <td>Planejamento de auditorias</td>
     <td>O artefato de saída planejamento de auditorias existe?</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>[Planejamento Auditorias](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias-Intera%C3%A7%C3%A3o-01-%2808.05.2018-at%C3%A9-15.05.2018%29)</td>
   </tr>
   <tr>
     <td>Planejamento de treinamentos</td>
@@ -131,7 +119,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   </tr>
   <tr>
     <td>Backlog do produto</td>
-    <td>O artefato backlog do produto é suficientemente completo?</td>
+    <td>O artefato backlog do produto é suficientemente completo para as atividades em que é insumo?</td>
     <td></td>
     <td></td>
     <td></td>
@@ -139,12 +127,10 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   </tr>
   <tr>
     <td>Backlog da release</td>
-    <td>O artefato backlog da release é suficientemente completo?</td>
+    <td>O artefato backlog da release é suficientemente completo para as atividades em que é insumo?</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>  
 </table>
-
-## 3. Não conformidades
