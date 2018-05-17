@@ -1,7 +1,3 @@
-### Auditoria Backlog - 1
-
-O Backlog foi auditado com base nos [critérios](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog) definidos. Os resultados podem ser visualizados [aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Ciclo-1/).
-
 ### 1. Identificadores da Auditoria
 
 #### 1.1 Auditor Responsável
