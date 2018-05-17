@@ -7,7 +7,7 @@
 #### 1.2 Data da Auditoria
 Data da realização da auditoria: 16 de maio de 2018
 #### 1.3 Técnicas Utilizadas
-Utilizou-se a técnica de checklist para esta auditoria. O checklist foi construído com base nos [critérios](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog) de auditoria para o objeto, que são:
+Utilizou-se daa técnicaa de checklist e entrevista para esta auditoria. Ambos foram construídos com base nos [critérios](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog) de auditoria para o objeto, que são:
  - Todas as atividades devem ter sido realizadas
  - Os artefatos de entrada devem existir
  - Os artefatos de saída devem existir
@@ -24,3 +24,101 @@ Dessa forma, definiu-se as sequintes questões:
  - O artefato de saída incremento de software existe?
  - O artefato backlog do produto é suficientemente completo?
  - O artefato backlog da release é suficientemente completo?
+
+### 2. Resultados da Auditoria
+
+#### 2.1 Entrevista
+
+#### 2.2 Checklist
+
+<table>
+  <tr>
+    <th>Artefato/Requisito</th>
+    <th>O que Verificar?</th>
+    <th>Conformidade</th>
+    <th>Não Conformidade</th>
+    <th>Observação</th>
+    <th>Evidências</th>
+  </tr>
+  <tr>
+  <tr>
+    <td>Planejamento da release</td>
+    <td>A atividade de planejamento da release aconteceu?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Treinamentos</td>
+    <td>A atividade de treinar novos membros aconteceu?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Troca de equipes</td>
+    <td>A atividade troca de equipes aconteceu?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog do produto</td>
+    <td>O artefato de entrada backlog do produto existe?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog da release</td>
+    <td>O artefato de entrada backlog da release existe?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Planejamento de auditorias</td>
+    <td>O artefato de saída planejamento de auditorias existe?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Planejamento de treinamentos</td>
+    <td>O artefato de saída planejamento de treinamentos existe?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Incremento de software</td>
+    <td>O artefato de saída incremento de software existe?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog do produto</td>
+    <td>O artefato backlog do produto é suficientemente completo?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog da release</td>
+    <td>O artefato backlog da release é suficientemente completo?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+</table>
