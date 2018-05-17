@@ -28,7 +28,7 @@ Dessa forma, definiu-se as sequintes questões:
 ### 2. Resultados da Auditoria
 
 #### 2.1 Entrevista
-Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Marco Kuroiva e Flavio Costa. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
+Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Marco Kuroiva, Flavio Costa e Ulysses Bernard. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
 <table>
   <tr>
     <th>Pergunta</th>
@@ -37,15 +37,15 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
   <tr>
     <td>A atividade de planejamento da release aconteceu?</td>
-    <td></td>
+    <td>sim</td>
   </tr>
   <tr>
     <td>O artefato backlog do produto é suficientemente completo para auxiliar no planejamento da release?</td>
-    <td></td>
+    <td>sim</td>
   </tr>
   <tr>
     <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento?</td>
-    <td></td>
+    <td>sim</td>
   </tr>
   
 </table>
@@ -65,7 +65,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Planejamento da release</td>
     <td>A atividade de planejamento da release aconteceu?</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -129,7 +129,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Backlog do produto</td>
     <td>O artefato backlog do produto é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -137,7 +137,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Backlog da release</td>
     <td>O artefato backlog da release é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
