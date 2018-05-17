@@ -21,20 +21,46 @@ Dessa forma, definiu-se as sequintes questões:
  - O artefato de entrada backlog da release existe?
  - O artefato de saída planejamento de auditorias existe?
  - O artefato de saída planejamento de treinamentos existe?
+ - Houve incremento de software
  - O artefato backlog do produto é suficientemente completo?
  - O artefato backlog da release é suficientemente completo?
 
 ### 2. Resultados da Auditoria
 
 #### 2.1 Entrevista
-Das questões acima, as sequintes foram selecionadas para compor a entrevista:
-- A atividade de planejamento da release aconteceu?
-- O artefato de entrada backlog do produto existe?
-- O artefato de entrada backlog da release existe?
-- O artefato de saída planejamento de auditorias existe?
-- O artefato backlog do produto é suficientemente completo?
-- O artefato backlog da release é suficientemente completo?
-
+Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Fulano e Ciclano e também o membro da equipe de GQA Fulano2. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
+<table>
+  <tr>
+    <th>Pergunta</th>
+    <th>Respostas</th>
+  </tr>
+  <tr>
+  <tr>
+    <td>A atividade de planejamento da release aconteceu?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato de entrada backlog do produto existe?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato de entrada backlog da release existe?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato de saída planejamento de auditorias existe?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato backlog do produto é suficientemente completo?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato backlog da release é suficientemente completo?</td>
+    <td></td>
+  </tr>
+  
+</table>
 #### 2.2 Checklist
 
 <table>
@@ -120,3 +146,5 @@ Das questões acima, as sequintes foram selecionadas para compor a entrevista:
     <td></td>
   </tr>  
 </table>
+
+## 3. Não conformidades
