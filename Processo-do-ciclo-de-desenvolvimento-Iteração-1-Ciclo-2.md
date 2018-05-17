@@ -12,3 +12,15 @@ Utilizou-se a técnica de checklist para esta auditoria. O checklist foi constru
  - Os artefatos de entrada devem existir
  - Os artefatos de saída devem existir
  - Os artefatos de entrada devem possuir conteúdo suficiente para auxiliar na execução das tarefas que os utilizam
+
+Dessa forma, definiu-se as sequintes questões:
+ - A atividade de planejamento da release aconteceu?
+ - A atividade de treinar novos membros aconteceu?
+ - A atividade troca de equipes aconteceu?
+ - O artefato de entrada backlog do produto existe?
+ - O artefato de entrada backlog da release existe?
+ - O artefato de saída planejamento de auditorias existe?
+ - O artefato de saída planejamento de treinamentos existe?
+ - O artefato de saída incremento de software existe?
+ - O artefato backlog do produto é suficientemente completo?
+ - O artefato backlog da release é suficientemente completo?
