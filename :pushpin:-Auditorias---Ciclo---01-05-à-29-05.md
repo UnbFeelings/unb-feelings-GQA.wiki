@@ -5,6 +5,7 @@
 |[#66][#66]|09/05/2018 à 09/05/2018|[Gabriela Gama][gag2502]|[Backlog Validado][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado)|
 |[#71][#71]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2][Backlog da Release 2]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Ciclo-2)|
 |[#72][#72]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-2)|
+|[#73][#73]|12/05/2018 à 12/05/2018|[Mateus de Morais Amaro da Silva][mateusdemorais]|[Incremento de Software][Incremento de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software-Ciclo-2)|
 |[#74][#74]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2 Refinado][Backlog da Release 2 Refinado]|Não foi possível auditar esse objeto, devido ao fato do período da auditoria não corresponder com o final da Sprint.|
 |[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
 |[#76][#76]|07/05/2018 - 12/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
@@ -20,6 +21,7 @@
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
 [#72]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/72
+[#73]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/73
 [#74]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/74
 [#76]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/76
 [#80]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/80
@@ -34,6 +36,7 @@
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
 [peddrro]:https://github.com/peddrro
+[mateusdemorais]:https://github.com/mateusdemorais
 [gag2502]:https://github.com/gag2502
 [Renatafsouza]:https://github.com/Renatafsouza
 [lopes05]:https://github.com/lopes05
@@ -45,6 +48,8 @@
 [Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
 
 [Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o-refinado
+
+[Incremento de Software]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#incremento-de-software
 
 [Métricas de Processo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-processo
 
