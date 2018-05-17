@@ -21,13 +21,19 @@ Dessa forma, definiu-se as sequintes questões:
  - O artefato de entrada backlog da release existe?
  - O artefato de saída planejamento de auditorias existe?
  - O artefato de saída planejamento de treinamentos existe?
- - O artefato de saída incremento de software existe?
  - O artefato backlog do produto é suficientemente completo?
  - O artefato backlog da release é suficientemente completo?
 
 ### 2. Resultados da Auditoria
 
 #### 2.1 Entrevista
+Das questões acima, as sequintes foram selecionadas para compor a entrevista:
+- A atividade de planejamento da release aconteceu?
+- O artefato de entrada backlog do produto existe?
+- O artefato de entrada backlog da release existe?
+- O artefato de saída planejamento de auditorias existe?
+- O artefato backlog do produto é suficientemente completo?
+- O artefato backlog da release é suficientemente completo?
 
 #### 2.2 Checklist
 
@@ -95,14 +101,6 @@ Dessa forma, definiu-se as sequintes questões:
     <td></td>
     <td></td>
     <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Incremento de software</td>
-    <td>O artefato de saída incremento de software existe?</td>
-    <td></td>
-    <td></td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
