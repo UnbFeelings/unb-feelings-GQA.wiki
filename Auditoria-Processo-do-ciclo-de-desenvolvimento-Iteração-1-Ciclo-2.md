@@ -40,15 +40,16 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td></td>
   </tr>
   <tr>
-    <td>O artefato backlog do produto é suficientemente completo  para as atividades em que é insumo?</td>
+    <td>O artefato backlog do produto é suficientemente completo para auxiliar no planejamento da release?</td>
     <td></td>
   </tr>
   <tr>
-    <td>O artefato backlog da release é suficientemente completo  para as atividades em que é insumo?</td>
+    <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento?</td>
     <td></td>
   </tr>
   
 </table>
+
 #### 2.2 Checklist
 
 <table>
@@ -118,8 +119,16 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td></td>
   </tr>
   <tr>
+    <td>Incremento de software</td>
+    <td>Houve incremento de software?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td>Github</td>
+  </tr>  
+  <tr>
     <td>Backlog do produto</td>
-    <td>O artefato backlog do produto é suficientemente completo para as atividades em que é insumo?</td>
+    <td>O artefato backlog do produto é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
     <td></td>
     <td></td>
     <td></td>
@@ -127,10 +136,13 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   </tr>
   <tr>
     <td>Backlog da release</td>
-    <td>O artefato backlog da release é suficientemente completo para as atividades em que é insumo?</td>
+    <td>O artefato backlog da release é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
     <td></td>
     <td></td>
     <td></td>
     <td></td>
   </tr>  
 </table>
+
+## 3. Não conformidades
+A auditoria não gerou não conformidades.
