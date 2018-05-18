@@ -1,5 +1,8 @@
 <h1 align="center"><a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki">:angel:</a> Garantia da Qualidade</h1>
 
+## **:paperclip: GQM**
+ * [Template Objetivos GQM](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Objetivos-GQM)
+
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
