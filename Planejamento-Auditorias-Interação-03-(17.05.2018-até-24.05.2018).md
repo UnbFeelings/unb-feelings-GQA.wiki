@@ -1,7 +1,6 @@
 ## 1.1 Definição das datas de auditoria
 
-* 17/05 a 19/05 - Início da Sprint
-* 20/05 a 21/05 - Meio da Sprint
+* 17/05 a 21/05 - Início da Sprint
 * 22/05 a 24/05 - Final da Sprint
 
 ## 1.2 Selecionar os objetos das auditorias
@@ -13,14 +12,11 @@
 - [ ] [Backlog][Backlog]
 - [ ] [Subprocesso Requisitos][Subprocesso Requisitos]
 - [ ] [Plano de medição][Plano de medição]
-
-### 1.2.2 Meio da Sprint
-
 - [ ] [Métricas de Processo][Métricas de Processo]
 - [ ] [Backlog Refinado][Backlog Refinado]
 - [ ] [Plano de medição Refinado][Plano de medição Refinado]
 
-### 1.2.3 Final da Sprint
+### 1.2.2 Final da Sprint
 
 - [ ] [Testes de Software][Testes de Software]
 - [ ] [Incremento de Software][Incremento de Software]
