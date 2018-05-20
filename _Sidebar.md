@@ -43,6 +43,7 @@
  * [[ :pushpin: Auditorias - Ciclo - 01/05 à 29/05]]
 
  * ✎ [[Planejamento Auditorias Interação 02 (08.05.2018 até 15.05.2018)]]
+ * ✎ [[Planejamento Auditorias Interação 03 (17.05.2018 até 24.05.2018)]]
 
 ## **:bar_chart: Análise de Resultados**
  * [:triangular_ruler: Análise - Ciclo - 13/04 à 24/04][Analise]
