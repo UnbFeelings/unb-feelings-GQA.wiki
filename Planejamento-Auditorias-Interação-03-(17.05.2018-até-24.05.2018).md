@@ -34,6 +34,23 @@
 - [ ] [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento]
 - [ ] [Medição e Análise][Medição e Análise]
 
+## 1.3 Alocar recursos às auditorias
+
+- [@eliseuegewarth](https://github.com/eliseuegewarth)
+- [@felipe72](https://github.com/felipe72)
+- [@gag2502](https://github.com/gag2502)
+- [@GDSRS](https://github.com/GDSRS)
+- [@halevalente](https://github.com/halevalente)
+- [@henriquedutra](https://github.com/henriquedutra)
+- [@Jefersonalves](https://github.com/Jefersonalves)
+- [@lopes05](https://github.com/lopes05)
+- [@marimendes](https://github.com/marimendes)
+- [@mateusdemorais](https://github.com/mateusdemorais)
+- [@peddrro](https://github.com/peddrro)
+- [@Renatafsouza](https://github.com/Renatafsouza)
+- [@VictorArnaud](https://github.com/VictorArnaud)
+- [@wparaujo](https://github.com/wparaujo)
+
 [Lista informal de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#lista-informal-de-requisitos
 
 [Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#requisitos
