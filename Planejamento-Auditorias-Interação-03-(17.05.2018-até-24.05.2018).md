@@ -51,6 +51,11 @@
 - [@VictorArnaud](https://github.com/VictorArnaud)
 - [@wparaujo](https://github.com/wparaujo)
 
+### 2. Descrição das auditorias planejadas
+
+| ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
+|:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
+
 [Lista informal de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#lista-informal-de-requisitos
 
 [Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#requisitos
