@@ -62,30 +62,30 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| [#64][https://github.com/UnbFeelings/unb-feelings-GQA/issues/64] | 09/05/2018 à 09/05/2018 | @eliseuegewarth | [Lista informal de Requisitos][Lista informal de Requisitos] |
-| [#65][#ISSUE] | 09/05/2018 à 00/05/2018 | @felipe72 | [Requisitos][Requisitos] |
-| [#66][#ISSUE] | 09/05/2018 à 09/05/2018 | @gag2502 | [Backlog Validado][Backlog Validado] |
-| [#67][#ISSUE] | 09/05/2018 à 09/05/2018 | @GDSRS | [Backlog Refinado][Backlog Refinado] |
-| [#68][#ISSUE] | 10/05/2018 à 10/05/2018 | @halevalente | [Planejamento de Treinamentos][Planejamento de Treinamentos] |
-| [#69][#ISSUE] | 10/05/2018 à 10/05/2018 | @henriquedutra | [Backlog da Sprint][Backlog da Sprint] |
-| [#70][#ISSUE] | 11/05/2018 à 11/05/2018 | @Jefersonalves | [Backlog][Backlog] |
-| [#71][#ISSUE] | 12/05/2018 à 12/05/2018 | @lopes05 | [Backlog da Release][Backlog da Release] |
-| [#72][#ISSUE] | 12/05/2018 à 12/05/2018 | @marimendes | [Testes de Software][Testes de Software] |
-| [#73][#ISSUE] | 12/05/2018 à 12/05/2018 | @mateusdemorais | [Incremento de Software][Incremento de Software] |
-| [#74][#ISSUE] | 12/05/2018 à 12/05/2018 | @peddrro | [Backlog da Release Refinado][Backlog da Release Refinado] |
-| [#75][#ISSUE] | 12/05/2018 à 12/05/2018 | @Renatafsouza | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
-| [#76][#ISSUE] | 07/05/2018 à 12/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
-| [#77][#ISSUE] | 12/05/2018 à 12/05/2018 | @wparaujo | [Plano de medição Refinado][Plano de medição Refinado] |
-| [#78][https://github.com/UnbFeelings/unb-feelings-GQA/issues/78] | 12/05/2018 à 12/05/2018 | @eliseuegewarth  | [Métricas de Processo][Métricas de Processo] |
-| [#79][#ISSUE] | 12/05/2018 à 12/05/2018 | @felipe72 | [Métricas de Código][Métricas de Código] |
-| [#80][#ISSUE] | 12/05/2018 à 12/05/2018 | @gag2502 | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
-| [#81][#ISSUE] | 12/05/2018 à 12/05/2018 | @GDSRS | [Relatório de Desempenho][Relatório de Desempenho] |
-| [#82][#ISSUE] | 12/05/2018 à 12/05/2018 | @halevalente | [Relatório Final][Relatório Final] |
-| [#83][#ISSUE] | 12/05/2018 à 12/05/2018 | @henriquedutra | [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
-| [#84][#ISSUE] | 13/05/2018 à 13/05/2018 | @Jefersonalves | [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
-| [#85][#ISSUE] | 13/05/2018 à 13/05/2018 | @lopes05 | [Subprocesso Requisitos][Subprocesso Requisitos] |
-| [#86][#ISSUE] | 13/05/2018 à 13/05/2018 | @marimendes | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
-| [#87][#ISSUE] | 13/05/2018 à 13/05/2018 | @mateusdemorais | [Medição e Análise][Medição e Análise] |
+| [#64](https://github.com/UnbFeelings/unb-feelings-GQA/issues/64) | 09/05/2018 à 09/05/2018 | @eliseuegewarth | [Lista informal de Requisitos](Lista informal de Requisitos) |
+| [#65](https://github.com/UnbFeelings/unb-feelings-GQA/issues/65) | 09/05/2018 à 00/05/2018 | @felipe72 | [Requisitos][Requisitos] |
+| [#66](https://github.com/UnbFeelings/unb-feelings-GQA/issues/66) | 09/05/2018 à 09/05/2018 | @gag2502 | [Backlog Validado][Backlog Validado] |
+| [#67](https://github.com/UnbFeelings/unb-feelings-GQA/issues/67) | 09/05/2018 à 09/05/2018 | @GDSRS | [Backlog Refinado][Backlog Refinado] |
+| [#68](https://github.com/UnbFeelings/unb-feelings-GQA/issues/68) | 10/05/2018 à 10/05/2018 | @halevalente | [Planejamento de Treinamentos][Planejamento de Treinamentos] |
+| [#69](https://github.com/UnbFeelings/unb-feelings-GQA/issues/69) | 10/05/2018 à 10/05/2018 | @henriquedutra | [Backlog da Sprint][Backlog da Sprint] |
+| [#70](https://github.com/UnbFeelings/unb-feelings-GQA/issues/70) | 11/05/2018 à 11/05/2018 | @Jefersonalves | [Backlog][Backlog] |
+| [#71](https://github.com/UnbFeelings/unb-feelings-GQA/issues/71) | 12/05/2018 à 12/05/2018 | @lopes05 | [Backlog da Release][Backlog da Release] |
+| [#72](https://github.com/UnbFeelings/unb-feelings-GQA/issues/72) | 12/05/2018 à 12/05/2018 | @marimendes | [Testes de Software][Testes de Software] |
+| [#73](https://github.com/UnbFeelings/unb-feelings-GQA/issues/73) | 12/05/2018 à 12/05/2018 | @mateusdemorais | [Incremento de Software][Incremento de Software] |
+| [#74](https://github.com/UnbFeelings/unb-feelings-GQA/issues/74) | 12/05/2018 à 12/05/2018 | @peddrro | [Backlog da Release Refinado][Backlog da Release Refinado] |
+| [#75](https://github.com/UnbFeelings/unb-feelings-GQA/issues/75) | 12/05/2018 à 12/05/2018 | @Renatafsouza | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
+| [#76](https://github.com/UnbFeelings/unb-feelings-GQA/issues/76) | 07/05/2018 à 12/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
+| [#77](https://github.com/UnbFeelings/unb-feelings-GQA/issues/77) | 12/05/2018 à 12/05/2018 | @wparaujo | [Plano de medição Refinado][Plano de medição Refinado] |
+| [#78](https://github.com/UnbFeelings/unb-feelings-GQA/issues/78) | 12/05/2018 à 12/05/2018 | @eliseuegewarth  | [Métricas de Processo][Métricas de Processo] |
+| [#79](https://github.com/UnbFeelings/unb-feelings-GQA/issues/79) | 12/05/2018 à 12/05/2018 | @felipe72 | [Métricas de Código][Métricas de Código] |
+| [#80](https://github.com/UnbFeelings/unb-feelings-GQA/issues/80) | 12/05/2018 à 12/05/2018 | @gag2502 | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
+| [#81](https://github.com/UnbFeelings/unb-feelings-GQA/issues/81) | 12/05/2018 à 12/05/2018 | @GDSRS | [Relatório de Desempenho][Relatório de Desempenho] |
+| [#82](https://github.com/UnbFeelings/unb-feelings-GQA/issues/82) | 12/05/2018 à 12/05/2018 | @halevalente | [Relatório Final][Relatório Final] |
+| [#83](https://github.com/UnbFeelings/unb-feelings-GQA/issues/83) | 12/05/2018 à 12/05/2018 | @henriquedutra | [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto] |
+| [#84](https://github.com/UnbFeelings/unb-feelings-GQA/issues/84) | 13/05/2018 à 13/05/2018 | @Jefersonalves | [Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento] |
+| [#85](https://github.com/UnbFeelings/unb-feelings-GQA/issues/85) | 13/05/2018 à 13/05/2018 | @lopes05 | [Subprocesso Requisitos][Subprocesso Requisitos] |
+| [#86](https://github.com/UnbFeelings/unb-feelings-GQA/issues/86) | 13/05/2018 à 13/05/2018 | @marimendes | [Subprocesso Desenvolvimento][Subprocesso Desenvolvimento] |
+| [#87](https://github.com/UnbFeelings/unb-feelings-GQA/issues/87) | 13/05/2018 à 13/05/2018 | @mateusdemorais | [Medição e Análise][Medição e Análise] |
 
 [Lista informal de Requisitos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#lista-informal-de-requisitos
 
@@ -134,5 +134,3 @@
 [Subprocesso Desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#subprocesso-desenvolvimento
 
 [Medição e Análise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#medi%C3%A7%C3%A3o-e-an%C3%A1lise
-
-[#ISSUE]:https://
