@@ -53,7 +53,7 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| [#X][#ISSUE] | 17/05/2018 à 21/05/2018 | @eliseuegewarth | [Lista informal de Requisitos][Lista informal de Requisitos] |
+| [#102](https://github.com/UnbFeelings/unb-feelings-GQA/issues/102) | 17/05/2018 à 21/05/2018 | @eliseuegewarth | [Lista informal de Requisitos][Lista informal de Requisitos] |
 | [#X][#ISSUE] | 17/05/2018 à 21/05/2018 | @felipe72 | [Requisitos][Requisitos] |
 | [#X][#ISSUE] | 17/05/2018 à 21/05/2018 | @gag2502 | [Backlog][Backlog] |
 | [#X][#ISSUE] | 17/05/2018 à 21/05/2018 | @GDSRS | [Backlog Validado][Backlog Validado] |
@@ -67,7 +67,7 @@
 | [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @Renatafsouza | [Relatório da Retrospectiva][Relatório da Retrospectiva] |
 | [#X][#ISSUE] | 17/05/2018 à 21/05/2018 | @VictorArnaud | [Plano de medição][Plano de medição] |
 | [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @wparaujo | [Plano de medição Refinado][Plano de medição Refinado] |
-| [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @eliseuegewarth | [Métricas de Processo][Métricas de Processo] |
+| [#103](https://github.com/UnbFeelings/unb-feelings-GQA/issues/103) | 22/05/2018 à 24/05/2018 | @eliseuegewarth | [Métricas de Processo][Métricas de Processo] |
 | [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @felipe72 | [Métricas de Código][Métricas de Código] |
 | [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @gag2502 | [Documentação da análise das Métricas][Documentação da análise das Métricas] |
 | [#X][#ISSUE] | 22/05/2018 à 24/05/2018 | @GDSRS | [Relatório de Desempenho][Relatório de Desempenho] |
