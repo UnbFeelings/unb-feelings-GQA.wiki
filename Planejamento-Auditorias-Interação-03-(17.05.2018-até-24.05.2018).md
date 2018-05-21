@@ -19,6 +19,7 @@
 ### 1.2.2 Final da Sprint
 
 - [ ] [Testes de Software][Testes de Software]
+- [ ] [Métricas de Código][Métricas de Código]
 - [ ] [Incremento de Software][Incremento de Software]
 - [ ] [Backlog da Release Refinado][Backlog da Release Refinado]
 - [ ] [Relatório da Retrospectiva][Relatório da Retrospectiva]
