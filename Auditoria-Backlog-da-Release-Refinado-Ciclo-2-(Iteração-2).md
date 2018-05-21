@@ -63,12 +63,12 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1">Retrospectiva</a></td>
   </tr>
   <tr>
-    <td> O Backlog da release deve ser replanejado/repriorizado</td>
-    <td> Backlog da Release </td>
+    <td> O Backlog do produto deve ser replanejado/repriorizado</td>
+    <td> Backlog do Produto </td>
     <td></td>
     <td>X</td>
     <td>O artefato permance com o mesmo conteúdo, sem indícios de replanejamento/repriorização.</td>
-    <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2">Backlog Release 2</a></td>
+    <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto">Backlog do Produto</a></td>
   </tr>
 </table>
 
@@ -76,7 +76,7 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
 
 |||
 |:-------------|:-------------|
-| **Título** | O Backlog da release não foi replanejado/repriorizado |
+| **Título** | O Backlog do produto não foi replanejado/repriorizado |
 | **Descrição** |O artefato permance com o mesmo conteúdo, sem indícios de replanejamento/repriorização. |
 | **Data da Identificação** | 21/05/2018 |
 | **Autor** | Harrison Pedro |
