@@ -4,7 +4,7 @@
 Auditor: Victor Arnaud
 
 #### 1.3. Data da Auditoria
-Data: 24/05/2018
+Data: 22/05/2018
 
 #### 1.4. Técnicas Utilizadas
 
@@ -75,11 +75,9 @@ O resultado obtido a partir da técnica de checklist foi:
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
     <td>Os tópicos do plano de medição</td>
+    <td>X</td>
     <td></td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>O planejamento da coleta está presente no documento [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)</td>
   </tr>
 </table>
-
-#### 2.2.2 Não Conformidades
