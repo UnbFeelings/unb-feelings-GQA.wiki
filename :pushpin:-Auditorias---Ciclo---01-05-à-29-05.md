@@ -9,6 +9,7 @@
 |[#74][#74]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2 Refinado][Backlog da Release 2 Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Refinado-Ciclo-2-(Itera%C3%A7%C3%A3o-2))|
 |[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
 |[#76][#76]|07/05/2018 - 12/05/2018|[Victor Arnaud][victorhad]|[Plano de medição][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-2)|
+|[#114][#114]|21/05/2018 - 25/05/2018|[Victor Arnaud][victorhad]|[Plano de medição ciclo 02][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-3)|
 |[#80][#80]|12/05/2018 à 12/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas)|
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
@@ -18,6 +19,7 @@
 |[#67][#67]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-2)|
 
 
+[#114]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/114
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
 [#72]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/72
