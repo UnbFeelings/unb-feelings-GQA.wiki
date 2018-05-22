@@ -58,7 +58,6 @@
 | [#120](https://github.com/UnbFeelings/unb-feelings-GQA/issues/120) | 17/05/2018 à 21/05/2018 | @gag2502 | [Backlog][Backlog] |
 | [#124](https://github.com/UnbFeelings/unb-feelings-GQA/issues/124) | 17/05/2018 à 21/05/2018 | @GDSRS | [Backlog Validado][Backlog Validado] |
 | [#123](https://github.com/UnbFeelings/unb-feelings-GQA/issues/123) | 17/05/2018 à 21/05/2018 | @halevalente | [Backlog Refinado][Backlog Refinado] |
-| [#119](https://github.com/UnbFeelings/unb-feelings-GQA/issues/119) | 17/05/2018 à 21/05/2018 | @henriquedutra | [Backlog da Release][Backlog da Release] |
 | [#121](https://github.com/UnbFeelings/unb-feelings-GQA/issues/121) | 17/05/2018 à 21/05/2018 | @Jefersonalves | [Planejamento de Treinamentos][Planejamento de Treinamentos] |
 | [#122](https://github.com/UnbFeelings/unb-feelings-GQA/issues/122) | 17/05/2018 à 21/05/2018 | @lopes05 | [Backlog da Sprint][Backlog da Sprint] |
 | [#118](https://github.com/UnbFeelings/unb-feelings-GQA/issues/118) | 22/05/2018 à 24/05/2018 | @marimendes | [Testes de Software][Testes de Software] |
