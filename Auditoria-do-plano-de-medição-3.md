@@ -78,6 +78,6 @@ O resultado obtido a partir da técnica de checklist foi:
     <td>X</td>
     <td></td>
     <td></td>
-    <td>O planejamento da coleta está presente no documento [plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o)</td>
+    <td>O planejamento da coleta está presente no documento <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o">plano de medição</a></td>
   </tr>
 </table>
