@@ -17,8 +17,10 @@
 |[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|O documento Relatório de desempenho depende, para sua elaboração, do documento de coleta de métricas, até o momento da presente auditoria a sprint ainda não havia chegado ao fim e portanto a coleta de métricas ainda não havia sido executada completamente. Dessa forma segue o documento de resultados, sujeito a alterações até o final do dia 15/05 [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
 |[#79][#79]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2)|
 |[#67][#67]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-2)|
+|[#116][#116]|01/05/2018 - 29/05/2018|[Wesley Araujo][wparaujo]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|
 
 
+[#116]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/116
 [#114]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/114
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
 [#71]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/71
@@ -44,6 +46,7 @@
 [lopes05]:https://github.com/lopes05
 [felipe72]:https://github.com/felipe72
 [GDSRS]:https://github.com/GDSRS
+[wparaujo]:https://github.com/wparaujo
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
