@@ -78,4 +78,4 @@ Essa auditoria não encontrou não conformidades.
 [checklist]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist
 [criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-sprint-refinado
 [revisar]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-revisar
-[retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revis%C3%A3o-Retrospectiva-da-Sprint-1
+[retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revisão-Retrospectiva-da-Sprint-2
