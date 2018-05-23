@@ -65,8 +65,8 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
   <tr>
     <td> O Backlog do produto deve ser replanejado/repriorizado</td>
     <td> Backlog do Produto </td>
-    <td></td>
     <td>X</td>
+    <td></td>
     <td> Há a evidência de que o backlog foi replanejado/repriorizado a partir do <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03">planejamento da sprint 3 </a> </td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-03">Backlog do Produto</a></td>
   </tr>
