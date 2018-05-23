@@ -5,6 +5,7 @@
 |[#66][#66]|09/05/2018 à 09/05/2018|[Gabriela Gama][gag2502]|[Backlog Validado][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado)|
 |[#71][#71]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2][Backlog da Release 2]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Ciclo-2)|
 |[#72][#72]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software---Ciclo-2)|
+|[#118][#118]|17/05/2018 - 24/05/2018|[Mariana de Souza Mendes][marimendes]|[Teste de Software][Teste de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-de-Testes-de-Software--Ciclo-2---Segunda-Itera%C3%A7%C3%A3o)|
 |[#73][#73]|12/05/2018 à 12/05/2018|[Mateus de Morais Amaro da Silva][mateusdemorais]|[Incremento de Software][Incremento de Software]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software-Ciclo-2)|
 |[#74][#74]|12/05/2018 à 12/05/2018|[Harrison Pedro][peddrro]|[Backlog da Release 2 Refinado][Backlog da Release 2 Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Release-Refinado-Ciclo-2-(Itera%C3%A7%C3%A3o-2))|
 |[#75][#75]|08/05/2018 - 15/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva---Ciclo-2)|
@@ -19,7 +20,7 @@
 |[#67][#67]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-2)|
 |[#116][#116]|01/05/2018 - 29/05/2018|[Wesley Araujo][wparaujo]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|
 
-
+[#118]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/118
 [#116]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/116
 [#114]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/114
 [#66]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/66
