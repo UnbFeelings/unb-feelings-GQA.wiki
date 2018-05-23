@@ -76,6 +76,6 @@ A técnica utilizada para a auditoria do Backlog da Release Refinado foi o uso d
 Essa auditoria não encontrou não conformidades.
 
 [checklist]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist
-[criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-sprint-refinado
+[criterios]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Critérios-de-Avaliação-e-Técnicas-de-Auditoria#backlog-da-release-refinado
 [revisar]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2114-revisar
 [retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Revisão-Retrospectiva-da-Sprint-2
