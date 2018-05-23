@@ -3,7 +3,7 @@
 <p align="justify">Este documento descreve o acompanhamento das Não Conformidades encontradas em auditorias, relatando o andamento, responsáveis e observações como por exemplo. O acompanhamento segue o <a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-de-N%C3%A3o-Conformidade#13-template-do-relat%C3%B3rio-de-acompanhamento-de-n%C3%A3o-conformidade">Template do Relatório de acompanhamento de Não Conformidade </a></p>
 
 -------
-[1. Ciclo 1](#ciclo-1)
+[1. Iteração 1](#itera%C3%A7%C3%A3o-1)
  * [1.1 Desenvolvimento](#desenvolvimento)
  * [1.2 Processo](#processo)
  * [1.3 Qualidade](#qualidade)
@@ -11,7 +11,7 @@
 
 
 -------
-# Ciclo 1
+# Iteração 1
 
 Abaixo está descrita uma lista de não conformidades levantadas até o dia 07/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere. Todas são **NC's** em aberto.
 
@@ -158,3 +158,20 @@ Ao total são apresentadas 16 não-conformidades, onde a maioria se enquadra à 
 Também foi possível observar que todas as **NC's** estão em **aberto**, e não são recorrentes já que na data da elaboração deste documento, ainda não foram feitas auditorias sobre os artefatos gerados pelo processo.
 
 ![](https://i.imgur.com/l9idUmU.png)
+
+# Iteração 2
+
+Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere.
+
+## Processo
+|||
+|:-------------|:-------------|
+| **Título** | [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/issues/45)|
+| **Data do Relatório** | 15/05/18 reportado dia 16/05/18|
+| **Andamento** | Finalizada |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
+
+## Desenvolvimento
+
+## Qualidade
