@@ -20,7 +20,9 @@
 |[#67][#67]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-2)|
 |[#116][#116]|01/05/2018 - 29/05/2018|[Wesley Araujo][wparaujo]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|
 |[#115][#115]|22/05/2018 - 24/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva-Ciclo-2---Itera%C3%A7%C3%A3o-2)|
+|[#124][#124]|22/05/2018 - 24/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Validado sprint 2][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Sprint-2-Ciclo-2)|
 
+[#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
 [#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
 [#118]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/118
 [#116]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/116
