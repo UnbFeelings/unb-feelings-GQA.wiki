@@ -167,7 +167,7 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 |||
 |:-------------|:-------------|
 | **Título** | [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/issues/45)|
-| **Data do Relatório** | 15/05/18 reportado dia 16/05/18|
+| **Data do Relatório** | 23/05/18|
 | **Andamento** | Finalizada |
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
