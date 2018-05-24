@@ -45,7 +45,12 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td></td>
   </tr>
   <tr>
-    <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento?</td>
+    <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento? 
+  </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O planejamento de treinamentos existe?</td>
     <td></td>
   </tr>
   
