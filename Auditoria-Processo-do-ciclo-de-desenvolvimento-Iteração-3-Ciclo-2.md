@@ -69,14 +69,14 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>X</td>
     <td></td>
     <td></td>
-    <td>[Planejamento Auditorias Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias---Itera%C3%A7%C3%A3o-03-%2817.05.2018-at%C3%A9-24.05.2018%29)</td>
+    <td></td>
   </tr>
   <tr>
     <td>Treinamentos</td>
     <td>A atividade de treinar novos membros aconteceu?</td>
     <td></td>
     <td></td>
-    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td>Não se aplica. Deverá ser auditado na primeira iteração do ciclo 3</td>
     <td></td>
   </tr>
   <tr>
@@ -84,7 +84,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>A atividade troca de equipes aconteceu?</td>
     <td></td>
     <td></td>
-    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td>Não se aplica. Deverá ser auditado na primeira iteração do ciclo 3</td>
     <td></td>
   </tr>
   <tr>
@@ -109,14 +109,14 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>X</td>
     <td></td>
     <td></td>
-    <td>[Planejamento Auditorias](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias-Intera%C3%A7%C3%A3o-01-%2808.05.2018-at%C3%A9-15.05.2018%29)</td>
+    <td>[Planejamento Auditorias Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias---Itera%C3%A7%C3%A3o-03-%2817.05.2018-at%C3%A9-24.05.2018%29)</td>
   </tr>
   <tr>
     <td>Planejamento de treinamentos</td>
     <td>O artefato de saída planejamento de treinamentos existe?</td>
     <td></td>
     <td></td>
-    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td></td>
     <td></td>
   </tr>
   <tr>
