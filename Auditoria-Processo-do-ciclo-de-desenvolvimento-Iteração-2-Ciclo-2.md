@@ -24,3 +24,126 @@ Dessa forma, utilizou-se as questões definidas na [auditoria da iteração 1](h
  - Houve incremento de software
  - O artefato backlog do produto é suficientemente completo para as atividades em que é insumo?
  - O artefato backlog da release é suficientemente completo para as atividades em que é insumo?
+
+
+### 2. Resultados da Auditoria
+
+#### 2.1 Entrevista
+Das questões acima, algumas foram selecionadas para compor a entrevista. Foram entrevistados os membros da equipe de desenvolvimento Fulano e Ciclano. As perguntas e respostas sintetizadas são vistos na tabela abaixo.
+<table>
+  <tr>
+    <th>Pergunta</th>
+    <th>Respostas</th>
+  </tr>
+  <tr>
+  <tr>
+    <td>A atividade de planejamento da release aconteceu?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato backlog do produto é suficientemente completo para auxiliar no planejamento da release?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento?</td>
+    <td></td>
+  </tr>
+  
+</table>
+
+#### 2.2 Checklist
+
+<table>
+  <tr>
+    <th>Artefato/Requisito</th>
+    <th>O que Verificar?</th>
+    <th>Conformidade</th>
+    <th>Não Conformidade</th>
+    <th>Observação</th>
+    <th>Evidências</th>
+  </tr>
+  <tr>
+  <tr>
+    <td>Planejamento da release</td>
+    <td>A atividade de planejamento da release aconteceu?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Treinamentos</td>
+    <td>A atividade de treinar novos membros aconteceu?</td>
+    <td></td>
+    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Troca de equipes</td>
+    <td>A atividade troca de equipes aconteceu?</td>
+    <td></td>
+    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog do produto</td>
+    <td>O artefato de entrada backlog do produto existe?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td>[Backlog do Produto](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-do-Produto)</td>
+  </tr>
+  <tr>
+    <td>Backlog da release</td>
+    <td>O artefato de entrada backlog da release existe?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td>[Backlog da Release](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2)</td>
+  </tr>
+  <tr>
+    <td>Planejamento de auditorias</td>
+    <td>O artefato de saída planejamento de auditorias existe?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td>[Planejamento Auditorias](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias-Intera%C3%A7%C3%A3o-01-%2808.05.2018-at%C3%A9-15.05.2018%29)</td>
+  </tr>
+  <tr>
+    <td>Planejamento de treinamentos</td>
+    <td>O artefato de saída planejamento de treinamentos existe?</td>
+    <td></td>
+    <td></td>
+    <td>Não se aplica no momento, deverá ser auditado na última iteração do ciclo</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Incremento de software</td>
+    <td>Houve incremento de software?</td>
+    <td>X</td>
+    <td></td>
+    <td></td>
+    <td>Github</td>
+  </tr>  
+  <tr>
+    <td>Backlog do produto</td>
+    <td>O artefato backlog do produto é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Backlog da release</td>
+    <td>O artefato backlog da release é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>  
+</table>
+
+## 3. Não conformidades
+A auditoria não gerou não conformidades.
