@@ -21,6 +21,8 @@
 |[#116][#116]|01/05/2018 - 29/05/2018|[Wesley Araujo][wparaujo]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|
 |[#115][#115]|22/05/2018 - 24/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva-Ciclo-2---Itera%C3%A7%C3%A3o-2)|
 |[#124][#124]|22/05/2018 - 24/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Validado sprint 2][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Sprint-2-Ciclo-2)|
+|[#120][#120]|17/05/2018 à 21/05/2018|[Gabriela Gama][gag2502]|[Backlog ][Backlog]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-2)|
+|[#111][#111]|22/05/2018 à 24/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas ][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas-2)|
 
 [#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
 [#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
@@ -41,6 +43,8 @@
 [#81]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/81
 [#79]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/79
 [#67]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/67
+[#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
+[#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
@@ -56,6 +60,8 @@
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
 [Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
+[Backlog]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
+
 
 [Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o-refinado
 
