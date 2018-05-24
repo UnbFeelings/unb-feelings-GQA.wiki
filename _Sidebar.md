@@ -1,14 +1,5 @@
 <h1 align="center"><a href="https://github.com/UnbFeelings/unb-feelings-GQA/wiki">:angel:</a> Garantia da Qualidade</h1>
 
-## **:paperclip: GQM**
- * [Processo de Medição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Medi%C3%A7%C3%A3o)
- * [Plano de Medições](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Plano-de-Medi%C3%A7%C3%B5es)
- * [Objetivos GQM](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/GQM-N%C3%ADvel-Conceitual-(Objetivos))
- * :bookmark_tabs: [Template Objetivos GQM](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Objetivos-GQM)
- * [Questões GQM](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/GQM-N%C3%ADvel-Operacional-(Quest%C3%B5es))
- * [Métricas GQM](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/GQM-N%C3%ADvel-Quantitativo-(M%C3%A9tricas))
- * [Abstraction Sheet](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Abstraction-Sheet)
-
 ## **:paperclip: Artefatos**
  * [:page_facing_up: Estrutura Organizacional e de Trabalho][Estrutura Organizacional e de Trabalho]
  * [:page_facing_up: Políticas de Garantia da Qualidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Pol%C3%ADticas-de-Garantia-da-Qualidade)
