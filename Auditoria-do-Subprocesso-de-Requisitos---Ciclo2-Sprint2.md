@@ -19,8 +19,6 @@ Gustavo Lopes de Brito
 
 * Houve reunião com o cliente para elicitar os requisitos?
 * Existe uma lista informal de requisitos, derivadas dos requisitos elicitados juntamente com o cliente?
-* Qual(is) técnica(s) foram utilizadas para entender as necessidades do cliente?
-* Existe um documento registrando os requisitos, derivado da análise dos requisitos?
 * Como foi documentado os requisitos do sistema?
 * Foi feita uma reunião com o cliente para validar os requisitos?
 * As respostas foram condizentes com o que foi definido no processo?
