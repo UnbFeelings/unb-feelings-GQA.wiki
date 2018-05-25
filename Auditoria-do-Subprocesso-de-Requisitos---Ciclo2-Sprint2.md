@@ -1,0 +1,38 @@
+## 1 Identificadores da Auditoria
+
+### 1.1 Auditor
+
+```
+Gustavo Lopes de Brito
+```
+
+### 1.2 Data da Auditoria
+24/05/2018
+
+### 1.3 Lista das técnicas utilizadas
+
+* [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
+
+## 2 Resultados da Auditoria
+
+### 2.1 Lista de Validações
+
+* Houve reunião com o cliente para elicitar os requisitos?
+* Existe uma lista informal de requisitos, derivadas dos requisitos elicitados juntamente com o cliente?
+* Qual(is) técnica(s) foram utilizadas para entender as necessidades do cliente?
+* Existe um documento registrando os requisitos, derivado da análise dos requisitos?
+* Como foi documentado os requisitos do sistema?
+* Foi feita uma reunião com o cliente para validar os requisitos?
+* As respostas foram condizentes com o que foi definido no processo?
+
+## 3. Técnicas
+
+### 3.1. Checklist
+
+| Artefato/Requisito/Técnica | O que verificar? | Conformidade | Não Conformidade | Observação | Evidência |
+| --- | --- | --- | --- | --- | --- |
+| Reunião com cliente | Requisitos, Atas de Reunião | ❌  |  |  | [Fotos do quadro da reunião](https://drive.google.com/drive/folders/1rM5C16fqk0GZhVcly-Jybytd3J8so-aY) |
+| Lista Informal de Requisitos | Esboços, protótipos, funcionalidades anotadas | ❌ |   |  | [Lista informal](https://drive.google.com/drive/folders/1rM5C16fqk0GZhVcly-Jybytd3J8so-aY) |
+| Validação de Requisitos com o Cliente | - | ❌  |  | - | Entrevistas |
+| Backlog | Wiki, Issues | ❌ |  | | [Backlog](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2), [Issues](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento---Sprint-02)  |
+     
