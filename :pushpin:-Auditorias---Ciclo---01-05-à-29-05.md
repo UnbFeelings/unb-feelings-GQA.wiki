@@ -14,6 +14,7 @@
 |[#114][#114]|17/05/2018 - 24/05/2018|[Victor Arnaud][victorhad]|[Plano de medição ciclo 02][Plano de medição]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-plano-de-medi%C3%A7%C3%A3o-3)|
 |[#80][#80]|12/05/2018 à 12/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas)|
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
+|[#105][#105]|17/05/2018 - 24/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento----Ciclo-2---Itera%C3%A7%C3%A3o-3)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
 |[#65][#65]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2)|
 |[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|O documento Relatório de desempenho depende, para sua elaboração, do documento de coleta de métricas, até o momento da presente auditoria a sprint ainda não havia chegado ao fim e portanto a coleta de métricas ainda não havia sido executada completamente. Dessa forma segue o documento de resultados, sujeito a alterações até o final do dia 15/05 [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
@@ -45,6 +46,7 @@
 [#81]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/81
 [#79]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/79
 [#67]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/67
+[#105]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/105
 [#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
 [#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
 
