@@ -48,12 +48,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>O artefato backlog da release é suficientemente completo para auxiliar no processo de desenvolvimento? 
   </td>
     <td>sim, al'em da validaç~ao com o cliente</td>
-  </tr>
-  <tr>
-    <td>Existe um planejamento de treinamentos para a próxima troca de equipes?</td>
-    <td>n~ao</td>
-  </tr>
-  
+  </tr>  
 </table>
 
 #### 2.2 Checklist
@@ -117,14 +112,6 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>[Planejamento Auditorias Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-Auditorias---Itera%C3%A7%C3%A3o-03-%2817.05.2018-at%C3%A9-24.05.2018%29)</td>
   </tr>
   <tr>
-    <td>Planejamento de treinamentos</td>
-    <td>O artefato de saída planejamento de treinamentos existe?</td>
-    <td></td>
-    <td>X</td>
-    <td>N~ao h'a evid^encias do planejamento</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Incremento de software</td>
     <td>Houve incremento de software?</td>
     <td>X</td>
@@ -151,4 +138,6 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
 </table>
 
 ## 3. Não conformidades
-A auditoria não gerou não conformidades.
+
+#### 2.1. Não conformidades
+ A auditoria n~ao gerou n~ao conformidades
