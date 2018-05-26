@@ -50,7 +50,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td></td>
   </tr>
   <tr>
-    <td>O planejamento de treinamentos existe?</td>
+    <td>Existe um planejamento de treinamentos para a próxima troca de equipes?</td>
     <td></td>
   </tr>
   
