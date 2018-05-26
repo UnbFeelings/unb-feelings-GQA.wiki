@@ -120,8 +120,8 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
     <td>Planejamento de treinamentos</td>
     <td>O artefato de saída planejamento de treinamentos existe?</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>X</td>
+    <td>N~ao h'a evid^encias do planejamento</td>
     <td></td>
   </tr>
   <tr>
@@ -135,7 +135,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Backlog do produto</td>
     <td>O artefato backlog do produto é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
@@ -143,7 +143,7 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
   <tr>
     <td>Backlog da release</td>
     <td>O artefato backlog da release é suficientemente completo para auxiliar nas atividades em que é insumo?</td>
-    <td></td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td></td>
