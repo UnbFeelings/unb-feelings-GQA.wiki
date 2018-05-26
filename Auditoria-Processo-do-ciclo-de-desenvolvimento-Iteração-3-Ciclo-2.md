@@ -140,4 +140,4 @@ Das questões acima, algumas foram selecionadas para compor a entrevista. Foram 
 ## 3. Não conformidades
 
 #### 2.1. Não conformidades
- A auditoria n~ao gerou n~ao conformidades
+ A auditoria não gerou não conformidades
