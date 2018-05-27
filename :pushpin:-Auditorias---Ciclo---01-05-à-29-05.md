@@ -17,7 +17,7 @@
 |[#105][#105]|17/05/2018 - 24/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento----Ciclo-2---Itera%C3%A7%C3%A3o-3)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
 |[#65][#65]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2)|
-|[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho][Relatório de Desempenho]|O documento Relatório de desempenho depende, para sua elaboração, do documento de coleta de métricas, até o momento da presente auditoria a sprint ainda não havia chegado ao fim e portanto a coleta de métricas ainda não havia sido executada completamente. Dessa forma segue o documento de resultados, sujeito a alterações até o final do dia 15/05 [Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
+|[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho sprint 1][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
 |[#79][#79]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2)|
 |[#67][#67]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-2)|
 |[#116][#116]|01/05/2018 - 29/05/2018|[Wesley Araujo][wparaujo]|[Backlog Refinado][Backlog Refinado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-3)|
@@ -25,6 +25,7 @@
 |[#124][#124]|22/05/2018 - 24/05/2018|[Guilherme Sant'Ana][GDSRS]|[Backlog Validado sprint 2][Backlog Validado]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Sprint-2-Ciclo-2)|
 |[#120][#120]|17/05/2018 à 21/05/2018|[Gabriela Gama][gag2502]|[Backlog ][Backlog]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-2)|
 |[#111][#111]|22/05/2018 à 24/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas ][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas-2)|
+|[#110][#110]|22/05/2018 - 26/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho sprint 2][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatório-de-Desempenho-Sprint-2-Ciclo-2)|
 
 [#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
 [#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
@@ -49,6 +50,7 @@
 [#105]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/105
 [#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
 [#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
+[#110]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/110
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
