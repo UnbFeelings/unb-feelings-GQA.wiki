@@ -65,5 +65,5 @@ Data da realização da auditoria: 26/05/18
 | **Autor** |Guilherme Sant'Ana |
 | **Tipo** | Controle da Qualidade |
 | **Complexidade** | Complexa |
-| **Recomendações** | Analisar as [métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/M%C3%A9tricas-Sprint-1) existentes coletadas pela equipe de processo, e elaborar o documento |
+| **Recomendações** | Analisar as [métricas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Métricas-Sprint-2) existentes coletadas pela equipe de processo, e elaborar o documento |
 | **Prazo** | 28/05/2018 |
