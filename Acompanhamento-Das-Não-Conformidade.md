@@ -188,4 +188,12 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
 
+|||
+|:-------------|:-------------|
+| **Título** | [Backlog da Sprint 2](https://github.com/UnbFeelings/unb-feelings-docs/issues/47)|
+| **Data do Relatório** | 28/05/18|
+| **Andamento** | Finalizada |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
+
 ## Qualidade
