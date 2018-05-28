@@ -7,7 +7,11 @@
  * [1.1 Desenvolvimento](#desenvolvimento)
  * [1.2 Processo](#processo)
  * [1.3 Qualidade](#qualidade)
-
+  
+[2. Iteração 2](#itera%C3%A7%C3%A3o-2)
+ * [2.1 Desenvolvimento](#desenvolvimento)
+ * [2.2 Processo](#processo-1)
+ * [2.3 Qualidade](#qualidade)
 
 
 -------
@@ -163,6 +167,10 @@ Também foi possível observar que todas as **NC's** estão em **aberto**, e nã
 
 Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere.
 
+
+## Desenvolvimento 
+
+
 ## Processo
 |||
 |:-------------|:-------------|
@@ -179,7 +187,5 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 | **Andamento** | Finalizada |
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
-
-## Desenvolvimento
 
 ## Qualidade
