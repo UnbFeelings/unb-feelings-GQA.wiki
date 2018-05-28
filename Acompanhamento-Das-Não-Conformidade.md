@@ -184,6 +184,7 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
 
+|||
 |:-------------|:-------------|
 | **Título** | [Plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/issues/42)|
 | **Data do Relatório** | 12/05/18|
