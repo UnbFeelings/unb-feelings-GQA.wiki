@@ -184,6 +184,13 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
 
+|:-------------|:-------------|
+| **Título** | [Plano de medição](https://github.com/UnbFeelings/unb-feelings-docs/issues/42)|
+| **Data do Relatório** | 12/05/18|
+| **Andamento** | Finalizada |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
+
 
 ## Qualidade
 
@@ -213,5 +220,13 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/0
 | **Responsáveis** | Processo |
 | **Observações** | ---- |
 
+
+|:-------------|:-------------|
+| **Título** | [Planejamento de Treinamentos](https://github.com/UnbFeelings/unb-feelings-docs/issues/48
+)|
+| **Data do Relatório** | 28/05/18|
+| **Andamento** | Pendente |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
 
 ## Qualidade
