@@ -13,6 +13,10 @@
  * [2.2 Processo](#processo-1)
  * [2.3 Qualidade](#qualidade)
 
+[3. Iteração 3](#itera%C3%A7%C3%A3o-3)  
+ * [2.1 Desenvolvimento](#desenvolvimento-2)
+ * [2.2 Processo](#processo-2)
+ * [2.3 Qualidade](#qualidade)
 
 -------
 # Iteração 1
@@ -170,6 +174,26 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 
 ## Desenvolvimento 
 
+
+## Processo
+|||
+|:-------------|:-------------|
+| **Título** | [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/issues/45)|
+| **Data do Relatório** | 23/05/18|
+| **Andamento** | Finalizada |
+| **Responsáveis** | Processo |
+| **Observações** | ---- |
+
+
+## Qualidade
+
+# Iteração 3
+
+Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere.
+
+
+## Desenvolvimento 
+
 |||
 |:-------------|:-------------|
 | **Título** | [Backlog da Sprint 2](https://github.com/UnbFeelings/unb-feelings-docs/issues/47)|
@@ -180,13 +204,6 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 
 
 ## Processo
-|||
-|:-------------|:-------------|
-| **Título** | [Relatório de Desempenho](https://github.com/UnbFeelings/unb-feelings-docs/issues/45)|
-| **Data do Relatório** | 23/05/18|
-| **Andamento** | Finalizada |
-| **Responsáveis** | Processo |
-| **Observações** | ---- |
 
 |||
 |:-------------|:-------------|
