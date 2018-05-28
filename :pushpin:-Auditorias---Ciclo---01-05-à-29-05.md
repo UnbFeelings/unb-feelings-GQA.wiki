@@ -27,7 +27,9 @@
 |[#111][#111]|22/05/2018 à 24/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas ][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas-2)|
 |[#110][#110]|22/05/2018 - 26/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho sprint 2][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatório-de-Desempenho-Sprint-2-Ciclo-2)|
 |[#125][#125]|28/05/2018 - 28/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2-Sprint2)|
+|[#112][#112]|28/05/2018 - 28/05/2018|[Felipe Osório][felipe72]|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2-Sprint2)|
 
+[#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
 [#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
 [#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
 [#115]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/115
