@@ -195,6 +195,11 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 
 ## Qualidade
 
+## Análise quantitativa das **não-conformidades**
+
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1213875789&format=image)
+
+
 # Iteração 3
 
 Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere.
@@ -230,3 +235,8 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/0
 | **Observações** | ---- |
 
 ## Qualidade
+
+
+## Análise quantitativa das **não-conformidades**
+
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1064852769&format=image)
