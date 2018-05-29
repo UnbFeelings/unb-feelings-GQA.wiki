@@ -193,13 +193,6 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 15/0
 | **Observações** | ---- |
 
 
-## Qualidade
-
-## Análise quantitativa das **não-conformidades**
-
-![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1213875789&format=image)
-
-
 # Iteração 3
 
 Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/05/2018, de forma que estão descritos o andamento e o time a qual a **NC** se refere.
@@ -239,4 +232,12 @@ Abaixo está descrita uma lista de não conformidades levantadas até o dia 24/0
 
 ## Análise quantitativa das **não-conformidades**
 
+Ao total foram encontradas 2 não-conformidades na segunda iteração e 3 não-conformidades na terceira interação.
+
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1908078074&format=image)
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=940904789&format=image)
+
+É possível observar que houve uma diminuição considerável de não-conformidades em relação à iteração 1, já que tanto a equipe de processo e a de desenvolvimento foram resolvendo as não-conformidades encontradas anteriormente.
+
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1064852769&format=image)
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vQRTH10ua7ipl34Gfvh3tqgC7ZN4w-5pt9OQnGCC4_KS68_5HwQ3PbIUWzl1ynoPZEXDfA91evJH4P2/pubchart?oid=1213875789&format=image)
