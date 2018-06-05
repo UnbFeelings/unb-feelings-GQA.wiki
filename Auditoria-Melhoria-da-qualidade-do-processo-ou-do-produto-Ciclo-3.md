@@ -4,7 +4,7 @@
 Henrique Lopes Dutra
 
 #### 1.2 Data da Auditoria
-01/06/2018
+25/05/2018
 
 #### 1.3 Técnicas.
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
