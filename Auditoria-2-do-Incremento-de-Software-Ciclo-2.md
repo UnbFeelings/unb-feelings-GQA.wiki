@@ -14,7 +14,7 @@ Mateus de Morais Amaro da Silva
 
 - [Checklist](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Template-Checklist)
 
-## 2. Resultados da Auditoriia
+## 2. Resultados da Auditoria
 
 ### 2.1 Checklist
 
