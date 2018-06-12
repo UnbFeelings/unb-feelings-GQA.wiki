@@ -15,6 +15,8 @@
 |[#80][#80]|12/05/2018 à 12/05/2018|[Gabriela Gama][gag2502]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Documenta%C3%A7%C3%A3o-da-an%C3%A1lise-das-M%C3%A9tricas)|
 |[#86][#86]|07/05/2018 - 12/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento---Ciclo-2)|
 |[#105][#105]|17/05/2018 - 24/05/2018|[Mariana de Souza Mendes][marimendes]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Desenvolvimento----Ciclo-2---Itera%C3%A7%C3%A3o-3)|
+|[#107][#107]|22/05/2018 - 24/05/2018|[Jeferson Alves][Jefersonalves]|[Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Processo-do-ciclo-de-desenvolvimento-Itera%C3%A7%C3%A3o-3-Ciclo-2)|
+|[#121][#121]|17/05/2018 - 21/05/2018|[Jeferson Alves][Jefersonalves]|[Planejamento de Treinamentos][Planejamento de Treinamentos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Planejamento-de-Treinamentos-Itera%C3%A7%C3%A3o-3-Ciclo-2)|
 |[#85][#85]|07/05/2018 - 12/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2)|
 |[#65][#65]|15/05/2018 - 15/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2)|
 |[#81][#81]|07/05/2018 - 15/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho sprint 1][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Relat%C3%B3rio-de-Desempenho-Ciclo-2)|
@@ -46,7 +48,8 @@
 |[#119](https://github.com/UnbFeelings/unb-feelings-GQA/issues/119)| [Henrique][henriquedutra] | [Backlog da Release][Backlog da Release]  | <p align="justify">Nessa iteração 3, acredito não ser necessário realizar essa auditoria, visto que os critérios de aceitação estão mais ligados para o início do Ciclo, onde vê o mapeamento dos épicos/features. Acredito que apenas a auditoria do Backlog Release Refinado seja suficiente. |
 |[#123](https://github.com/UnbFeelings/unb-feelings-GQA/issues/123)| [Halê][halevalente] | [Backlog Refinado][Backlog Refinado] | <p align="justify">O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
 
-
+[#107]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/107
+[#121]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/121
 [#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
 [#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
 [#124]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/124
@@ -78,6 +81,7 @@
 [#106]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/106
 [#122]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/122
 
+[Jefersonalves]:https://github.com/Jefersonalves
 [halevalente]:https://github.com/halevalente
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
@@ -90,6 +94,9 @@
 [GDSRS]:https://github.com/GDSRS
 [wparaujo]:https://github.com/wparaujo
 [henriquedutra]:https://github.com/henriquedutra
+
+[Processo do ciclo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#processo-do-ciclo-de-desenvolvimento
+[Planejamento de Treinamentos]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#planejamento-de-treinamentos
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
