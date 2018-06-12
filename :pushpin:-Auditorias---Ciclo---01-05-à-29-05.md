@@ -41,10 +41,10 @@
 
 | ID da Issue | Auditor | Objeto de Auditoria | Justificativa |
 |:------------------------:|:-------------------------:|:-----------------:|:-------------------------------------------------:|
-|[#109](https://github.com/UnbFeelings/unb-feelings-GQA/issues/109)| [Halê][halevalente] | [Relatório Final][Relatório Final] | O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
-|[#113](https://github.com/UnbFeelings/unb-feelings-GQA/issues/113)| [Wesley][wparaujo] | [Plano de medição Refinado][Plano de medição Refinado] | O plano de medição guia as métricas para serem coletadas. Aparentemente esse objeto de auditoria não se faz mais necessário e está sendo confundido com o próprio plano de medição.|
-|[#119](https://github.com/UnbFeelings/unb-feelings-GQA/issues/119)| [Henrique][henriquedutra] | [Backlog da Release][Backlog da Release]  | Nessa iteração 3, acredito não ser necessário realizar essa auditoria, visto que os critérios de aceitação estão mais ligados para o início do Ciclo, onde vê o mapeamento dos épicos/features. Acredito que apenas a auditoria do Backlog Release Refinado seja suficiente. |
-|[#123](https://github.com/UnbFeelings/unb-feelings-GQA/issues/123)| [Halê][halevalente] | [Backlog Refinado][Backlog Refinado] | O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
+|[#109](https://github.com/UnbFeelings/unb-feelings-GQA/issues/109)| [Halê][halevalente] | [Relatório Final][Relatório Final] | <p align="justify">O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
+|[#113](https://github.com/UnbFeelings/unb-feelings-GQA/issues/113)| [Wesley][wparaujo] | [Plano de medição Refinado][Plano de medição Refinado] | <p align="justify">O plano de medição guia as métricas para serem coletadas. Aparentemente esse objeto de auditoria não se faz mais necessário e está sendo confundido com o próprio plano de medição.|
+|[#119](https://github.com/UnbFeelings/unb-feelings-GQA/issues/119)| [Henrique][henriquedutra] | [Backlog da Release][Backlog da Release]  | <p align="justify">Nessa iteração 3, acredito não ser necessário realizar essa auditoria, visto que os critérios de aceitação estão mais ligados para o início do Ciclo, onde vê o mapeamento dos épicos/features. Acredito que apenas a auditoria do Backlog Release Refinado seja suficiente. |
+|[#123](https://github.com/UnbFeelings/unb-feelings-GQA/issues/123)| [Halê][halevalente] | [Backlog Refinado][Backlog Refinado] | <p align="justify">O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
 
 
 [#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
