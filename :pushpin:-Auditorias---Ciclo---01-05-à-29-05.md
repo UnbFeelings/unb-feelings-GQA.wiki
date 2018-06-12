@@ -28,6 +28,9 @@
 |[#110][#110]|22/05/2018 - 26/05/2018|[Guilherme Sant'Ana][GDSRS]|[Relatório de Desempenho sprint 2][Relatório de Desempenho]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatório-de-Desempenho-Sprint-2-Ciclo-2)|
 |[#125][#125]|28/05/2018 - 28/05/2018|[Felipe Osório][felipe72]|[Requisitos][Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-dos-Requisitos---Ciclo2-Sprint2)|
 |[#112][#112]|28/05/2018 - 28/05/2018|[Felipe Osório][felipe72]|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2-Sprint2)|
+|[#106][#106]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de requisitos da Sprint 2][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2-Sprint2)|
+|[#122][#122]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Backlog da Sprint][Backlog da Sprint]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-2)|
+
 
 [#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
 [#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
@@ -55,6 +58,8 @@
 [#120]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/120
 [#111]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/111
 [#110]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/110
+[#106]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/106
+[#122]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/122
 
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
@@ -72,8 +77,9 @@
 [Plano de medição]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o
 [Backlog]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 
-
 [Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#plano-de-medi%C3%A7%C3%A3o-refinado
+
+[Backlog da Sprint]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-sprint
 
 [Incremento de Software]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#incremento-de-software
 
