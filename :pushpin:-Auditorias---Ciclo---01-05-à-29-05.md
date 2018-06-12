@@ -33,6 +33,19 @@
 |[#106][#106]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de requisitos da Sprint 2][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2-Sprint2)|
 |[#122][#122]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Backlog da Sprint][Backlog da Sprint]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-2)|
 
+## 2. Auditorias não realizadas
+
+<p align="justify">Abaixo estão descritas todas as auditorias dessa iteração que não foram executadas e suas justificativas feitas pelos próprios auditores, sobre o motivo da não realização das mesmas.
+
+### 2.1 Justificativas
+
+| ID da Issue | Auditor | Objeto de Auditoria | Justificativa |
+|:------------------------:|:-------------------------:|:-----------------:|:-------------------------------------------------:|
+|[#109](https://github.com/UnbFeelings/unb-feelings-GQA/issues/109)| [Halê][halevalente] | [Relatório Final][Relatório Final] | O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
+|[#113](https://github.com/UnbFeelings/unb-feelings-GQA/issues/113)| [Wesley][wparaujo] | [Plano de medição Refinado][Plano de medição Refinado] | O plano de medição guia as métricas para serem coletadas. Aparentemente esse objeto de auditoria não se faz mais necessário e está sendo confundido com o próprio plano de medição.|
+|[#119](https://github.com/UnbFeelings/unb-feelings-GQA/issues/119)| [Henrique][henriquedutra] | [Backlog da Release][Backlog da Release]  | Nessa iteração 3, acredito não ser necessário realizar essa auditoria, visto que os critérios de aceitação estão mais ligados para o início do Ciclo, onde vê o mapeamento dos épicos/features. Acredito que apenas a auditoria do Backlog Release Refinado seja suficiente. |
+|[#123](https://github.com/UnbFeelings/unb-feelings-GQA/issues/123)| [Halê][halevalente] | [Backlog Refinado][Backlog Refinado] | O auditor estava ausente durante a maior parte do período da iteração, devido ao tratamento necessário de sua saúde. |
+
 
 [#112]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/112
 [#125]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/125
@@ -65,6 +78,7 @@
 [#106]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/106
 [#122]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/122
 
+[halevalente]:https://github.com/halevalente
 [marimendes]:https://github.com/marimendes
 [victorhad]:https://github.com/VictorArnaud
 [peddrro]:https://github.com/peddrro
@@ -75,6 +89,7 @@
 [felipe72]:https://github.com/felipe72
 [GDSRS]:https://github.com/GDSRS
 [wparaujo]:https://github.com/wparaujo
+[henriquedutra]:https://github.com/henriquedutra
 
 [Backlog da Release 2]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-2
 [Backlog da Release 2 Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release-refinado
@@ -115,3 +130,5 @@
 [Métricas de código]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-de-c%C3%B3digo
 
 [Backlog Refinado]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-refinado
+
+[Backlog da Release]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#backlog-da-release
