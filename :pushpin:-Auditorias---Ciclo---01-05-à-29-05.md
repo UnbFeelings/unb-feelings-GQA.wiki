@@ -34,7 +34,7 @@
 |[#112][#112]|28/05/2018 - 28/05/2018|[Felipe Osório][felipe72]|[Métricas de código][Métricas de código]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Métricas-de-Código---Ciclo2-Sprint2)|
 |[#106][#106]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Subprocesso de requisitos da Sprint 2][Subprocesso de Requisitos]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Subprocesso-de-Requisitos---Ciclo2-Sprint2)|
 |[#122][#122]|21/05/2018 - 21/05/2018|[Gustavo Lopes][lopes05]|[Backlog da Sprint][Backlog da Sprint]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-2-Ciclo-2)|
-
+||29/05/2018 - 31/05/2018|[Renata Francelino][Renatafsouza]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-da-Retrospectiva-Ciclo-2-Itera%C3%A7%C3%A3o-3)|
 ## 2. Auditorias não realizadas
 
 <p align="justify">Abaixo estão descritas todas as auditorias dessa iteração que não foram executadas e suas justificativas feitas pelos próprios auditores, sobre o motivo da não realização das mesmas.
