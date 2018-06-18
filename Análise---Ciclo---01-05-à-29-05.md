@@ -71,12 +71,6 @@ Os auditores, planejamento e resultados se encontram [aqui](https://github.com/U
 
 O acompanhamento das não conformidades da iteração 2 e 3: [iteração 2](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-2) e [Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-3)
 
-### 1.6 Não conformidades não solucionadas
-
-O prazo para a resolução das não conformidades (NC) do ciclo passado era para o dia 19/04/2018, entretanto as não conformidades da equipe de desenvolvimento e da equipe de processo não foram solucionadas, e a não resolução dessas conformidades resulta em uma série de problemas.
-
-As não conformidades desse novo ciclo ainda não possuem prazo e só serão decididas na próxima auditoria.
-
 ### 1.7 Anexos
 
 Anexos considerados importantes.
