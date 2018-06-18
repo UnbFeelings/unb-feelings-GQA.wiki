@@ -29,21 +29,21 @@
 
 ### 1.2 Objetos Auditados
 
-|Código Objeto|Objeto|Atividade relacionada a este objeto no processo|
-|:--:|:--:|:--:|
+|Issue|Objeto|
+|:--:|:--:|
 |[#66][#66]|[Backlog Validado][Backlog Validado]|
 |[#71][#71]|[Backlog da Release 2][Backlog da Release 2]|
 |[#72][#72]|[Teste de Software][Teste de Software]|
 |[#73][#73]|[Incremento de Software][Incremento de Software]|
 |[#74][#74]|[Backlog da Release 2 Refinado][Backlog da Release 2 Refinado]|
 |[#87][#87]|[Medição e Análise][Medição e Análise]|
-|[#75][#75]||[Relatório de Retrospectiva][Relatório de Retrospectiva]|
+|[#75][#75]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|
 |[#80][#80]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|
 |[#86][#86]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|
 |[#105][#105]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|
 |[#107][#107]|[Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento]|
 |[#121][#121]|[Planejamento de Treinamentos][Planejamento de Treinamentos]|
-|[#85][#85]||[Subprocesso de Requisitos][Subprocesso de Requisitos]|
+|[#85][#85]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|
 |[#65][#65]|[Requisitos][Requisitos]|
 |[#81][#81]|[Relatório de Desempenho sprint 1][Relatório de Desempenho]|
 |[#79][#79]|[Métricas de código][Métricas de código]|
