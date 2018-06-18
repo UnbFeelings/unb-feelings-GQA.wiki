@@ -68,22 +68,8 @@ Basicamente todos os objetos auditados foram utilizados as técnicas: **Entrevis
 Os auditores, planejamento e resultados se encontram [aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/%3Apushpin%3A-Auditorias---Ciclo---01-05-%C3%A0-29-05)
 
 ### 1.5 Resumo das Não Conformidades
-<table>
-  <tr>
-    <th>Issue da Auditoria</th>
-    <th>Não Conformidade</th>
-    <th>Complexidade</th>
-    <th>Responsável</th>
-    <th>Proposta de Solução</th>
-  </tr>
-  <tr>
-    <th></th>
-    <td></td>
-    <td></td>
-    <td</td>
-    <td></td>
-  </tr>
-</table>
+
+O acompanhamento das não conformidades da iteração 2 e 3: [iteração 2](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-2) e [Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-3)
 
 ### 1.6 Não conformidades não solucionadas
 
