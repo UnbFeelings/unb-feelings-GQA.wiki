@@ -64,9 +64,8 @@
 Basicamente todos os objetos auditados foram utilizados as técnicas: **Entrevista** e **Checklist**
 
 ### 1.4 Auditores
-| Auditor | Objeto de Auditoria | Resultado Auditoria |
-|:-----------------:|:-----------------:|:-------------:|
-||||
+
+Os auditores, planejamento e resultados se encontram [aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/%3Apushpin%3A-Auditorias---Ciclo---01-05-%C3%A0-29-05)
 
 ### 1.5 Resumo das Não Conformidades
 <table>
