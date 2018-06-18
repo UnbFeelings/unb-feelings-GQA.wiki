@@ -61,7 +61,7 @@
 
 ### 1.3 Técnicas Utilizadas
 
-Basicamente todos os objetos auditados foram utilizados as técnicas: [Entrevista][Entrevista] e [Checklist][Checklist]
+Basicamente todos os objetos auditados foram utilizados as técnicas: **Entrevista** e **Checklist**
 
 ### 1.4 Auditores
 | Auditor | Objeto de Auditoria | Resultado Auditoria |
