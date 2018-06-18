@@ -40,7 +40,6 @@
 |[#75][#75]|[Relatório de Retrospectiva][Relatório de Retrospectiva]|
 |[#80][#80]|[Documentação da análise das Métricas][Documentação da análise das Métricas]|
 |[#86][#86]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|
-|[#105][#105]|[Subprocesso de Desenvolvimento][Subprocesso de Desenvolvimento]|
 |[#107][#107]|[Processo do ciclo de desenvolvimento][Processo do ciclo de desenvolvimento]|
 |[#121][#121]|[Planejamento de Treinamentos][Planejamento de Treinamentos]|
 |[#85][#85]|[Subprocesso de Requisitos][Subprocesso de Requisitos]|
@@ -62,9 +61,7 @@
 
 ### 1.3 Técnicas Utilizadas
 
-|  Issue  |         Objeto          |   Técnica Utilizada    |       Template        |
-|:-------------------------:|:-----------------------:|:---------------------------:|:-----------------------:|
-|||||
+Basicamente todos os objetos auditados foram utilizados as técnicas: [Entrevista][Entrevista] e [Checklist][Checklist]
 
 ### 1.4 Auditores
 | Auditor | Objeto de Auditoria | Resultado Auditoria |
