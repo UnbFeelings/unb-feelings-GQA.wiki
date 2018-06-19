@@ -1,6 +1,6 @@
 ### 1. Processo de Fluxo de Trabalho
 
-**IMPORTANTE:** este processo é executado uma única vez pela equipe inicial de GQA. Este fato é justificado para garantir que as novas equipes não retirem os padrões estabelecidos afim de amenizar a rigidez e coerência de auditorias.
+**IMPORTANTE:** este processo é executado uma única vez pela equipe inicial de GQA. Este fato é justificado para garantir que as novas equipes não retirem os padrões estabelecidos a fim de amenizar a rigidez e coerência de auditorias.
 
 <img src="https://raw.githubusercontent.com/wiki/UnbFeelings/unb-feelings-GQA/Imagens/Processo-de-Prepara%C3%A7%C3%A3o-para-GQA.png">
 
