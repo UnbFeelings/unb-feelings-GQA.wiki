@@ -35,6 +35,7 @@
 
  * ✎ [[Planejamento Auditorias - Iteração 02 (08.05.2018 até 15.05.2018)]]
  * ✎ [[Planejamento Auditorias - Iteração 03 (17.05.2018 até 24.05.2018)]]
+ * ✎ [Planejamento Auditoria - ciclo 03 - Sprint 01 (20.06.2018 até 27.06.2018)](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Planejamento-de-Auditoria-do-cliclo-3)
 
 ## **:bar_chart: Análise de Resultados**
  * [:triangular_ruler: Análise - Ciclo - 13/04 à 24/04][Analise]
