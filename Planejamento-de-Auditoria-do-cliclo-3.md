@@ -20,6 +20,6 @@
 | |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório de melhorias|
 | |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório dos feedbacks|
 | |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Processo do ciclo de desenvolvimento|
-| |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Subprocesso Requisitos|
-| |04/07/2018 à 05/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Subprocesso Desenvolvimento|
+|[#138](https://github.com/UnbFeelings/unb-feelings-GQA/issues/138) |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Subprocesso Requisitos|
+|[#134](https://github.com/UnbFeelings/unb-feelings-GQA/issues/134)|04/07/2018 à 05/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Subprocesso Desenvolvimento|
 | |04/07/2018 à 05/07/2018|[@marceloabk](https://github.com/marceloabk)|Medição e Análise|
