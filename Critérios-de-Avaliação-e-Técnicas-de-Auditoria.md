@@ -96,19 +96,14 @@
 * As histórias de usuário devem estar pontuadas.
 * As histórias de usuário devem ser referentes a features levantadas.
 * As histórias de usuário devem ser alocadas aos integrantes do time.
-
-###### Técnicas de Auditoria
-* Checklist 
-* Entrevista
-
-#### Testes de Software
-###### Critérios de Avaliação
 * Devem existir testes.
 * A cobertura de testes deve estar de acordo com o que foi definido pelo plano de medição.
 * Os testes devem ser feitos em paralelo com o desenvolvimeto das funcionalidades.
 * Deve existir, nos repositórios de desenvolvimeto, uma indicação da % de cobertura de testes .
+
 ###### Técnicas de Auditoria
 * Checklist 
+* Entrevista
 
 #### Incremento de software
 ###### Critérios de Avaliação
@@ -154,6 +149,9 @@
 - O plano de medição deve conter o planejamento das coletas
 ###### Técnicas de Auditoria
 * Checklist
+
+
+#### TO DO
 
 - [Objetivos de medição][objetivos-de-medicao]
 - [Abstraction Sheets][abstraction-sheets]
