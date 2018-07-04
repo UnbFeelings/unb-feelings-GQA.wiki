@@ -150,6 +150,30 @@
 ###### Técnicas de Auditoria
 * Checklist
 
+#### Relatório de Feedbacks
+###### Critérios de Avaliação
+* Os dados de processo, equipe e produto devem ter sido coletados.
+* As métricas coletadas devem possuir indicadores para análise.
+* Os envolvidos na medição devem possuir total entendimento do que será medido.
+* O relatório de feedbacks deve conter a descrição de cada cada ponto de análise deve ser discutida entre os envolvidos.
+* A análise deve contemplar todos os pontos medidos.
+* O relatório de feedbacks os pontos positivos identificados e registrados.
+* O relatório de feedbacks os pontos negativos identificados e registrados.
+* A medição está completa?
+###### Técnicas de Auditoria
+* Checklist 
+
+#### Relatório de melhorias
+###### Critérios de Avaliação
+* A análise e interpretação dos dados já devem ter sido registradas.
+* Levantamento dos pontos de melhoria junto a equipe de medição.
+* O relatório de melhorias deve conter a descrição de cada ponto de melhoria.
+* O relatório de melhorias deve conter um planejamento prévio de como serão tomadas as ações necessárias para correção.
+* O relatório de melhorias deve conter uma descrição de como será corrigido.
+* O relatório de melhorias deve conter um planejamento para prevenir erros futuros com base nos problemas encontrados anteriormente.
+* Existe alguma melhoria a ser implementada?
+###### Técnicas de Auditoria
+* Checklist 
 
 #### TO DO
 
