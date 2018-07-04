@@ -66,7 +66,7 @@ Analisando o [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-do
     <td>X</td>
     <td></td>
     <td></td>
-    <td>A análise se encontra no Documento do [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM), que está anexado próprio Plano de Medição</td>
+    <td>A análise se encontra no Documento do <a href= https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM>GQM</a>, que está anexado próprio Plano de Medição</td>
   </tr>
   <tr>
     <td>O plano de medição contêm o planejamento das coletas?</td>
@@ -74,7 +74,7 @@ Analisando o [Plano de Medição](https://github.com/UnbFeelings/unb-feelings-do
     <td>X</td>
     <td></td>
     <td></td>
-    <td>Sim, existe um tópico no Plano de Medição dedicado ao [Planejamento das Coletas](https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o#4-planejamento-das-coletas)</td>
+    <td>Sim, existe um tópico no Plano de Medição dedicado ao <a href=https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Medi%C3%A7%C3%A3o#4-planejamento-das-coletas>Planejamento das Coletas</a></td>
   </tr>
 </table>
 
