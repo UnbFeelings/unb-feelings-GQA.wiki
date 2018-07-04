@@ -27,7 +27,7 @@
 ## 2. Medição e Análise
 
 - [Plano de medição][plano-de-medicao]
-- [Objetivos de medição][objetivos-de-Medição]
+- [Objetivos de medição][objetivos-de-medicao]
 - [Abstraction Sheets][abstraction-sheets]
 - [Métricas definidas][metricas-definidas]
 - [Rastreabilidade][definir-rastreabilidade]
