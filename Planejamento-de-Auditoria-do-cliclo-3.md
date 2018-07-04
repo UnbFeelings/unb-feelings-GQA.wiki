@@ -4,7 +4,7 @@
 | |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|
 | |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|
 | [#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|
-| |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|
+| [#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|
 | |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|
