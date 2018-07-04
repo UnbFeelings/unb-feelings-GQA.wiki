@@ -155,75 +155,14 @@
 ###### Técnicas de Auditoria
 * Checklist
 
-#### Plano de medição Refinado
-###### Critérios de Avaliação
-- O plano de medição refinado deve existir
-- O plano de medição refinado deve conter as métricas que serão utilizadas
-- O plano de medição refinado deve conter as técnicas utilizadas para cada métrica
-- O plano de medição refinado deve conter os indicadores referentes às métricas.
-###### Técnicas de Auditoria
-* Checklist
-
-#### Métricas de Processo
-###### Critérios de Avaliação
-- Devem ser selecionado as métricas que serão coletadas
-- Deve ser definido as técnicas de coleta para cada métrica
-- A coleta de métricas deve ser feita
-- O documento de métricas de processo deve existir
-###### Técnicas de Auditoria
-* Checklist
-
-#### Métricas de Código
-###### Critérios de Avaliação
-* As métricas devem ser coletadas na periocidade previamente planejada.
-* Todas as métricas previstas devem ser coletadas
-   * Porcentagem de código testado
-   * Complexidade Ciclomática
-   * Segue folha de estilo
-   * Duplicação de código
-   * % de endpoints testados
-   * Nº Linhas comentadas por linhas de código
-* Essa coleta deve ser realizada pela equipe de processo
-###### Técnicas de Auditoria
-* Checklist
-* Entrevista
-
-#### Documentação da análise das Métricas
-###### Critérios de Avaliação
-* A documentação da análise das métricas deve ser realizada após a coleta das métricas.
-* Esse plano deve ser realizada pela equipe de processo
-* Esse plano deve ser realizado no período planejado.
-* As métricas com valor satisfatório devem ser apresentadas.
-* As métricas com valor insatisfatório devem ser apresentadas.
-###### Técnicas de Auditoria
-* Checklist
-
-#### Relatório de Desempenho
-###### Critérios de Avaliação
-*  Um relatório especificando quais foram as métricas que apresentaram valor satisfatório, assim como aquelas que ficaram abaixo do valor esperado devem ser especificadas.
-* Esse relatório deve ser realizada pela equipe de processo.
-* Esse relatório deve ser realizado no período planejado.
-* Este relatório deve ser utilizado como insumo para melhoria da qualidade do processo ou do produto.
-###### Técnicas de Auditoria
-* Checklist
-
-#### Relatório Final
-###### Critérios de Avaliação
-- O relatório deve existir
-- O relatório deve apresentar o resultado das métricas coletadas
-- O relatório deve apresentar a evolução histórica das métricas
-- As métricas devem estar relacionadas com os indicadores definidos
-###### Técnicas de Auditoria
-* Checklist
-* Entrevista
-
-#### Melhoria da qualidade do processo ou do produto
-###### Critérios de Avaliação
-- A melhoria da qualidade do processo ou do produto deve existir
-- Devem estar definidas as ações para melhoria dos pontos críticos encontrados
-- Devem estar estabelecidos os objetivos ou novos índices a serem alcançados após a aplicação das medidas definidas
-###### Técnicas de Auditoria
-* Entrevista
+- [Objetivos de medição][objetivos-de-medicao]
+- [Abstraction Sheets][abstraction-sheets]
+- [Métricas definidas][metricas-definidas]
+- [Rastreabilidade][definir-rastreabilidade]
+- [Template de coleta][template-de-coleta]
+- [Dados coletados][dados-coletados]
+- [Relatório de _Feedbacks_][relatorio-de-feedbacks]
+- [Relatório de Melhorias][relatorio-de-melhorias]
 
 # 3. Processo
 
@@ -280,6 +219,14 @@
 
 
 
+[objetivos-de-medicao]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#315-estabelecer-objetivos-de-medi%C3%A7%C3%A3o
+[abstraction-sheets]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-especificar-quest%C3%B5es
+[metricas-definidas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#317-identificar-m%C3%A9tricas
+[definir-rastreabilidade]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#319-definir-rastreabilidade
+[template-de-coleta]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3110-criar-template-de-coleta
+[dados-coletados]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3111-coleta-de-dados
+[relatorio-de-feedbacks]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3112-an%C3%A1lise-de-dados
+[relatorio-de-melhorias]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3114-identificar-melhorias
 
 [#19]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/19
 [#24]:https://github.com/UnbFeelings/unb-feelings-GQA/issues/24
