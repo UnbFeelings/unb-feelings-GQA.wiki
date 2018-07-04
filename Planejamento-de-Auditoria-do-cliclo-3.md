@@ -12,7 +12,7 @@
 | |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|
 | |02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|
 | |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|
-| |02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|
+| [#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|
 | |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Objetivo de Medição|
 | |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Dados coletados|
 | |02/07/2018 à 03/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Template de Coleta|
