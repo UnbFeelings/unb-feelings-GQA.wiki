@@ -13,9 +13,10 @@ Gustavo Moreira
 
 ## 2 Resultados da Auditoria
 
-<p align="justify">Usando apenas a técnica de checklist é possível observar  </p>
+<p align="justify">Usando apenas a técnica de checklist é possível observar que não houve o versionamento do backlog, pelo fato de que não houve a necessidade de atualizá-lo.</p>
 
-<p align="justify">Usando a técnica de entrevista  com o  membro da equipe de desenvolvimento, Pedro Ivo Andrade, .</p>
+<p align="justify">Usando a técnica de entrevista  com o  membro da equipe de desenvolvimento, Pedro Ivo Andrade, 
+ foi explicado todos os critérios de avaliação desta auditoria.</p>
 
 ## 3 Técnicas
 
