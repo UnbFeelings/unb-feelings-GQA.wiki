@@ -2,9 +2,11 @@
 
 ### 1.1 Auditor
 
-Marco Kuroiva
-Marcelo Cristiano
-Ulysses Lara
+* Marco Kuroiva
+
+* Marcelo Cristiano
+
+* Ulysses Lara
 
 ### 1.2 Data da Auditoria
 04/07/2018
