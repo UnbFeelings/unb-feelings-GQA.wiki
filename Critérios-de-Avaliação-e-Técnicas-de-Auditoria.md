@@ -177,7 +177,18 @@
 * O relatório de melhorias deve conter um planejamento para prevenir erros futuros com base nos problemas encontrados anteriormente.
 * Existe alguma melhoria a ser implementada?
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
+
+#### Métricas Definidas
+###### Critérios de Avaliação
+- As métricas que serão de coletadas devem estar definidas e documentadas
+- As métricas devem ser definidas utilizando o GQM
+- As métricas devem estar acompanhadas do Procedimento de coleta
+- As métricas devem estar acompanhadas da Análise
+- As métricas devem acompanhar uma sugestão de Providência para o caso de um resultado não satisfatório
+
+###### Técnicas de Auditoria
+* Checklist
 
 #### TO DO
 
