@@ -68,9 +68,9 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 
 |Pergunta| Resposta |
 |:---:|:---:|
-| Teve reunião de planejamento de Backlog?| |
-| O backlog foi validado com o cliente?| |
-| O backlog foi documentado? | |
-| Foram feitos os épicos?| |
-| Foram feitos as features?|  |
-| Foram feitas as histórias de usuários?||
+| Teve reunião de planejamento de Backlog?| Sim |
+| O backlog foi validado com o cliente?| Sim |
+| O backlog foi documentado? | Sim |
+| Foram feitos os épicos?| Sim |
+| Foram feitos as features?| Sim |
+| Foram feitas as histórias de usuários?| Sim |
