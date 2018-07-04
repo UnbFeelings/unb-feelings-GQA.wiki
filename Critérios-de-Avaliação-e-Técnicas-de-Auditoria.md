@@ -194,7 +194,6 @@
 
 - [Objetivos de medição][objetivos-de-medicao]
 - [Abstraction Sheets][abstraction-sheets]
-- [Métricas definidas][metricas-definidas]
 - [Rastreabilidade][definir-rastreabilidade]
 - [Template de coleta][template-de-coleta]
 - [Dados coletados][dados-coletados]
