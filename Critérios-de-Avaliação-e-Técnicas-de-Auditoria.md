@@ -139,6 +139,8 @@
 
 ## 2. Medição e Análise
 
+### 2.1. Definição
+
 #### Plano de medição
 ###### Critérios de Avaliação
 - O plano de medição deve existir
@@ -149,6 +151,8 @@
 - O plano de medição deve conter o planejamento das coletas
 ###### Técnicas de Auditoria
 * Checklist
+
+### 2.2. Interpretação
 
 #### Relatório de Feedbacks
 ###### Critérios de Avaliação
