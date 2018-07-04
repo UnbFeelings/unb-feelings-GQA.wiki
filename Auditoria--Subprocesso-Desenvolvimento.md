@@ -36,7 +36,6 @@ Entrevistados:
 | O código gerado durante a etapa de desenvolvimento foi testado?| Tentou-se, sem sucesso|
 |A retrospectiva da Sprint foi realizada com os membros da equipe?| sim |
 
-Deu para perceber uma melhora significativa entre o ciclo 2 e o ciclo 1 visto que o ciclo 2 há uma melhor comunicação e menos conformidades
 
 ## 4 Não conformidades
 
