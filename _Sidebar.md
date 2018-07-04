@@ -32,6 +32,7 @@
 ## **:calendar: Planejamento e Resultado das Auditorias**
  * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
  * [[ :pushpin: Auditorias - Ciclo - 01/05 à 29/05]]
+ * [[ :pushpin: Auditorias - Ciclo - 20/06 à 05/07]]
 
  * ✎ [[Planejamento Auditorias - Iteração 02 (08.05.2018 até 15.05.2018)]]
  * ✎ [[Planejamento Auditorias - Iteração 03 (17.05.2018 até 24.05.2018)]]
