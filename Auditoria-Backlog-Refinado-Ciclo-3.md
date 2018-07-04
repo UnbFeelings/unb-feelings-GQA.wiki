@@ -67,7 +67,7 @@ Entrevistado: Pedro Ivo Andrade
 
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
-|Houve a necessidade da realização do refinamento de requisitos?|X| |
+|Houve a necessidade da realização do refinamento de requisitos?| | X |
 |Existe versionamento do backlog?| | X |
 |Foram levantados os requisitos?|X| |
 |Foi o cliente que expôs os requisitos?| X | |
