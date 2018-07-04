@@ -1,0 +1,25 @@
+
+| ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
+|:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
+| |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|
+| |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|
+| |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|
+| |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|
+| |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|
+| |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|
+| |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|
+| |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|
+| |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|
+| |02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|
+| |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|
+| |02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|
+| |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Objetivo de Medição|
+| |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Dados coletados|
+| |02/07/2018 à 03/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Template de Coleta|
+| |04/07/2018 à 05/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Rastreabilidade|
+| |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório de melhorias|
+| |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório dos feedbacks|
+| |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Processo do ciclo de desenvolvimento|
+| |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Subprocesso Requisitos|
+| |04/07/2018 à 05/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Subprocesso Desenvolvimento|
+| |04/07/2018 à 05/07/2018|[@marceloabk](https://github.com/marceloabk)|Medição e Análise|
