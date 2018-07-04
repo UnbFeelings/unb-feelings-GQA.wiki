@@ -35,27 +35,27 @@ Gustavo Moreira
     <td rowspan="4">Backlog Validado</td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Não houve a necessidade do refinamento dos requisitos</td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">Backlog da Release 3</a></td>
   </tr>
   <tr>
     <td>Existe versionamento do backlog?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
+    <td>Não foi evidenciado a existência do versionamento do backlog</td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">Backlog da Release 3</a></td>
   </tr>
   <tr>
     <td>Foram levantados os requisitos?</td>
-    <td>x</td>
+    <td>X</td>
     <td></td>
     <td></td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">Backlog da Release 3</a></td>
   </tr>
   <tr>
     <td>Foi o cliente que expôs os requisitos?</td>
-    <td></td>
     <td>X</td>
+    <td></td>
     <td></td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">Backlog da Release 3</a></td>
   </tr>
@@ -68,6 +68,6 @@ Entrevistado: Pedro Ivo Andrade
 |Pergunta| Sim |Não |
 |:---:|:---:|:---:|
 |Houve a necessidade da realização do refinamento de requisitos?|X| |
-|Existe versionamento do backlog?|X| |
+|Existe versionamento do backlog?| | X |
 |Foram levantados os requisitos?|X| |
 |Foi o cliente que expôs os requisitos?| X | |
