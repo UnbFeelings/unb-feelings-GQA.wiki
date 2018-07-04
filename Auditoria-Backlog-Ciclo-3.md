@@ -23,45 +23,42 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
     <th>O que Verificar?</th>
     <th>Conformidade</th>
     <th>Não Conformidade</th>
-    <th>Observação</th>
     <th>Evidências</th>
   </tr>
 <tr>
     <td>O backlog está documentado?</td>
-    <td>Backlog</td>
+    <td>Backlog da Release 3</td>
+    <td>x</td>
     <td></td>
-    <td>X</td>
-    <td>O backlog foi documentado por meio de <i>issues</i>.</td>
-    <td>Não está documentado na wiki</td>
+    <td>O Backlog da Release 3 está documentado <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">aqui</a>.</td>
   </tr>
   <tr>
     <td>Os requisitos estão documentados?</td>
-    <td rowspan="3"> Requisitos</td>
+    <td> Requisitos</td>
     <td>X</td>
-    <td></td>
     <td></td>
     <td>A descrição dos requisitos podem ser encontradas <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Plano-de-Ensino">aqui</a>.</td>
   </tr>
  <tr>
     <td>Os épicos foram definidos?</td>
-    <td></td>
+    <td>Backlog da Release 3</td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+    <td>Os épicos foram documentados no Backlog da Release 3 e podem ser encontrados <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">aqui</a>.</td>
   </tr>
  <tr>
     <td>As features foram definidas?</td>
-    <td></td>
+    <td>Backlog da Release 3</td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+    <td>As features foram documentadas e podem ser encontradas <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">aqui</a>.</td>
   </tr>
   <tr>
     <td>As histórias de usuário foram definidas?</td>
-    <td></td>
+    <td>Backlog das histórias da Release 3</td>
     <td>X</td>
     <td></td>
-    <td>Não foram encontradas evidências de tal documento nas <i>"wikis"</i> da disciplina.</td>
+    <td>As histórias de usuário foram documentadas e podem ser encontradas <a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-de-Hist%C3%B3rias---Release-3">aqui</a>.</td>
   </tr>
 </table>
 
@@ -76,4 +73,4 @@ Para esta auditoria, está sendo utilizada a técnica de checklist. O template u
 | O backlog foi documentado? | |
 | Foram feitos os épicos?| |
 | Foram feitos as features?|  |
-|Foram feitas as histórias de usuários||
+| Foram feitas as histórias de usuários?||
