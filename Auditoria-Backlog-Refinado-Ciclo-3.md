@@ -56,7 +56,7 @@ Gustavo Moreira
     <td>Foi o cliente que expôs os requisitos?</td>
     <td></td>
     <td>X</td>
-    <td>Como não há evidências dos requisitos validados com o cliente, não é possível confirmar se o backlog foi aprovado.</td>
+    <td></td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Backlog-da-Release-3">Backlog da Release 3</a></td>
   </tr>
 </table> 
