@@ -34,7 +34,7 @@ Analisando as [métricas definidas](https://github.com/UnbFeelings/unb-feelings-
     <td>X</td>
     <td></td>
     <td></td>
-    <td>As métricas definidas se encontram em: [GQM](https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM)</td>
+    <td>As métricas definidas se encontram em: <a href= https://github.com/UnbFeelings/unb-feelings-docs/wiki/GQM>GQM</a></td>
   </tr>
   <tr>
     <td>As métricas foram definidas utilizando o GQM?</td>
