@@ -15,7 +15,7 @@ Gustavo Moreira
 
 <p align="justify">Usando apenas a técnica de checklist é possível observar que há indícios na documentação do backlog da realease, se o backlog foi validado com o cliente. </p>
 
-<p align="justify">Usando a técnica de entrevista  com o  membro da equipe .</p>
+<p align="justify">Usando a técnica de entrevista  com o  membro da equipe de desenvolvimento, Pedro Ivo Andrade, foi esclarecido que ocorreram três reuniões com o cliente, além de evidenciado uma reunião por hangouts, validando assim os requisitos elicitados e aprovados.</p>
 
 
 ## 3 Técnicas
