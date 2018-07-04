@@ -18,7 +18,6 @@
 
 ### 1.3. Subprocesso Desenvolvimento
 - [Backlog da Sprint][planejar-sprint]
-- [Testes de Software][testar]
 - [Incremento de software][desenvolver]
 - [Backlog da Release Refinado][revisar]
 - [Relatório da Retrospectiva][retrospectiva]
@@ -27,14 +26,15 @@
 
 ## 2. Medição e Análise
 
-- [Plano de medição][Plano de medição]
-- [Plano de medição Refinado][Plano de medição Refinado]
-- [Métricas de Processo][Métricas de Processo]
-- [Métricas de Código][Métricas de Código]
-- [Documentação da análise das Métricas][Documentação da análise das Métricas]
-- [Relatório de Desempenho][Relatório de Desempenho]
-- [Relatório Final][Relatório Final]
-- [Melhoria da qualidade do processo ou do produto][Melhoria da qualidade do processo ou do produto]
+- [Plano de medição][plano-de-medicao]
+- [Objetivos de medição][objetivos-de-Medição]
+- [Abstraction Sheets][abstraction-sheets]
+- [Métricas definidas][metricas-definidas]
+- [Rastreabilidade][definir-rastreabilidade]
+- [Template de coleta][template-de-coleta]
+- [Dados coletados][dados-coletados]
+- [Relatório de _Feedbacks_][relatorio-de-feedbacks]
+- [Relatório de Melhorias][relatorio-de-melhorias]
 
 ----
 
@@ -59,14 +59,16 @@
 [desenvolver]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2113-desenvolver
 [retrospectiva]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2115-realizar-retrospectiva-
 
-[Plano de medição]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#311-planejar-medi%C3%A7%C3%B5es
-[Plano de medição Refinado]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#312-atividade-definir-medi%C3%A7%C3%B5es
-[Métricas de Processo]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#313-atividade-coletar-m%C3%A9tricas-do-processo
-[Métricas de Código]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#314-atividade-coletar-m%C3%A9tricas-do-c%C3%B3digo
-[Documentação da análise das Métricas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#315-atividade-analisar-m%C3%A9tricas
-[Relatório de Desempenho]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-atividade-gerar-relat%C3%B3rio
-[Relatório Final]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#317-atividade-relat%C3%B3rio-final-de-medi%C3%A7%C3%A3o
-[Melhoria da qualidade do processo ou do produto]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-atividade-a%C3%A7%C3%A3o-referente-%C3%A0-valor-de-m%C3%A9trica-insatisfat%C3%B3rio
+[plano-de-medicao]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#314-criar-ou-rever-plano-de-medi%C3%A7%C3%A3o
+[objetivos-de-medicao]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#315-estabelecer-objetivos-de-medi%C3%A7%C3%A3o
+[abstraction-sheets]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#316-especificar-quest%C3%B5es
+[metricas-definidas]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#317-identificar-m%C3%A9tricas
+[definir-rastreabilidade]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#319-definir-rastreabilidade
+[template-de-coleta]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3110-criar-template-de-coleta
+[dados-coletados]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3111-coleta-de-dados
+[relatorio-de-feedbacks]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3112-an%C3%A1lise-de-dados
+[relatorio-de-melhorias]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#3114-identificar-melhorias
+
 
 [Processo do ciclo de desenvolvimento]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#2-processo-do-ciclo-de-desenvolvimento
 [Subprocesso Requisitos]:https://github.com/UnbFeelings/unb-feelings-docs/wiki/Processo#21-subprocesso-desenvolvimento
