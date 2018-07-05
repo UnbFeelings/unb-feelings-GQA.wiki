@@ -190,14 +190,15 @@
 * Checklist
 
 #### Rastreabilidade
-- [Rastreabilidade][definir-rastreabilidade]
 ###### Critérios de Avaliação
-* Existe
+* Devem existir os objetivos (*goals*)
+* Devem existir as questões (*questions*)
+* Devem existir as métricas (*metrics*)
+* Para cada métrica, deve existir exatamente uma questão da qual a métrica foi derivada
+* Para cada questão, deve existir exatamente um objetivo do qual a questão foi derivada
+* Os dados acima devem estar diagramados
 ###### Técnicas de Auditoria
-- As métricas
-
-###### Técnicas de Auditoria
-* Checklist
+* Entrevista
 
 #### TO DO
 
