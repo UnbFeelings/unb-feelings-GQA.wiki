@@ -70,7 +70,17 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ### 1.7 Anexos
 
-Anexos considerados importantes.
+#### 1.7.1 Análise - Ciclo 2
+##### Tipos de NC
+![](https://i.imgur.com/YGJDO8f.png)
+
+##### Complexidade da NC
+![](https://i.imgur.com/jWaJbUd.png)
+
+##### NC por Objeto de Auditoria
+![](https://i.imgur.com/HfEDfcf.png)
+
+![](https://i.imgur.com/6bjJXhO.png)
 
 ### 1.8 Análise de Causa Efeito
 
