@@ -7,7 +7,7 @@
 | [#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|
-| |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|
+| [#149](https://github.com/UnbFeelings/unb-feelings-GQA/issues/149) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|
 |[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|
 |[#137](https://github.com/UnbFeelings/unb-feelings-GQA/issues/137)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|
 | [#130](https://github.com/UnbFeelings/unb-feelings-GQA/issues/130) |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|
