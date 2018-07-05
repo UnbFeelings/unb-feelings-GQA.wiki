@@ -200,6 +200,15 @@
 ###### Técnicas de Auditoria
 * Entrevista
 
+#### Template de coleta
+###### Critérios de Avaliação
+- O Template de Coleta deve ser disponibilizado no GitHub
+- O Template deve ser feito de uma forma tal que possa reutilizado em mais de uma sprint
+- O Template deve conter uma seção sobre quais métricas foram coletadas
+- O template deve conter uma seção sobre Análise dos dados
+###### Técnicas de Auditoria
+* Entrevista
+
 #### TO DO
 
 - [Objetivos de medição][objetivos-de-medicao]
