@@ -76,6 +76,10 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ![](https://i.imgur.com/6bjJXhO.png)
 
+##### Fishbone
+
+![](https://i.imgur.com/2TF1jhj.png)
+
 ### 1.7.2 Análise - Ciclo 3
 ##### Tipos de NC
 ![](https://i.imgur.com/CDpPFfq.png)
@@ -90,6 +94,9 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ![](https://i.imgur.com/nOY93EQ.png)
 
+##### Fishbone
+
+![](https://i.imgur.com/7dPLYe2.png)
 
 ### 1.8 Análise de Causa Efeito
 
