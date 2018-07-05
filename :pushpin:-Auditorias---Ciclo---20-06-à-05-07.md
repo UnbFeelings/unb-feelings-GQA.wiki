@@ -4,9 +4,9 @@
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:---:|
 | [#136](https://github.com/UnbFeelings/unb-feelings-GQA/issues/136) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-3)|
 | [#135](https://github.com/UnbFeelings/unb-feelings-GQA/issues/135) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Requisitos---Ciclo-3)|
-| [#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|[Resultado]()|
-| [#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|[Resultado]()|
-| [#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|[Resultado]()|
+| [#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Ciclo-3)|
+| [#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Ciclo-3)|
+| [#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-3)|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|[Resultado]()|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|[Resultado]()|
 | |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|[Resultado]()|
