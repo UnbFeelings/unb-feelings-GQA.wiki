@@ -41,11 +41,14 @@
 |[#130](https://github.com/UnbFeelings/unb-feelings-GQA/issues/130)|[Relatório da Retrospectiva](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatorio-da-Retrospectiva-Ciclo-3-Sprint-1)|
 |[#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|[Plano de medição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Plano-de-Medi%C3%A7%C3%A3o-3)|
 |[-](#)|[Objetivo de Medição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Objetivo-de-Medi%C3%A7%C3%A3o)|
-|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
-|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
-|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
-|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|	
-
+|[#142](https://github.com/UnbFeelings/unb-feelings-GQA/issues/142)|[Template de Coleta](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Template-de-Coleta-Ciclo-3)|
+|[#141](https://github.com/UnbFeelings/unb-feelings-GQA/issues/141)|[Rastreabilidade](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Rastreabilidade-Ciclo-3)|
+|[#146](https://github.com/UnbFeelings/unb-feelings-GQA/issues/146)|[Relatório de melhorias](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-de-Melhorias-da-Sprint-Ciclo-3)|
+|[#148](https://github.com/UnbFeelings/unb-feelings-GQA/issues/148)|[Relatório dos feedbacks](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relat%C3%B3rio-dos-Feedbacks-da-Sprint-Ciclo-3)|
+|[#133](https://github.com/UnbFeelings/unb-feelings-GQA/issues/133)|[Processo do ciclo de desenvolvimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-do-ciclo-de-desenvolvimento-Ciclo-3)|
+|[#138](https://github.com/UnbFeelings/unb-feelings-GQA/issues/138)|[Subprocesso Requisitos](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Subprocesso-Requisitos-Ciclo-3)|
+|[#134](https://github.com/UnbFeelings/unb-feelings-GQA/issues/134)|[Subprocesso Desenvolvimento](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria--Subprocesso-Desenvolvimento)|
+|[#139](https://github.com/UnbFeelings/unb-feelings-GQA/issues/139)|[Subprocesso de medição e Análise](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Subprocesso-Medi%C3%A7%C3%A3o-e-Analise)|
 
 ### 1.3 Técnicas Utilizadas
 
