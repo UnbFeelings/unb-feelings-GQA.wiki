@@ -8,7 +8,7 @@ Data: 05/07/2018
 
 #### 1.4. Técnicas Utilizadas
 
-Para esta auditoria, está sendo utilizada a técnica de _checklist_, que se baseia nos critérios de avaliação que se encontram em [Critérios de Avaliação e técnicas de Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria).
+Para esta auditoria, está sendo utilizada a técnica de _checklist_, que se baseia nos critérios de avaliação que se encontram em [Critérios de Avaliação e técnicas de Auditoria](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#relat%C3%B3rio-de-abstraction-sheets).
 
 ### 2. Resultados da Auditoria
 
