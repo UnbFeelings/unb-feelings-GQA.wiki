@@ -70,7 +70,7 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ### 1.7 Anexos
 
-#### 1.7.1 Análise - Ciclo 2
+### 1.7.1 Análise - Ciclo 2
 ##### Tipos de NC
 ![](https://i.imgur.com/YGJDO8f.png)
 
@@ -82,9 +82,11 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ![](https://i.imgur.com/6bjJXhO.png)
 
-#### 1.7.2 Análise - Ciclo 3
+### 1.7.2 Análise - Ciclo 3
 ##### Tipos de NC
 ![](https://i.imgur.com/CDpPFfq.png)
+
+![](https://i.imgur.com/M0QtpOO.png)
 
 ##### Complexidade da NC
 ![](https://i.imgur.com/CHHB9qY.png)
@@ -95,10 +97,10 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 ![](https://i.imgur.com/nOY93EQ.png)
 
 
-
 ### 1.8 Análise de Causa Efeito
 
-
+![](https://i.imgur.com/mNNXsdN.png)
+![](https://i.imgur.com/uLTv9tQ.png)
 
 Descrição e diagrama causa efeito.
 
