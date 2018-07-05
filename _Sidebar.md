@@ -32,7 +32,7 @@
 ## **:calendar: Planejamento e Resultado das Auditorias**
  * [:pushpin: Auditorias - Ciclo - 13/04 à 24/04][Auditorias 1]
  * [[ :pushpin: Auditorias - Ciclo - 01/05 à 29/05]]
- * [[ :pushpin: Auditorias - Ciclo - 20/06 à 05/07]]
+ * [:pushpin: Auditorias - Ciclo - 20/06 à 05/07][Auditorias 3]
 
  * ✎ [[Planejamento Auditorias - Iteração 02 (08.05.2018 até 15.05.2018)]]
  * ✎ [[Planejamento Auditorias - Iteração 03 (17.05.2018 até 24.05.2018)]]
@@ -48,6 +48,7 @@
 [Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Processo-de-Garantia-da-Qualidade
 [Fluxo de Trabalho]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Fluxo-de-Trabalho
 [Auditorias 1]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Auditorias-Ciclo-13.04-%C3%A0-24.04
+[Auditorias 3]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Auditorias-Ciclo-20.06-%C3%A0-05.07
 [Descrição Processo de Garantia da Qualidade]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Descri%C3%A7%C3%A3o-do-Processo
 [Planejar Auditorias do Ciclo]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-processo-Planejar-Auditorias-do-Ciclo
 [Executar Auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Sub-Processo-Executar-Auditoria
