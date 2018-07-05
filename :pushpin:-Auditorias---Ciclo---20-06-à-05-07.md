@@ -16,7 +16,7 @@
 | [#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Plano-de-Medi%C3%A7%C3%A3o-3)|
 | |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Objetivo de Medição|[Resultado]|
 | |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Dados coletados|[Resultado]|
-| [#142](https://github.com/UnbFeelings/unb-feelings-GQA/issues/142) |02/07/2018 à 03/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Template de Coleta|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Rastreabilidade-Ciclo-3)|
+| [#142](https://github.com/UnbFeelings/unb-feelings-GQA/issues/142) |02/07/2018 à 03/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Template de Coleta|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Template-de-Coleta-Ciclo-3)|
 | [#141](https://github.com/UnbFeelings/unb-feelings-GQA/issues/141) |04/07/2018 à 05/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Rastreabilidade|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Rastreabilidade-Ciclo-3)|
 | |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório de melhorias|[Resultado]|
 | |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório dos feedbacks|[Resultado]|
