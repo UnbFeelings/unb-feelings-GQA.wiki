@@ -30,7 +30,7 @@ Daniel Teles
     <td></td>
     <td>X</td>
     <td rowspan="12">Não foi evidenciada a realização de treinamentos.</td>
-    <td rowspan="12">X</td>
+    <td rowspan="12">***</td>
   </tr>
   <tr>
     <td>Foi definido um objetivo para o treinamento?</td>
