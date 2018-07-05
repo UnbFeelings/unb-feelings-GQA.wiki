@@ -152,7 +152,39 @@
 ###### Técnicas de Auditoria
 * Checklist
 
-### 2.2. Interpretação
+#### Métricas Definidas
+###### Critérios de Avaliação
+- As métricas que serão de coletadas devem estar definidas e documentadas
+- As métricas devem ser definidas utilizando o GQM
+- As métricas devem estar acompanhadas do Procedimento de coleta
+- As métricas devem estar acompanhadas da Análise
+- As métricas devem acompanhar uma sugestão de Providência para o caso de um resultado não satisfatório
+###### Técnicas de Auditoria
+* Checklist
+
+#### Rastreabilidade
+###### Critérios de Avaliação
+* Devem existir os objetivos (*goals*)
+* Devem existir as questões (*questions*)
+* Devem existir as métricas (*metrics*)
+* Para cada métrica, deve existir exatamente uma questão da qual a métrica foi derivada
+* Para cada questão, deve existir exatamente um objetivo do qual a questão foi derivada
+* Os dados acima devem estar diagramados
+###### Técnicas de Auditoria
+* Entrevista
+
+### 2.2. Coleta de Dados
+
+#### Template de coleta
+###### Critérios de Avaliação
+- O Template de Coleta deve ser disponibilizado no GitHub
+- O Template deve ser feito de uma forma tal que possa reutilizado em mais de uma sprint
+- O Template deve conter uma seção sobre quais métricas foram coletadas
+- O template deve conter uma seção sobre Análise dos dados
+###### Técnicas de Auditoria
+* Entrevista
+
+### 2.3. Interpretação
 
 #### Relatório de Feedbacks
 ###### Critérios de Avaliação
@@ -179,45 +211,11 @@
 ###### Técnicas de Auditoria
 * Checklist
 
-#### Métricas Definidas
-###### Critérios de Avaliação
-- As métricas que serão de coletadas devem estar definidas e documentadas
-- As métricas devem ser definidas utilizando o GQM
-- As métricas devem estar acompanhadas do Procedimento de coleta
-- As métricas devem estar acompanhadas da Análise
-- As métricas devem acompanhar uma sugestão de Providência para o caso de um resultado não satisfatório
-###### Técnicas de Auditoria
-* Checklist
-
-#### Rastreabilidade
-###### Critérios de Avaliação
-* Devem existir os objetivos (*goals*)
-* Devem existir as questões (*questions*)
-* Devem existir as métricas (*metrics*)
-* Para cada métrica, deve existir exatamente uma questão da qual a métrica foi derivada
-* Para cada questão, deve existir exatamente um objetivo do qual a questão foi derivada
-* Os dados acima devem estar diagramados
-###### Técnicas de Auditoria
-* Entrevista
-
-#### Template de coleta
-###### Critérios de Avaliação
-- O Template de Coleta deve ser disponibilizado no GitHub
-- O Template deve ser feito de uma forma tal que possa reutilizado em mais de uma sprint
-- O Template deve conter uma seção sobre quais métricas foram coletadas
-- O template deve conter uma seção sobre Análise dos dados
-###### Técnicas de Auditoria
-* Entrevista
-
 #### TO DO
 
 - [Objetivos de medição][objetivos-de-medicao]
 - [Abstraction Sheets][abstraction-sheets]
-- [Rastreabilidade][definir-rastreabilidade]
-- [Template de coleta][template-de-coleta]
 - [Dados coletados][dados-coletados]
-- [Relatório de _Feedbacks_][relatorio-de-feedbacks]
-- [Relatório de Melhorias][relatorio-de-melhorias]
 
 # 3. Processo
 
