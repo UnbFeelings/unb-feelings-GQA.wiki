@@ -55,4 +55,4 @@
 [objetos-de-auditoria]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Objetos-de-Auditoria
 [criterios-de-avaliacao]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o
 [Analise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultado-do-ciclo-1
-[Analise]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/An%C3%A1lise---Ciclo---20-06-%C3%A0-05-07
+[Analise-3]:https://github.com/UnbFeelings/unb-feelings-GQA/wiki/An%C3%A1lise---Ciclo---20-06-%C3%A0-05-07
