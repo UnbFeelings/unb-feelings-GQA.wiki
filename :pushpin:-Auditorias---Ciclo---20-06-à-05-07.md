@@ -1,1 +1,26 @@
 ## 1. Planejamento e Resultados
+
+| ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria | Resultado Auditoria |
+|:------------------------:|:-------------------------:|:-----------------:|:-----------------:|:---:|
+| [#136](https://github.com/UnbFeelings/unb-feelings-GQA/issues/136) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-3)|
+| [#135](https://github.com/UnbFeelings/unb-feelings-GQA/issues/135) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Requisitos---Ciclo-3)|
+| [#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|[Resultado]()|
+| [#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|[Resultado]()|
+| [#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|[Resultado]()|
+| |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|[Resultado]()|
+| |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|[Resultado]()|
+| |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|[Resultado]()|
+|[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|[Resultado]()|
+|[#137](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-definidas)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|[Resultado]()|
+| |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|[Resultado]()|
+| [#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|[Resultado]()|
+| |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Objetivo de Medição|[Resultado]()|
+| |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Dados coletados|[Resultado]()|
+| |02/07/2018 à 03/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Template de Coleta|[Resultado]()|
+| |04/07/2018 à 05/07/2018|[@marlonbymendes](https://github.com/marlonbymendes)|Rastreabilidade|[Resultado]()|
+| |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório de melhorias|[Resultado]()|
+| |04/07/2018 à 05/07/2018|[@SkiNgK](https://github.com/SkiNgK)|Relatório dos feedbacks|[Resultado]()|
+| |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Processo do ciclo de desenvolvimento|[Resultado]()|
+|[#138](https://github.com/UnbFeelings/unb-feelings-GQA/issues/138) |04/07/2018 à 05/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Subprocesso Requisitos|[Resultado]()|
+|[#134](https://github.com/UnbFeelings/unb-feelings-GQA/issues/134)|04/07/2018 à 05/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Subprocesso Desenvolvimento|[Resultado]()|
+|[#139](https://github.com/UnbFeelings/unb-feelings-GQA/issues/139)|04/07/2018 à 05/07/2018|[@marceloabk](https://github.com/marceloabk)|Medição e Análise|[Resultado]()|
