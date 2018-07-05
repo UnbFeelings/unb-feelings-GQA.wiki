@@ -232,11 +232,6 @@
 ###### Técnicas de Auditoria
 * Checklist
 
-#### TO DO
-
-- [Objetivos de medição][objetivos-de-medicao]
-- [Dados coletados][dados-coletados]
-
 # 3. Processo
 
 #### **Processo do ciclo de desenvolvimento**
