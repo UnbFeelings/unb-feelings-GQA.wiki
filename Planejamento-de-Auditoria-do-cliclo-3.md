@@ -1,8 +1,8 @@
 
 | ID da Issue | Data da Auditoria | Auditor | Objeto de Auditoria |
 |:------------------------:|:-------------------------:|:-----------------:|:-----------------:|
-| |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|
-| |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|
+| [#136](https://github.com/UnbFeelings/unb-feelings-GQA/issues/136) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Lista informal de Requisitos|
+| [#135](https://github.com/UnbFeelings/unb-feelings-GQA/issues/135) |30/06/2018 à 01/07/2018|[@marceloabk](https://github.com/marceloabk)|Requisitos|
 | [#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog|
 | [#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Validado|
 | [#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129) |30/06/2018 à 01/07/2018|[@gustavonascimento](https://github.com/gustavonascimento)|Backlog Refinado|
