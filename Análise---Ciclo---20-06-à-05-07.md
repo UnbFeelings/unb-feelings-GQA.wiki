@@ -65,6 +65,8 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 ### 1.7 Anexos
 
 ### 1.7.1 Análise - Ciclo 2
+A equipe de GQA, durante o ciclo 2, não havia realizado uma análise dos dados. Assim, a equipe de GQA do ciclo 3 ficou responsável por analisá-los. Para tal, foi montada uma [planilha](https://docs.google.com/spreadsheets/d/1HmrQ5uBnwT1yOzXI13ujMZXr_EmsGJENTRIAagAtfSE/edit?usp=sharing) para facilitar a organização e visualização dos dados. Seguem-se algumas informações extraídas dos dados coletados.
+
 ##### Tipos de NC
 ![](https://i.imgur.com/YGJDO8f.png)
 
