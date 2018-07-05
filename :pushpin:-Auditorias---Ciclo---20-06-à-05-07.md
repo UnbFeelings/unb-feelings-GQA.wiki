@@ -10,7 +10,7 @@
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Planejamento de Treinamentos|[Resultado]()|
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|[Resultado]()|
 | |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|[Resultado]()|
-|[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|[Resultado]()|
+|[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software-Ciclo-3)|
 |[#137](https://github.com/UnbFeelings/unb-feelings-GQA/issues/137)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-Definidas)|
 | |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|[Resultado]()|
 | [#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Plano-de-Medi%C3%A7%C3%A3o-3)|
