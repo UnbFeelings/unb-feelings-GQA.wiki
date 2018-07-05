@@ -28,7 +28,12 @@
 
 |Issue|Objeto|
 |:--:|:--:|
-|[#66][#66]|[Backlog Validado][Backlog Validado]|
+|[#136](https://github.com/UnbFeelings/unb-feelings-GQA/issues/136)|[Lista informal de Requisitos](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Lista-informal-de-requisitos---Ciclo-3)|
+|[#135](https://github.com/UnbFeelings/unb-feelings-GQA/issues/135)|[Requisitos](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Requisitos---Ciclo-3)|
+|[#127](https://github.com/UnbFeelings/unb-feelings-GQA/issues/127)|[Backlog](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Ciclo-3)|
+|[#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128)|[Backlog Validado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Ciclo-3)|
+|[#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129)|[Backlog Refinado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-3)|
+|[#144](https://github.com/UnbFeelings/unb-feelings-GQA/issues/144)|[Planejamento de Treinamentos](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Planejamento-de-Treinamentos-Ciclo-3)|
 
 
 ### 1.3 Técnicas Utilizadas
