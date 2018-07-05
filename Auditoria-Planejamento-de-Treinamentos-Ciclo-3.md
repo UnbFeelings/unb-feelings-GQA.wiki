@@ -26,61 +26,45 @@ Daniel Teles
   </tr>
   <tr>
     <td>Houve a necessidade da realização de treinamento?</td>
-    <td rowspan="4">***</td>
-    <td>X</td>
+    <td rowspan="12">X</td>
     <td></td>
-    <td>***</td>
-    <td><a href="#">***</a></td>
+    <td>X</td>
+    <td rowspan="12">Não foi evidenciada a realização de treinamentos.</td>
+    <td rowspan="12">X</td>
   </tr>
   <tr>
     <td>Foi definido um objetivo para o treinamento?</td>
     <td></td>
     <td>X</td>
-    <td>Não foi evidenciado a existência do versionamento do backlog</td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>O planejamento do treinamento foi feito?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>Foi descrito o que deveria ser ministrado no treinamento?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>Foi definido um responsável pelo treinamento?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>Foi definida uma data para a realização do treinamento?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>Foram definidas as ferramentas de treinamento?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
   <tr>
     <td>O treinamento foi realizado conforme o previsto?</td>
+    <td></td>
     <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="#">***</a></td>
   </tr>
 </table> 
-
-### Entrevista
