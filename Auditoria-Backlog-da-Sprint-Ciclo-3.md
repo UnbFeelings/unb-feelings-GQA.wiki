@@ -104,4 +104,17 @@ A partir da técnica de checklist foi possível observar que o planejamento da s
     <td></td>
     <td><a href="https://coveralls.io/github/UnbFeelings/unb-feelings-web-app?branch=master">Cobertura de testes</a></td>
   </tr>
-</table> 
+</table>
+
+### Não Conformidades
+
+|||
+|:-------------|:-------------|
+| **Título** | Propostas de melhorias não identificadas |
+| **Descrição** | Para as sprints subsequentes é necessário ter uma atenção especial com a parte de testes. |
+| **Data da Identificação** | 30/06/2018 |
+| **Autor** | Daniel Teles |
+| **Tipo** | Processo de Desenvolvimento, Desenvolvimento de testes |
+| **Complexidade** | 3 na matriz GUT |
+| **Recomendações** | Elaborar um plano de testes e adicionar testes nos critérios de aceitação de cada US. |
+| **Prazo** | -- |
