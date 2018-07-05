@@ -34,6 +34,17 @@
 |[#128](https://github.com/UnbFeelings/unb-feelings-GQA/issues/128)|[Backlog Validado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Validado-Ciclo-3)|
 |[#129](https://github.com/UnbFeelings/unb-feelings-GQA/issues/129)|[Backlog Refinado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-Refinado-Ciclo-3)|
 |[#144](https://github.com/UnbFeelings/unb-feelings-GQA/issues/144)|[Planejamento de Treinamentos](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Planejamento-de-Treinamentos-Ciclo-3)|
+|[#145](https://github.com/UnbFeelings/unb-feelings-GQA/issues/145)|[Backlog da Sprint](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Backlog-da-Sprint-Ciclo-3)|
+|[#149](https://github.com/UnbFeelings/unb-feelings-GQA/issues/149)|[Abstraction sheet](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria--Abstraction-Sheet)|
+|[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140)|[Incremento de Software](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-do-Incremento-de-Software-Ciclo-3)|
+|[#137](https://github.com/UnbFeelings/unb-feelings-GQA/issues/137)|[Métricas definidas](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-Definidas)|
+|[#130](https://github.com/UnbFeelings/unb-feelings-GQA/issues/130)|[Relatório da Retrospectiva](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Relatorio-da-Retrospectiva-Ciclo-3-Sprint-1)|
+|[#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|[Plano de medição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Plano-de-Medi%C3%A7%C3%A3o-3)|
+|[-](#)|[Objetivo de Medição](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Objetivo-de-Medi%C3%A7%C3%A3o)|
+|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
+|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
+|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|
+|[-](#)|[Dados coletados](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-Dados-Coletados)|	
 
 
 ### 1.3 Técnicas Utilizadas
