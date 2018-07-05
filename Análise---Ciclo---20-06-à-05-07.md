@@ -82,7 +82,7 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 
 ### 1.7.2 Análise - Ciclo 3
 ##### Tipos de NC
-![](https://i.imgur.com/CDpPFfq.png)
+![](https://i.imgur.com/wPcbdD1.png)
 
 ![](https://i.imgur.com/M0QtpOO.png)
 
@@ -90,9 +90,9 @@ O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](h
 ![](https://i.imgur.com/CHHB9qY.png)
 
 ##### NC por Objeto de Auditoria
-![](https://i.imgur.com/R22pWuL.png)
+![](https://i.imgur.com/0zOMKc2.png)
 
-![](https://i.imgur.com/nOY93EQ.png)
+![](https://i.imgur.com/OAyR773.png)
 
 ##### Fishbone
 
