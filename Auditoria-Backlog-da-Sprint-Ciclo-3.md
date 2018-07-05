@@ -78,32 +78,6 @@ A partir da técnica de checklist foi possível observar que o planejamento da s
     <td></td>
     <td></td>
   </tr>
-  <tr>
-    <td>Foram desenvolvidos testes?</td>
-    <td></td>
-    <td rowspan="3">X</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>A cobertura de testes está de acordo com o que foi definido no plano de medição?</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Os testes foram feitos paralelamente ao desenvolvimeto das funcionalidades?</td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Existe uma indicação da % de cobertura de testes no repositório?</td>
-    <td>X</td>
-    <td></td>
-    <td></td>
-    <td><a href="https://coveralls.io/github/UnbFeelings/unb-feelings-web-app?branch=master">Cobertura de testes</a></td>
-  </tr>
 </table>
 
 ### Não Conformidades
