@@ -211,10 +211,29 @@
 ###### Técnicas de Auditoria
 * Checklist
 
+#### Relatório de Abstraction Sheets
+###### Critérios de Avaliação
+* Foi feita a definição da abstraction sheets para GQM do Processo com os tópicos:
+    - Foco de qualidade
+    - Fatores de variança
+    - Hipotése de Baseline
+    - Impactos nas hipotéses de baseline
+* Foi feita a definição da abstraction sheets para GQM do Produto com os tópicos:
+    - Foco de qualidade
+    - Fatores de variança
+    - Hipotése de Baseline
+    - Impactos nas hipotéses de baseline
+* Foi feita a definição da abstraction sheets para GQM da Equipe com os tópicos:
+    - Foco de qualidade
+    - Fatores de variança
+    - Hipotése de Baseline
+    - Impactos nas hipotéses de baseline
+###### Técnicas de Auditoria
+* Checklist
+
 #### TO DO
 
 - [Objetivos de medição][objetivos-de-medicao]
-- [Abstraction Sheets][abstraction-sheets]
 - [Dados coletados][dados-coletados]
 
 # 3. Processo
