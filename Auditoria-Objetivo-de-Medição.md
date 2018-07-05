@@ -1,4 +1,4 @@
-**Issue relacionada:** [#143](https://github.com/UnbFeelings/unb-feelings-GQA/issues/143)
+**Issue relacionada:** [#147](https://github.com/UnbFeelings/unb-feelings-GQA/issues/147)
 
 ### 1. Identificadores da Auditoria
 
