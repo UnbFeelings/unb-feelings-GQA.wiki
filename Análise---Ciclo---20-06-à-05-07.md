@@ -62,7 +62,7 @@ Basicamente todos os objetos auditados foram utilizados as técnicas: **Entrevis
 
 ### 1.4 Auditores
 
-Os auditores, planejamento e resultados se encontram [aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/%3Apushpin%3A-Auditorias---Ciclo---01-05-%C3%A0-29-05)
+Os auditores, planejamento e resultados se encontram [aqui](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Resultados-Auditorias-Ciclo-20.06-%C3%A0-05.07)
 
 ### 1.5 Resumo das Não Conformidades
 
