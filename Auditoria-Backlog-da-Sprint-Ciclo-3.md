@@ -11,6 +11,7 @@ Daniel Teles
 * Checklist
 
 ## 2 Resultados da Auditoria
+A partir da técnica de checklist foi possível observar que o planejamento da sprint foi feito corretamente, já a sua execução foi parcial pois estava previsto o desenvolvimento de testes o que não foi realizado.
 ## 3 Técnicas
 
 ### Checklist
@@ -36,7 +37,7 @@ Daniel Teles
     <td>O backlog da sprint existe?</td>
     <td>X</td>
     <td></td>
-    <td></td>
+    <td>Apesar do link aqui referenciar apenas a Sprint 1 o backlog da sprint 2 também foi feito</td>
     <td><a href="https://github.com/UnbFeelings/unb-feelings-docs/wiki/Planejamento-Sprint-1-Release-3">Backlog da sprint</a></td>
   </tr>
   <tr>
