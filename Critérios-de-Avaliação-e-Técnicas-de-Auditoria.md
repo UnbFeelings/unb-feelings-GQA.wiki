@@ -6,36 +6,36 @@
 
 #### **Lista informal de requisitos**
 ###### Critérios de Avaliação
-* A Lista Informal de Requisitos deve existir; 
-* Devem existir requisitos escritos em linguagem informal; 
-* Deve ter acontecido uma interação com o cliente; 
-* A equipe deve ter entendido o problema do cliente; 
-* A equipe deve ter entendido as necessidades do cliente; 
-* Deve ter sido utilizada alguma técnica de elicitação; 
-* Os Requisitos devem ter sido elicitados. 
+* A Lista Informal de Requisitos deve existir;
+* Devem existir requisitos escritos em linguagem informal;
+* Deve ter acontecido uma interação com o cliente;
+* A equipe deve ter entendido o problema do cliente;
+* A equipe deve ter entendido as necessidades do cliente;
+* Deve ter sido utilizada alguma técnica de elicitação;
+* Os Requisitos devem ter sido elicitados.
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### **Requisitos**
 ###### Critérios de Avaliação
-* Os Requisitos devem existir; 
-* A equipe de desenvolvimento deve ter sido reunida para analisar os requisitos;  
-* Os requisitos devem ter sido analisados pelos membros da equipe. 
+* Os Requisitos devem existir;
+* A equipe de desenvolvimento deve ter sido reunida para analisar os requisitos;
+* Os requisitos devem ter sido analisados pelos membros da equipe.
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### Backlog
 ###### Critérios de Avaliação
-* O Backlog deve existir; 
-* Os conhecimentos da fase de elicitação devem ter sido lapidados; 
-* Os conhecimentos lapidados da fase de elicitação devem ter sido documentados no BackLog; 
-* Todas as features do projeto devem ter sidos definidas; 
-* Deve existir um documento que contém informações a respeito dos Requisitos do Sistema; 
+* O Backlog deve existir;
+* Os conhecimentos da fase de elicitação devem ter sido lapidados;
+* Os conhecimentos lapidados da fase de elicitação devem ter sido documentados no BackLog;
+* Todas as features do projeto devem ter sidos definidas;
+* Deve existir um documento que contém informações a respeito dos Requisitos do Sistema;
 * A equipe de desenvolvimento deve ter executado uma atividade que gerou esse Backlog.
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### Backlog Validado
@@ -45,7 +45,7 @@
 * O backlog foi validado com o cliente?
 * O backlog foi aprovado
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### Backlog Refinado
@@ -55,7 +55,7 @@
 * Foram levantados os requisitos?
 * O cliente foi expôs os requisitos?
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 ### 1.2. Atividade Planejar Release
@@ -67,7 +67,7 @@
 * O cliente validou os épicos?
 * O cliente validou os features?
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### Planejamento de Treinamentos
@@ -81,7 +81,7 @@
 * As ferramentas utilizadas devem ser definidas.
 * O treinamento foi realizado conforme o previsto?
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista - Após a realização do treinamento.
 
 ### 1.3. Subprocesso Desenvolvimento
@@ -102,7 +102,7 @@
 * Deve existir, nos repositórios de desenvolvimeto, uma indicação da % de cobertura de testes .
 
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 * Entrevista
 
 #### Incremento de software
@@ -165,7 +165,7 @@
 * O relatório de feedbacks os pontos negativos identificados e registrados.
 * A medição está completa?
 ###### Técnicas de Auditoria
-* Checklist 
+* Checklist
 
 #### Relatório de melhorias
 ###### Critérios de Avaliação
@@ -186,6 +186,15 @@
 - As métricas devem estar acompanhadas do Procedimento de coleta
 - As métricas devem estar acompanhadas da Análise
 - As métricas devem acompanhar uma sugestão de Providência para o caso de um resultado não satisfatório
+###### Técnicas de Auditoria
+* Checklist
+
+#### Rastreabilidade
+- [Rastreabilidade][definir-rastreabilidade]
+###### Critérios de Avaliação
+* Existe
+###### Técnicas de Auditoria
+- As métricas
 
 ###### Técnicas de Auditoria
 * Checklist
@@ -214,41 +223,41 @@
 
 #### **Subprocesso Requisitos**
 ###### Critérios de Avaliação
-* Houve reunião com o cliente para elicitar os requisitos? 
-* Existe uma lista informal de requisitos, derivadas dos requisitos elicitados juntamente com o cliente? 
-* Qual(is) técnica(s) foram utilizadas para entender as necessidades do cliente? 
-* Existe um documento registrando os requisitos, derivado da análise dos requisitos? 
-* Como foi documentado os requisitos do sistema? 
-* Foi feita uma reunião com o cliente para validar os requisitos?  
-* As respostas foram condizentes com o que foi definido no processo? 
+* Houve reunião com o cliente para elicitar os requisitos?
+* Existe uma lista informal de requisitos, derivadas dos requisitos elicitados juntamente com o cliente?
+* Qual(is) técnica(s) foram utilizadas para entender as necessidades do cliente?
+* Existe um documento registrando os requisitos, derivado da análise dos requisitos?
+* Como foi documentado os requisitos do sistema?
+* Foi feita uma reunião com o cliente para validar os requisitos?
+* As respostas foram condizentes com o que foi definido no processo?
 ###### Técnicas de Auditoria
 * Entrevista
 
 #### **Subprocesso Desenvolvimento**
 ###### Critérios de Avaliação
-* Ocorreu uma reunião com a equipe para o planejamento da Sprint? 
-* O Backlog da Sprint foi priorizado no planejamento da Sprint? 
-* Teve algum registro dos participantes presentes no planejamento da Sprint? 
-* O código gerado durante a etapa de foi desenvolvido foi testado? 
-* O Daily Meeting foi realizado diariamente? 
-* Teve algum registro dos participantes presentes no Daily Meeting? 
-* Houve retrospectiva da Sprint? 
-* A retrospectiva da Sprint foi realizada com os membros da equipe? 
-* As respostas foram condizentes com o que foi definido no processo? 
+* Ocorreu uma reunião com a equipe para o planejamento da Sprint?
+* O Backlog da Sprint foi priorizado no planejamento da Sprint?
+* Teve algum registro dos participantes presentes no planejamento da Sprint?
+* O código gerado durante a etapa de foi desenvolvido foi testado?
+* O Daily Meeting foi realizado diariamente?
+* Teve algum registro dos participantes presentes no Daily Meeting?
+* Houve retrospectiva da Sprint?
+* A retrospectiva da Sprint foi realizada com os membros da equipe?
+* As respostas foram condizentes com o que foi definido no processo?
 ###### Técnicas de Auditoria
 * Entrevista
 
 #### **Medição e Análise**
 ###### Critérios de Avaliação
-* Existe um plano de medição derivado do planejamento das medições? 
-* Como foi definido o que será medido? 
-* Qual(is) a(s) métrica(s) selecionadas para serem medidas? 
-* Qual(is) técnica(s) foram definidas para coletar as métricas? 
-* Houve reunião com a equipe de desenvolvimento para a coleta das métricas? 
-* Como foi feita a coleta das métricas de processo? 
-* Como foi feita a coleta das métricas de código? 
-* Como ocorre a análise das métricas colhidas(código e processo)? 
-* Como é gerado o relatório especificando as métricas satisfatórias e não satisfatórias? 
+* Existe um plano de medição derivado do planejamento das medições?
+* Como foi definido o que será medido?
+* Qual(is) a(s) métrica(s) selecionadas para serem medidas?
+* Qual(is) técnica(s) foram definidas para coletar as métricas?
+* Houve reunião com a equipe de desenvolvimento para a coleta das métricas?
+* Como foi feita a coleta das métricas de processo?
+* Como foi feita a coleta das métricas de código?
+* Como ocorre a análise das métricas colhidas(código e processo)?
+* Como é gerado o relatório especificando as métricas satisfatórias e não satisfatórias?
 * As respostas foram condizentes com o que foi definido no processo?
 ###### Técnicas de Auditoria
 * Entrevista
