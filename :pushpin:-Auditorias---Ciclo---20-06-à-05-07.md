@@ -11,7 +11,7 @@
 | |30/06/2018 à 01/07/2018|[@danielteles](https://github.com/danielteles)|Backlog da Sprint|[Resultado]()|
 | |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Abstraction sheet|[Resultado]()|
 |[#140](https://github.com/UnbFeelings/unb-feelings-GQA/issues/140) |02/07/2018 à 03/07/2018|[@fabio1079](https://github.com/fabio1079)|Incremento de Software|[Resultado]()|
-|[#137](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Crit%C3%A9rios-de-Avalia%C3%A7%C3%A3o-e-T%C3%A9cnicas-de-Auditoria#m%C3%A9tricas-definidas)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|[Resultado]()|
+|[#137](https://github.com/UnbFeelings/unb-feelings-GQA/issues/137)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Métricas definidas|[Resultado](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Auditoria-M%C3%A9tricas-Definidas)|
 | |02/07/2018 à 03/07/2018|[@ulyssesBML](https://github.com/ulyssesBML)|Relatório da Retrospectiva|[Resultado]()|
 | [#132](https://github.com/UnbFeelings/unb-feelings-GQA/issues/132)|02/07/2018 à 03/07/2018|[@MarcoRLK](https://github.com/MarcoRLK)|Plano de medição|[Resultado]()|
 | |02/07/2018 à 03/07/2018|[@Joranhezon](https://github.com/Joranhezon)|Objetivo de Medição|[Resultado]()|
