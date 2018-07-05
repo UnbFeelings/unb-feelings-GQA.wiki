@@ -1,3 +1,5 @@
+**Issue relacionada:** [#141](https://github.com/UnbFeelings/unb-feelings-GQA/issues/141)
+
 ### 1. Identificadores da Auditoria
 
 #### 1.1 Auditor Responsável
