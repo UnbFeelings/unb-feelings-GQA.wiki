@@ -96,10 +96,6 @@
 * As histórias de usuário devem estar pontuadas.
 * As histórias de usuário devem ser referentes a features levantadas.
 * As histórias de usuário devem ser alocadas aos integrantes do time.
-* Devem existir testes.
-* A cobertura de testes deve estar de acordo com o que foi definido pelo plano de medição.
-* Os testes devem ser feitos em paralelo com o desenvolvimeto das funcionalidades.
-* Deve existir, nos repositórios de desenvolvimeto, uma indicação da % de cobertura de testes .
 
 ###### Técnicas de Auditoria
 * Checklist
@@ -111,6 +107,11 @@
 * Todas as histórias da sprint devem ter sido concluídas.
 * Todas as histórias da sprint devem ter sido integradas na branch principal do projeto.
 * O projeto deve estar funcional na branch principal.
+* Devem existir testes.
+* A cobertura de testes deve estar de acordo com o que foi definido pelo plano de medição.
+* Os testes devem ser feitos em paralelo com o desenvolvimeto das funcionalidades.
+* Deve existir, nos repositórios de desenvolvimeto, uma indicação da % de cobertura de testes.
+
 ###### Técnicas de Auditoria
 * Entrevista
 
