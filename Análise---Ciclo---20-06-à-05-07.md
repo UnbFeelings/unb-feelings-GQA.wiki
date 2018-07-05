@@ -66,7 +66,7 @@ Os auditores, planejamento e resultados se encontram [aqui](https://github.com/U
 
 ### 1.5 Resumo das Não Conformidades
 
-O acompanhamento das não conformidades da iteração 2 e 3: [iteração 2](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-2) e [Iteração 3](https://github.com/UnbFeelings/unb-feelings-GQA/wiki/Acompanhamento-Das-N%C3%A3o-Conformidade#itera%C3%A7%C3%A3o-3)
+O acompanhamento das não conformidades do ciclo 3 pode ser visualizado [aqui](https://docs.google.com/spreadsheets/d/1HmrQ5uBnwT1yOzXI13ujMZXr_EmsGJENTRIAagAtfSE/edit?usp=sharing).
 
 ### 1.7 Anexos
 
