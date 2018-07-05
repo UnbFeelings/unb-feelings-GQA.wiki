@@ -1,25 +1,22 @@
 ## 1. Resultado do Ciclo
 
 ### 1.1 Informações iniciais
-
-<p align="justify">Inicialmente o Resultado do Ciclo deve possuir informações básicas relacionadas ao mesmo, sendo estas: Código da Auditoria, Data de Planejamento,Data de Execução,Data da Finalização.Estes são registrados em uma tabela no seguinte formato:
-
 <table>
   <tr>
     <th>Código da Auditoria</th>
-    <td>Ciclo 2</td>
+    <td>Ciclo 3</td>
   </tr>
   <tr>
     <th>Data de Planejamento</th>
-    <td>01/05/2018 à 29/05/2018</td>
+    <td>20/06/2018 à 30/06/2018</td>
   </tr>
   <tr>
     <th>Data de Execução</th>
-    <td>01/05/2018 à 29/05/2018</td>
+    <td>30/06/2018 à 04/07/2018</td>
   </tr>
   <tr>
     <th>Data da Finalização</th>
-    <td>01/05/2018 à 29/05/2018</td>
+    <td>04/07/2018 à 05/07/2018</td>
   </tr>
   <tr>
     <th>Revisor do Documento:</th>
